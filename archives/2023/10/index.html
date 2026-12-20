@@ -13,8 +13,10 @@
 <meta property="og:site_name" content="Li Mingshuang">
 <meta property="og:description" content="Good day! Click About to know me!">
 <meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://li-mingshuang.github.io/images/og-cover.png">
 <meta property="article:author" content="Li Mingshuang">
 <meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://li-mingshuang.github.io/images/og-cover.png">
     
     
       
@@ -35,6 +37,19 @@
     
     <!-- title -->
     <title>Writing: 2023/10</title>
+    <!-- theme: 在首屏绘制前定好明暗，避免闪烁 -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var sys = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+          var theme = saved === 'light' || saved === 'dark' ? saved : sys;
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
     <!-- async scripts -->
     <!-- Google Analytics -->
 
@@ -46,41 +61,49 @@
     
 <link rel="stylesheet" href="/css/style.css">
 
+    
+<link rel="stylesheet" href="/css/design.css">
+
     <!-- persian styles -->
     
     <!-- rss -->
     
     
+      <link rel="alternate" href="/atom.xml" title="Li Mingshuang" type="application/atom+xml" />
+    
 	<!-- mathjax -->
 	
-		<script type="text/x-mathjax-config">
-		  MathJax.Hub.Config({
-			tex2jax: {
-			  skipTags: ['script', 'noscript', 'style', 'textarea', 'pre'],
-			  inlineMath: [['$','$']]
-			}
-		  });
-		</script>
-		<script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=TeX-MML-AM_CHTML' async></script>
+	
 	
 <meta name="generator" content="Hexo 6.3.0"></head>
 
 <body class="max-width mx-auto px3 ltr">
-    
     <div class="content index py4 ">
         
-          <header id="header">
-  <a class="u-url u-uid" href="/">
+        <header id="header">
   
-    
-      <img id="logo" alt class="u-logo" src="/images/logo.png" />
-    
+  <div class="term-titlebar">
+    <a class="u-url u-uid term-session" href="/">
+      
+        <canvas id="logo-canvas" class="u-logo" role="img"
+          aria-label="Li Mingshuang logo"></canvas>
+        <noscript>
+          <img id="logo" alt class="u-logo" src="/images/logo.png" />
+        </noscript>
+      
+      <span class="term-host">li-mingshuang@blog</span><span class="term-colon">:</span><span class="term-path">~</span>
+    </a>
+    <button id="theme-toggle" class="term-toggle" type="button"
+      aria-label="Toggle light/dark theme" title="Toggle light/dark theme">
+      <span class="term-toggle-key">theme</span><span class="term-toggle-eq">=</span><span class="term-toggle-val" data-theme-label>dark</span>
+    </button>
+    <span class="term-tty">tty1</span>
+  </div>
+
   
-    <div id="title">
-      <h1 class="p-name">Li Mingshuang</h1>
-    </div>
-  </a>
   <div id="nav">
+    <span class="term-prompt" aria-hidden="true">$</span>
+    <span class="term-cmd">cd</span>
     <ul>
       <li class="icon">
         <a href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-2x"></i></a>
@@ -99,7 +122,14 @@
 </header>
 
         
-        <div id="archive">
+<div class="term-line term-head">
+  <span class="term-prompt">$</span>
+  <span class="term-cmd">ls</span>
+  <span class="term-arg">-lt</span>
+  <span class="term-arg">./posts</span>
+  <span class="term-note">3 files</span>
+</div>
+<div id="archive" class="term-out">
   <ul class="post-list">
     
     
@@ -184,29 +214,15 @@
 
 </div>
 
-        
         <footer id="footer">
-  <div class="footer-left">
-    Copyright &copy;
+  <div class="term-line term-foot">
+    <span class="term-prompt">$</span>
+    <span class="term-cmd">echo</span>
+    <span class="term-arg">"</span><span class="term-str">Copyright &copy;
     
     
     2022-2026
-    Li Mingshuang
-  </div>
-  <div class="footer-right">
-    <nav>
-      <ul>
-        <!--
-       --><li><a href="/">Home</a></li><!--
-     --><!--
-       --><li><a href="/about/">About</a></li><!--
-     --><!--
-       --><li><a href="/archives/">Writing</a></li><!--
-     --><!--
-       --><li><a href="/search/">Search</a></li><!--
-     -->
-      </ul>
-    </nav>
+    Li Mingshuang</span><span class="term-arg">"</span>
   </div>
 </footer>
 
@@ -230,6 +246,19 @@
 
 <script src="/js/main.js"></script>
 
+
+<script src="/js/theme-toggle.js"></script>
+
+
+<script src="/js/logo-pixels.js"></script>
+
+
+<script src="/js/logo-fracture.js"></script>
+
+
+
+
+
 <!-- search -->
 
 <!-- Baidu Analytics -->
@@ -239,6 +268,7 @@
 <!-- Disqus Comments -->
 
 <!-- utterances Comments -->
+
 
 </body>
 </html>

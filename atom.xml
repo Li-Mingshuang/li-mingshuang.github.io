@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <author>
+    <name>Li Mingshuang</name>
+  </author>
+  <generator uri="https://hexo.io/">Hexo</generator>
+  <icon>https://li-mingshuang.github.io/images/favicon-192x192.png</icon>
+  <id>https://li-mingshuang.github.io/</id>
+  <link href="https://li-mingshuang.github.io/" rel="alternate"/>
+  <link href="https://li-mingshuang.github.io/atom.xml" rel="self"/>
+  <rights>All rights reserved 2026, Li Mingshuang</rights>
+  <subtitle>Good day! Click About to know me!</subtitle>
+  <title>Li Mingshuang</title>
+  <updated>2026-08-16T23:30:00.000Z</updated>
+  <entry>
+    <author>
+      <name>Li Mingshuang</name>
+    </author>
+    <category term="规划" scheme="https://li-mingshuang.github.io/tags/%E8%A7%84%E5%88%92/"/>
+    <id>https://li-mingshuang.github.io/2026/08/16/2026-08-16-2026%E8%A7%84%E5%88%92/</id>
+    <link href="https://li-mingshuang.github.io/2026/08/16/2026-08-16-2026%E8%A7%84%E5%88%92/"/>
+    <published>2026-08-16T23:30:00.000Z</published>
+    <summary>
+      <![CDATA[<p>三件事（生活的基础）</p>
+<ol>
+<li>推荐算法：现在赚钱的技术</li>
+<li>大模型算法&amp;部署：之后赚钱的技术</li>
+<li>资产配置和投资：钱生钱的方法</li>
+</ol>
+<p>四件事（生命的基础）</p>
+<ol>
+<li>睡眠</li>]]>
+    </summary>
+    <title>2026规划</title>
+    <updated>2026-08-16T23:30:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Li Mingshuang</name>
+    </author>
+    <category term="社会关系" scheme="https://li-mingshuang.github.io/tags/%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB/"/>
+    <id>https://li-mingshuang.github.io/2026/08/16/2026-08-16-%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/</id>
+    <link href="https://li-mingshuang.github.io/2026/08/16/2026-08-16-%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/"/>
+    <published>2026-08-16T23:30:00.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="社会关系管理调研报告"><a href="#社会关系管理调研报告" class="headerlink"]]>
+    </summary>
+    <title>社会关系管理调研报告</title>
+    <updated>2026-08-16T23:30:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Li Mingshuang</name>
+    </author>
+    <id>https://li-mingshuang.github.io/2026/04/04/260404-%E5%B0%8F%E5%8C%97%E5%85%AC%E5%9B%AD%E6%A8%B1%E8%8A%B1/</id>
+    <link href="https://li-mingshuang.github.io/2026/04/04/260404-%E5%B0%8F%E5%8C%97%E5%85%AC%E5%9B%AD%E6%A8%B1%E8%8A%B1/"/>
+    <published>2026-04-04T20:44:20.000Z</published>
+    <summary>
+      <![CDATA[<p><img src="/../images/260404-%E5%B0%8F%E5%8C%97%E5%85%AC%E5%9B%AD%E6%A8%B1%E8%8A%B1-1775314509156.webp"><img]]>
+    </summary>
+    <title>260404_小北公园樱花</title>
+    <updated>2026-04-04T20:44:20.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Li Mingshuang</name>
+    </author>
+    <id>https://li-mingshuang.github.io/2024/05/23/PCC%20-%20Using%20Git%20for%20Version%20Control/</id>
+    <link href="https://li-mingshuang.github.io/2024/05/23/PCC%20-%20Using%20Git%20for%20Version%20Control/"/>
+    <published>2024-05-23T15:38:15.000Z</published>
+    <summary>
+      <![CDATA[<p><strong>Using Git for Version Control</strong><br>（*[Eric_Matthes]_Python_Crash_Course 2nd* - Appendix D ）</p>
+<h2]]>
+    </summary>
+    <title>PCC - Using Git for Version Control</title>
+    <updated>2024-05-23T15:38:15.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Li Mingshuang</name>
+    </author>
+    <category term="Math/Possibility" scheme="https://li-mingshuang.github.io/tags/Math-Possibility/"/>
+    <id>https://li-mingshuang.github.io/2024/01/12/3B1B-%E4%B8%BA%E4%BB%80%E4%B9%88%E6%AD%A3%E6%80%81%E5%88%86%E5%B8%83%E9%87%8C%E4%BC%9A%E6%9C%89%E4%B8%80%E4%B8%AA%CF%80%EF%BC%9F%EF%BC%88%E4%B8%8D%E6%AD%A2%E6%98%AF%E7%A7%AF%E5%88%86%E6%8A%80%E5%B7%A7%EF%BC%89/</id>
+    <link href="https://li-mingshuang.github.io/2024/01/12/3B1B-%E4%B8%BA%E4%BB%80%E4%B9%88%E6%AD%A3%E6%80%81%E5%88%86%E5%B8%83%E9%87%8C%E4%BC%9A%E6%9C%89%E4%B8%80%E4%B8%AA%CF%80%EF%BC%9F%EF%BC%88%E4%B8%8D%E6%AD%A2%E6%98%AF%E7%A7%AF%E5%88%86%E6%8A%80%E5%B7%A7%EF%BC%89/"/>
+    <published>2024-01-12T23:10:45.000Z</published>
+    <summary>
+      <![CDATA[<p><a href="https://www.bilibili.com/video/BV1wu411W7uU">【官方双语】为什么正态分布里会有一个π？（不止是积分技巧）_哔哩哔哩_bilibili</a></p>
+<h2 id="本节课主题"><a]]>
+    </summary>
+    <title>3B1B-为什么正态分布里会有一个π？（不止是积分技巧）</title>
+    <updated>2024-01-12T23:10:45.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Li Mingshuang</name>
+    </author>
+    <category term="journal" scheme="https://li-mingshuang.github.io/tags/journal/"/>
+    <id>https://li-mingshuang.github.io/2023/12/05/%E6%97%A5%E5%BF%97/231205-%E5%91%A8%E4%BA%8C/</id>
+    <link href="https://li-mingshuang.github.io/2023/12/05/%E6%97%A5%E5%BF%97/231205-%E5%91%A8%E4%BA%8C/"/>
+    <published>2023-12-05T23:41:27.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="完成内容"><a href="#完成内容" class="headerlink"]]>
+    </summary>
+    <title>231205-周二</title>
+    <updated>2023-12-05T23:41:27.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Li Mingshuang</name>
+    </author>
+    <category term="blog" scheme="https://li-mingshuang.github.io/tags/blog/"/>
+    <id>https://li-mingshuang.github.io/2023/12/05/hexo-cactus%E5%8D%9A%E5%AE%A2%E5%AD%97%E4%BD%93%E8%AE%BE%E7%BD%AE/</id>
+    <link href="https://li-mingshuang.github.io/2023/12/05/hexo-cactus%E5%8D%9A%E5%AE%A2%E5%AD%97%E4%BD%93%E8%AE%BE%E7%BD%AE/"/>
+    <published>2023-12-05T22:45:55.000Z</published>
+    <summary>
+      <![CDATA[<ol>
+<li><p>在该文件中添加字体</p>
+<ul>
+<li><code>D:\myFiles\blog\themes\cactus\source\css\_fonts.styl</code></li>
+<li>可以使用gpt辅助生成代码<figure]]>
+    </summary>
+    <title>Hexo-Cactus博客字体设置</title>
+    <updated>2023-12-05T22:45:55.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Li Mingshuang</name>
+    </author>
+    <category term="VR" scheme="https://li-mingshuang.github.io/tags/VR/"/>
+    <id>https://li-mingshuang.github.io/2023/12/05/Quest-Unity%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA/</id>
+    <link href="https://li-mingshuang.github.io/2023/12/05/Quest-Unity%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA/"/>
+    <published>2023-12-05T13:40:50.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="需安装软件"><a href="#需安装软件" class="headerlink"]]>
+    </summary>
+    <title>Quest-Unity开发环境搭建</title>
+    <updated>2023-12-05T13:40:50.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Li Mingshuang</name>
+    </author>
+    <category term="Math/Possibility" scheme="https://li-mingshuang.github.io/tags/Math-Possibility/"/>
+    <id>https://li-mingshuang.github.io/2023/11/21/3B1B-%E4%BD%86%E6%98%AF%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86%EF%BC%9F/</id>
+    <link href="https://li-mingshuang.github.io/2023/11/21/3B1B-%E4%BD%86%E6%98%AF%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86%EF%BC%9F/"/>
+    <published>2023-11-21T14:48:15.000Z</published>
+    <summary>
+      <![CDATA[<p><a href="https://www.bilibili.com/video/BV1gh4y1W7ag/">【官方双语】但是什么是中心极限定理？_哔哩哔哩_bilibili</a></p>
+<h2 id="通过模拟展示中心极限定理"><a]]>
+    </summary>
+    <title>3B1B-但是什么是中心极限定理？</title>
+    <updated>2023-11-21T14:48:15.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Li Mingshuang</name>
+    </author>
+    <category term="论文写作" scheme="https://li-mingshuang.github.io/tags/%E8%AE%BA%E6%96%87%E5%86%99%E4%BD%9C/"/>
+    <id>https://li-mingshuang.github.io/2023/11/05/How%20to%20Write%20a%20Paper%20in%20a%20Weekend%20(By%20Prof.%20Pete%20Carr)/</id>
+    <link href="https://li-mingshuang.github.io/2023/11/05/How%20to%20Write%20a%20Paper%20in%20a%20Weekend%20(By%20Prof.%20Pete%20Carr)/"/>
+    <published>2023-11-05T15:24:08.000Z</published>
+    <summary>
+      <![CDATA[<p><a href="https://www.youtube.com/watch?app=desktop&v=UY7sVKJPTMA">How to Write a Paper in a Weekend (By Prof. Pete Carr) -]]>
+    </summary>
+    <title>How to Write a Paper in a Weekend (By Prof. Pete Carr)</title>
+    <updated>2023-11-05T15:24:08.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Li Mingshuang</name>
+    </author>
+    <category term="plan" scheme="https://li-mingshuang.github.io/tags/plan/"/>
+    <id>https://li-mingshuang.github.io/2023/10/23/%E7%A0%94%E7%A9%B6%E7%94%9F%E6%B8%85%E5%8D%95/</id>
+    <link href="https://li-mingshuang.github.io/2023/10/23/%E7%A0%94%E7%A9%B6%E7%94%9F%E6%B8%85%E5%8D%95/"/>
+    <published>2023-10-23T14:41:33.000Z</published>
+    <summary>
+      <![CDATA[<p><strong>研究生毕业（2024.6）之前一定要完成的事情</strong></p>
+<ul>
+<li>毕业&amp;将来<ul>
+<li><input disabled="" type="checkbox"> 完成毕业论文</li>
+<li><input]]>
+    </summary>
+    <title>研究生清单</title>
+    <updated>2023-10-23T14:41:33.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Li Mingshuang</name>
+    </author>
+    <category term="DL" scheme="https://li-mingshuang.github.io/tags/DL/"/>
+    <category term="Diffusion" scheme="https://li-mingshuang.github.io/tags/Diffusion/"/>
+    <id>https://li-mingshuang.github.io/2023/10/03/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/</id>
+    <link href="https://li-mingshuang.github.io/2023/10/03/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/"/>
+    <published>2023-10-03T21:16:58.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="扩散模型-Diffusion-Model【李宏毅2023】"><a href="#扩散模型-Diffusion-Model【李宏毅2023】" class="headerlink" title="扩散模型 - Diffusion]]>
+    </summary>
+    <title>李宏毅Diffusion课程笔记</title>
+    <updated>2023-10-03T21:16:58.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Li Mingshuang</name>
+    </author>
+    <category term="solution" scheme="https://li-mingshuang.github.io/tags/solution/"/>
+    <category term="tool" scheme="https://li-mingshuang.github.io/tags/tool/"/>
+    <id>https://li-mingshuang.github.io/2023/10/03/Excel%EF%BC%9A%E7%BB%9F%E8%AE%A1%E5%8C%85%E5%90%AB%E7%89%B9%E5%AE%9A%E6%96%87%E6%9C%AC%E7%9A%84%E5%8D%95%E5%85%83%E6%A0%BC%E6%95%B0%E9%87%8F/</id>
+    <link href="https://li-mingshuang.github.io/2023/10/03/Excel%EF%BC%9A%E7%BB%9F%E8%AE%A1%E5%8C%85%E5%90%AB%E7%89%B9%E5%AE%9A%E6%96%87%E6%9C%AC%E7%9A%84%E5%8D%95%E5%85%83%E6%A0%BC%E6%95%B0%E9%87%8F/"/>
+    <published>2023-10-03T21:14:22.000Z</published>
+    <summary>
+      <![CDATA[<p><strong>本文根据gpt3.5回答撰写</strong>  </p>
+<p>如果你希望统计包含目标文本的单元格数量，并计入合并单元格合并前的数量，可以使用以下的 VBA 代码来实现：</p>
+<p>vba</p>
+<figure class="highlight]]>
+    </summary>
+    <title>Excel：统计包含特定文本的单元格数量</title>
+    <updated>2023-10-03T21:14:22.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Li Mingshuang</name>
+    </author>
+    <category term="about" scheme="https://li-mingshuang.github.io/tags/about/"/>
+    <id>https://li-mingshuang.github.io/2023/09/19/%E6%84%9F%E8%B0%A2%E8%AE%BF%E9%97%AE%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2/</id>
+    <link href="https://li-mingshuang.github.io/2023/09/19/%E6%84%9F%E8%B0%A2%E8%AE%BF%E9%97%AE%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2/"/>
+    <published>2023-09-19T15:45:54.000Z</published>
+    <summary>
+      <![CDATA[<p>感谢您访问我的博客，如果您是最近访问的，那么您一定是面试官吧，非常感谢您抽出时间访问。</p>
+<p>如您所见，本博客目前内容并不是很丰富，前面主要是记录自己的一些工作小结。</p>
+<p>博客的后续计划是：打造技术型博客，在保留工作小结的基础上，逐步将自己本地笔记整理发布]]>
+    </summary>
+    <title>感谢访问我的博客</title>
+    <updated>2023-09-19T15:45:54.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Li Mingshuang</name>
+    </author>
+    <category term="journal" scheme="https://li-mingshuang.github.io/tags/journal/"/>
+    <id>https://li-mingshuang.github.io/2023/05/04/%E6%97%A5%E5%BF%97/230503/</id>
+    <link href="https://li-mingshuang.github.io/2023/05/04/%E6%97%A5%E5%BF%97/230503/"/>
+    <published>2023-05-04T02:24:30.000Z</published>
+    <summary>
+      <![CDATA[<ol>
+<li><p>练字</p>
+</li>
+<li><p>背单词</p>
+</li>
+<li><p>使用excel分析实验结果</p>
+<ol>
+<li><p>各项指标之间的关系</p>
+</li>
+<li><p>优化目标</p>
+</li>
+</ol>
+</li>
+<li]]>
+    </summary>
+    <title>230503</title>
+    <updated>2023-05-04T02:24:30.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Li Mingshuang</name>
+    </author>
+    <category term="journal" scheme="https://li-mingshuang.github.io/tags/journal/"/>
+    <id>https://li-mingshuang.github.io/2023/05/03/%E6%97%A5%E5%BF%97/230502/</id>
+    <link href="https://li-mingshuang.github.io/2023/05/03/%E6%97%A5%E5%BF%97/230502/"/>
+    <published>2023-05-03T02:23:55.000Z</published>
+    <summary>
+      <![CDATA[<ol>
+<li><p>检索支气管分割代码，粗读和总结一篇。</p>
+</li>
+<li><p>修改好结合unimatch方法的代码。</p>
+</li>
+<li><p>练字。</p>
+</li>
+<li><p>背单词。</p>
+</li>
+<li><p>onenote中开了一个]]>
+    </summary>
+    <title>230502</title>
+    <updated>2023-05-03T02:23:55.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Li Mingshuang</name>
+    </author>
+    <category term="journal" scheme="https://li-mingshuang.github.io/tags/journal/"/>
+    <id>https://li-mingshuang.github.io/2023/04/29/%E6%97%A5%E5%BF%97/230429/</id>
+    <link href="https://li-mingshuang.github.io/2023/04/29/%E6%97%A5%E5%BF%97/230429/"/>
+    <published>2023-04-29T03:45:44.000Z</published>
+    <summary>
+      <![CDATA[<ol>
+<li><p>写支气管论文实验和总结</p>
+</li>
+<li><p>和yy师姐讨论实验安排和写论文思路</p>
+</li>
+<li><p>备份iphone相册内容（从最新至22.7）：</p>
+<ol>
+<li><p>完善备份相册内容相关代码</p>
+<ol>
+<l]]>
+    </summary>
+    <title>230429</title>
+    <updated>2023-04-29T03:45:44.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Li Mingshuang</name>
+    </author>
+    <category term="journal" scheme="https://li-mingshuang.github.io/tags/journal/"/>
+    <id>https://li-mingshuang.github.io/2022/10/31/%E6%97%A5%E5%BF%97/221030-%E5%91%A8%E6%97%A5/</id>
+    <link href="https://li-mingshuang.github.io/2022/10/31/%E6%97%A5%E5%BF%97/221030-%E5%91%A8%E6%97%A5/"/>
+    <published>2022-10-31T00:00:41.000Z</published>
+    <summary>
+      <![CDATA[<p>    今日无战事。</p>
+<p>    主要看毒枭，好看极了；其次看了下ti11，都是很快一边倒的局势，没太大意思。</p>
+<h3 id="明日计划"><a href="#明日计划" class="headerlink"]]>
+    </summary>
+    <title>221030-周日</title>
+    <updated>2022-10-31T00:00:41.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Li Mingshuang</name>
+    </author>
+    <category term="journal" scheme="https://li-mingshuang.github.io/tags/journal/"/>
+    <id>https://li-mingshuang.github.io/2022/10/30/%E6%97%A5%E5%BF%97/221029-%E5%91%A8%E5%85%AD/</id>
+    <link href="https://li-mingshuang.github.io/2022/10/30/%E6%97%A5%E5%BF%97/221029-%E5%91%A8%E5%85%AD/"/>
+    <published>2022-10-30T00:58:02.000Z</published>
+    <summary>
+      <![CDATA[<p>    今天既没有学些什么也没有完成些什么，而是看了下剧看了下比赛，然后和同学去看了下迎新晚会。</p>
+<h3 id="明日计划"><a href="#明日计划" class="headerlink"]]>
+    </summary>
+    <title>221029-周六</title>
+    <updated>2022-10-30T00:58:02.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Li Mingshuang</name>
+    </author>
+    <category term="journal" scheme="https://li-mingshuang.github.io/tags/journal/"/>
+    <id>https://li-mingshuang.github.io/2022/10/30/%E6%97%A5%E5%BF%97/221028-%E5%91%A8%E4%BA%94/</id>
+    <link href="https://li-mingshuang.github.io/2022/10/30/%E6%97%A5%E5%BF%97/221028-%E5%91%A8%E4%BA%94/"/>
+    <published>2022-10-30T00:48:14.000Z</published>
+    <summary>
+      <![CDATA[<h3 id="完成"><a href="#完成" class="headerlink" title="完成"></a>完成</h3><ol>
+<li><p>配置好stable]]>
+    </summary>
+    <title>221028-周五</title>
+    <updated>2022-10-30T00:48:14.000Z</updated>
+  </entry>
+</feed>

@@ -13,11 +13,13 @@
 <meta property="og:site_name" content="Li Mingshuang">
 <meta property="og:description" content="感谢您访问我的博客，如果您是最近访问的，那么您一定是面试官吧，非常感谢您抽出时间访问。 如您所见，本博客目前内容并不是很丰富，前面主要是记录自己的一些工作小结。 博客的后续计划是：打造技术型博客，在保留工作小结的基础上，逐步将自己本地笔记整理发布于此博客，内容包括：CV科研、Pytorch和Python技术、其他工具使用总结等。 祝您生活愉快、工作顺利！">
 <meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://li-mingshuang.github.io/images/og-cover.png">
 <meta property="article:published_time" content="2023-09-19T15:45:54.000Z">
 <meta property="article:modified_time" content="2023-09-19T15:45:54.000Z">
 <meta property="article:author" content="Li Mingshuang">
 <meta property="article:tag" content="about">
 <meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://li-mingshuang.github.io/images/og-cover.png">
     
     
       
@@ -38,6 +40,19 @@
     
     <!-- title -->
     <title>感谢访问我的博客</title>
+    <!-- theme: 在首屏绘制前定好明暗，避免闪烁 -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var sys = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+          var theme = saved === 'light' || saved === 'dark' ? saved : sys;
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
     <!-- async scripts -->
     <!-- Google Analytics -->
 
@@ -49,90 +64,75 @@
     
 <link rel="stylesheet" href="/css/style.css">
 
+    
+<link rel="stylesheet" href="/css/design.css">
+
     <!-- persian styles -->
     
     <!-- rss -->
     
     
+      <link rel="alternate" href="/atom.xml" title="Li Mingshuang" type="application/atom+xml" />
+    
 	<!-- mathjax -->
 	
-		<script type="text/x-mathjax-config">
-		  MathJax.Hub.Config({
-			tex2jax: {
-			  skipTags: ['script', 'noscript', 'style', 'textarea', 'pre'],
-			  inlineMath: [['$','$']]
-			}
-		  });
-		</script>
-		<script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=TeX-MML-AM_CHTML' async></script>
+	
 	
 <meta name="generator" content="Hexo 6.3.0"></head>
 
 <body class="max-width mx-auto px3 ltr">
-    
-      <div id="header-post">
-  <a id="menu-icon" href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-lg"></i></a>
-  <a id="menu-icon-tablet" href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-lg"></i></a>
-  <a id="top-icon-tablet" href="#" aria-label="Top" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');" style="display:none;"><i class="fa-solid fa-chevron-up fa-lg"></i></a>
-  <span id="menu">
-    <span id="nav">
-      <ul>
-        <!--
-       --><li><a href="/">Home</a></li><!--
-     --><!--
-       --><li><a href="/about/">About</a></li><!--
-     --><!--
-       --><li><a href="/archives/">Writing</a></li><!--
-     --><!--
-       --><li><a href="/search/">Search</a></li><!--
-     -->
-      </ul>
-    </span>
-    <br/>
-    <span id="actions">
-      <ul>
-        
-        <li><a class="icon" aria-label="Previous post" href="/2023/10/03/Excel%EF%BC%9A%E7%BB%9F%E8%AE%A1%E5%8C%85%E5%90%AB%E7%89%B9%E5%AE%9A%E6%96%87%E6%9C%AC%E7%9A%84%E5%8D%95%E5%85%83%E6%A0%BC%E6%95%B0%E9%87%8F/"><i class="fa-solid fa-chevron-left" aria-hidden="true" onmouseover="$('#i-prev').toggle();" onmouseout="$('#i-prev').toggle();"></i></a></li>
-        
-        
-        <li><a class="icon" aria-label="Next post" href="/2023/05/04/%E6%97%A5%E5%BF%97/230503/"><i class="fa-solid fa-chevron-right" aria-hidden="true" onmouseover="$('#i-next').toggle();" onmouseout="$('#i-next').toggle();"></i></a></li>
-        
-        <li><a class="icon" aria-label="Back to top" href="#" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');"><i class="fa-solid fa-chevron-up" aria-hidden="true" onmouseover="$('#i-top').toggle();" onmouseout="$('#i-top').toggle();"></i></a></li>
-        <li><a class="icon" aria-label="Share post" href="#"><i class="fa-solid fa-share-alt" aria-hidden="true" onmouseover="$('#i-share').toggle();" onmouseout="$('#i-share').toggle();" onclick="$('#share').toggle();return false;"></i></a></li>
-      </ul>
-      <span id="i-prev" class="info" style="display:none;">Previous post</span>
-      <span id="i-next" class="info" style="display:none;">Next post</span>
-      <span id="i-top" class="info" style="display:none;">Back to top</span>
-      <span id="i-share" class="info" style="display:none;">Share post</span>
-    </span>
-    <br/>
-    <div id="share" style="display: none">
-      <ul>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.facebook.com/sharer.php?u=https://li-mingshuang.github.io/2023/09/19/%E6%84%9F%E8%B0%A2%E8%AE%BF%E9%97%AE%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2/"><i class="fab fa-facebook " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://twitter.com/share?url=https://li-mingshuang.github.io/2023/09/19/%E6%84%9F%E8%B0%A2%E8%AE%BF%E9%97%AE%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2/&text=感谢访问我的博客"><i class="fab fa-twitter " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.linkedin.com/shareArticle?url=https://li-mingshuang.github.io/2023/09/19/%E6%84%9F%E8%B0%A2%E8%AE%BF%E9%97%AE%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2/&title=感谢访问我的博客"><i class="fab fa-linkedin " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://pinterest.com/pin/create/bookmarklet/?url=https://li-mingshuang.github.io/2023/09/19/%E6%84%9F%E8%B0%A2%E8%AE%BF%E9%97%AE%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2/&is_video=false&description=感谢访问我的博客"><i class="fab fa-pinterest " aria-hidden="true"></i></a></li>
-  <li><a class="icon" href="mailto:?subject=感谢访问我的博客&body=Check out this article: https://li-mingshuang.github.io/2023/09/19/%E6%84%9F%E8%B0%A2%E8%AE%BF%E9%97%AE%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2/"><i class="fa-solid fa-envelope " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://getpocket.com/save?url=https://li-mingshuang.github.io/2023/09/19/%E6%84%9F%E8%B0%A2%E8%AE%BF%E9%97%AE%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2/&title=感谢访问我的博客"><i class="fab fa-get-pocket " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://reddit.com/submit?url=https://li-mingshuang.github.io/2023/09/19/%E6%84%9F%E8%B0%A2%E8%AE%BF%E9%97%AE%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2/&title=感谢访问我的博客"><i class="fab fa-reddit " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.stumbleupon.com/submit?url=https://li-mingshuang.github.io/2023/09/19/%E6%84%9F%E8%B0%A2%E8%AE%BF%E9%97%AE%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2/&title=感谢访问我的博客"><i class="fab fa-stumbleupon " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://digg.com/submit?url=https://li-mingshuang.github.io/2023/09/19/%E6%84%9F%E8%B0%A2%E8%AE%BF%E9%97%AE%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2/&title=感谢访问我的博客"><i class="fab fa-digg " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.tumblr.com/share/link?url=https://li-mingshuang.github.io/2023/09/19/%E6%84%9F%E8%B0%A2%E8%AE%BF%E9%97%AE%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2/&name=感谢访问我的博客&description="><i class="fab fa-tumblr " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://news.ycombinator.com/submitlink?u=https://li-mingshuang.github.io/2023/09/19/%E6%84%9F%E8%B0%A2%E8%AE%BF%E9%97%AE%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2/&t=感谢访问我的博客"><i class="fab fa-hacker-news " aria-hidden="true"></i></a></li>
-</ul>
-
-    </div>
-    <div id="toc">
-      
-    </div>
-  </span>
-</div>
-
-    
     <div class="content index py4 ">
         
-        <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
-  <header>
+        <header id="header">
+  
+  <div class="term-titlebar">
+    <a class="u-url u-uid term-session" href="/">
+      
+        <canvas id="logo-canvas" class="u-logo" role="img"
+          aria-label="Li Mingshuang logo"></canvas>
+        <noscript>
+          <img id="logo" alt class="u-logo" src="/images/logo.png" />
+        </noscript>
+      
+      <span class="term-host">li-mingshuang@blog</span><span class="term-colon">:</span><span class="term-path">~</span>
+    </a>
+    <button id="theme-toggle" class="term-toggle" type="button"
+      aria-label="Toggle light/dark theme" title="Toggle light/dark theme">
+      <span class="term-toggle-key">theme</span><span class="term-toggle-eq">=</span><span class="term-toggle-val" data-theme-label>dark</span>
+    </button>
+    <span class="term-tty">tty1</span>
+  </div>
+
+  
+  <div id="nav">
+    <span class="term-prompt" aria-hidden="true">$</span>
+    <span class="term-cmd">cd</span>
+    <ul>
+      <li class="icon">
+        <a href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-2x"></i></a>
+      </li>
+      <!--
+     --><li><a href="/">Home</a></li><!--
+   --><!--
+     --><li><a href="/about/">About</a></li><!--
+   --><!--
+     --><li><a href="/archives/">Writing</a></li><!--
+   --><!--
+     --><li><a href="/search/">Search</a></li><!--
+   -->
+    </ul>
+  </div>
+</header>
+
+        
+
+
+
+  
+  
+
+<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+  <header class="term-out">
     
     <h1 class="posttitle p-name" itemprop="name headline">
         感谢访问我的博客
@@ -168,7 +168,10 @@
   </header>
   
 
-  <div class="content e-content" itemprop="articleBody">
+  
+  
+  
+  <div class="content e-content term-out" itemprop="articleBody">
     <p>感谢您访问我的博客，如果您是最近访问的，那么您一定是面试官吧，非常感谢您抽出时间访问。</p>
 <p>如您所见，本博客目前内容并不是很丰富，前面主要是记录自己的一些工作小结。</p>
 <p>博客的后续计划是：打造技术型博客，在保留工作小结的基础上，逐步将自己本地笔记整理发布于此博客，内容包括：CV科研、Pytorch和Python技术、其他工具使用总结等。</p>
@@ -178,79 +181,31 @@
 </article>
 
 
-
-        
-          <div id="footer-post-container">
-  <div id="footer-post">
-
-    <div id="nav-footer" style="display: none">
-      <ul>
-        
-          <li><a href="/">Home</a></li>
-        
-          <li><a href="/about/">About</a></li>
-        
-          <li><a href="/archives/">Writing</a></li>
-        
-          <li><a href="/search/">Search</a></li>
-        
-      </ul>
-    </div>
-
-    <div id="toc-footer" style="display: none">
+  <nav id="post-nav">
+    <span class="post-nav-prev">
       
-    </div>
+        <span class="post-nav-label">../</span><a href="/2023/10/03/Excel%EF%BC%9A%E7%BB%9F%E8%AE%A1%E5%8C%85%E5%90%AB%E7%89%B9%E5%AE%9A%E6%96%87%E6%9C%AC%E7%9A%84%E5%8D%95%E5%85%83%E6%A0%BC%E6%95%B0%E9%87%8F/">Excel：统计包含特定文本的单元格数量</a>
+      
+    </span>
+    <span class="post-nav-next">
+      
+        <a href="/2023/05/04/%E6%97%A5%E5%BF%97/230503/">230503</a><span class="post-nav-label">/..</span>
+      
+    </span>
+  </nav>
 
-    <div id="share-footer" style="display: none">
-      <ul>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.facebook.com/sharer.php?u=https://li-mingshuang.github.io/2023/09/19/%E6%84%9F%E8%B0%A2%E8%AE%BF%E9%97%AE%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2/"><i class="fab fa-facebook fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://twitter.com/share?url=https://li-mingshuang.github.io/2023/09/19/%E6%84%9F%E8%B0%A2%E8%AE%BF%E9%97%AE%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2/&text=感谢访问我的博客"><i class="fab fa-twitter fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.linkedin.com/shareArticle?url=https://li-mingshuang.github.io/2023/09/19/%E6%84%9F%E8%B0%A2%E8%AE%BF%E9%97%AE%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2/&title=感谢访问我的博客"><i class="fab fa-linkedin fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://pinterest.com/pin/create/bookmarklet/?url=https://li-mingshuang.github.io/2023/09/19/%E6%84%9F%E8%B0%A2%E8%AE%BF%E9%97%AE%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2/&is_video=false&description=感谢访问我的博客"><i class="fab fa-pinterest fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" href="mailto:?subject=感谢访问我的博客&body=Check out this article: https://li-mingshuang.github.io/2023/09/19/%E6%84%9F%E8%B0%A2%E8%AE%BF%E9%97%AE%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2/"><i class="fa-solid fa-envelope fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://getpocket.com/save?url=https://li-mingshuang.github.io/2023/09/19/%E6%84%9F%E8%B0%A2%E8%AE%BF%E9%97%AE%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2/&title=感谢访问我的博客"><i class="fab fa-get-pocket fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://reddit.com/submit?url=https://li-mingshuang.github.io/2023/09/19/%E6%84%9F%E8%B0%A2%E8%AE%BF%E9%97%AE%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2/&title=感谢访问我的博客"><i class="fab fa-reddit fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.stumbleupon.com/submit?url=https://li-mingshuang.github.io/2023/09/19/%E6%84%9F%E8%B0%A2%E8%AE%BF%E9%97%AE%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2/&title=感谢访问我的博客"><i class="fab fa-stumbleupon fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://digg.com/submit?url=https://li-mingshuang.github.io/2023/09/19/%E6%84%9F%E8%B0%A2%E8%AE%BF%E9%97%AE%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2/&title=感谢访问我的博客"><i class="fab fa-digg fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.tumblr.com/share/link?url=https://li-mingshuang.github.io/2023/09/19/%E6%84%9F%E8%B0%A2%E8%AE%BF%E9%97%AE%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2/&name=感谢访问我的博客&description="><i class="fab fa-tumblr fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://news.ycombinator.com/submitlink?u=https://li-mingshuang.github.io/2023/09/19/%E6%84%9F%E8%B0%A2%E8%AE%BF%E9%97%AE%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2/&t=感谢访问我的博客"><i class="fab fa-hacker-news fa-lg" aria-hidden="true"></i></a></li>
-</ul>
 
-    </div>
 
-    <div id="actions-footer">
-        <a id="menu" class="icon" href="#" onclick="$('#nav-footer').toggle();return false;"><i class="fa-solid fa-bars fa-lg" aria-hidden="true"></i> Menu</a>
-        <a id="toc" class="icon" href="#" onclick="$('#toc-footer').toggle();return false;"><i class="fa-solid fa-list fa-lg" aria-hidden="true"></i> TOC</a>
-        <a id="share" class="icon" href="#" onclick="$('#share-footer').toggle();return false;"><i class="fa-solid fa-share-alt fa-lg" aria-hidden="true"></i> Share</a>
-        <a id="top" style="display:none" class="icon" href="#" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');"><i class="fa-solid fa-chevron-up fa-lg" aria-hidden="true"></i> Top</a>
-    </div>
 
-  </div>
-</div>
-
-        
         <footer id="footer">
-  <div class="footer-left">
-    Copyright &copy;
+  <div class="term-line term-foot">
+    <span class="term-prompt">$</span>
+    <span class="term-cmd">echo</span>
+    <span class="term-arg">"</span><span class="term-str">Copyright &copy;
     
     
     2022-2026
-    Li Mingshuang
-  </div>
-  <div class="footer-right">
-    <nav>
-      <ul>
-        <!--
-       --><li><a href="/">Home</a></li><!--
-     --><!--
-       --><li><a href="/about/">About</a></li><!--
-     --><!--
-       --><li><a href="/archives/">Writing</a></li><!--
-     --><!--
-       --><li><a href="/search/">Search</a></li><!--
-     -->
-      </ul>
-    </nav>
+    Li Mingshuang</span><span class="term-arg">"</span>
   </div>
 </footer>
 
@@ -297,6 +252,23 @@
 
 <script src="/js/main.js"></script>
 
+
+<script src="/js/theme-toggle.js"></script>
+
+
+<script src="/js/logo-pixels.js"></script>
+
+
+<script src="/js/logo-fracture.js"></script>
+
+
+
+
+
+  
+<script src="/js/post-toc.js"></script>
+
+
 <!-- search -->
 
 <!-- Baidu Analytics -->
@@ -306,6 +278,7 @@
 <!-- Disqus Comments -->
 
 <!-- utterances Comments -->
+
 
 </body>
 </html>

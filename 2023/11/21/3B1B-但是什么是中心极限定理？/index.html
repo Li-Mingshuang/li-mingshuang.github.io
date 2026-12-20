@@ -13,11 +13,13 @@
 <meta property="og:site_name" content="Li Mingshuang">
 <meta property="og:description" content="【官方双语】但是什么是中心极限定理？_哔哩哔哩_bilibili 通过模拟展示中心极限定理 高尔顿钉板 高斯分布、正态分布 ? 杨辉三角 模拟掷骰子 偏心骰子 多个骰子和的概率分布计算过程为卷积计算 骰子越多，骰子和的概率分布曲线越像对称的正态分布曲线 分布的图像不断向右偏移 分布越来越宽（图像变得扁平）      均值和标准差 均值 Mean $\mu$ 分布的均值，描述了分布的重心 为随机变量">
 <meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://li-mingshuang.github.io/images/og-cover.png">
 <meta property="article:published_time" content="2023-11-21T14:48:15.000Z">
 <meta property="article:modified_time" content="2023-11-21T14:48:15.000Z">
 <meta property="article:author" content="Li Mingshuang">
 <meta property="article:tag" content="Math&#x2F;Possibility">
 <meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://li-mingshuang.github.io/images/og-cover.png">
     
     
       
@@ -38,6 +40,19 @@
     
     <!-- title -->
     <title>3B1B-但是什么是中心极限定理？</title>
+    <!-- theme: 在首屏绘制前定好明暗，避免闪烁 -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var sys = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+          var theme = saved === 'light' || saved === 'dark' ? saved : sys;
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
     <!-- async scripts -->
     <!-- Google Analytics -->
 
@@ -49,12 +64,19 @@
     
 <link rel="stylesheet" href="/css/style.css">
 
+    
+<link rel="stylesheet" href="/css/design.css">
+
     <!-- persian styles -->
     
     <!-- rss -->
     
     
+      <link rel="alternate" href="/atom.xml" title="Li Mingshuang" type="application/atom+xml" />
+    
 	<!-- mathjax -->
+	
+	
 	
 		<script type="text/x-mathjax-config">
 		  MathJax.Hub.Config({
@@ -69,70 +91,58 @@
 <meta name="generator" content="Hexo 6.3.0"></head>
 
 <body class="max-width mx-auto px3 ltr">
-    
-      <div id="header-post">
-  <a id="menu-icon" href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-lg"></i></a>
-  <a id="menu-icon-tablet" href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-lg"></i></a>
-  <a id="top-icon-tablet" href="#" aria-label="Top" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');" style="display:none;"><i class="fa-solid fa-chevron-up fa-lg"></i></a>
-  <span id="menu">
-    <span id="nav">
-      <ul>
-        <!--
-       --><li><a href="/">Home</a></li><!--
-     --><!--
-       --><li><a href="/about/">About</a></li><!--
-     --><!--
-       --><li><a href="/archives/">Writing</a></li><!--
-     --><!--
-       --><li><a href="/search/">Search</a></li><!--
-     -->
-      </ul>
-    </span>
-    <br/>
-    <span id="actions">
-      <ul>
-        
-        <li><a class="icon" aria-label="Previous post" href="/2023/12/05/Quest-Unity%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA/"><i class="fa-solid fa-chevron-left" aria-hidden="true" onmouseover="$('#i-prev').toggle();" onmouseout="$('#i-prev').toggle();"></i></a></li>
-        
-        
-        <li><a class="icon" aria-label="Next post" href="/2023/11/05/How%20to%20Write%20a%20Paper%20in%20a%20Weekend%20(By%20Prof.%20Pete%20Carr)/"><i class="fa-solid fa-chevron-right" aria-hidden="true" onmouseover="$('#i-next').toggle();" onmouseout="$('#i-next').toggle();"></i></a></li>
-        
-        <li><a class="icon" aria-label="Back to top" href="#" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');"><i class="fa-solid fa-chevron-up" aria-hidden="true" onmouseover="$('#i-top').toggle();" onmouseout="$('#i-top').toggle();"></i></a></li>
-        <li><a class="icon" aria-label="Share post" href="#"><i class="fa-solid fa-share-alt" aria-hidden="true" onmouseover="$('#i-share').toggle();" onmouseout="$('#i-share').toggle();" onclick="$('#share').toggle();return false;"></i></a></li>
-      </ul>
-      <span id="i-prev" class="info" style="display:none;">Previous post</span>
-      <span id="i-next" class="info" style="display:none;">Next post</span>
-      <span id="i-top" class="info" style="display:none;">Back to top</span>
-      <span id="i-share" class="info" style="display:none;">Share post</span>
-    </span>
-    <br/>
-    <div id="share" style="display: none">
-      <ul>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.facebook.com/sharer.php?u=https://li-mingshuang.github.io/2023/11/21/3B1B-%E4%BD%86%E6%98%AF%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86%EF%BC%9F/"><i class="fab fa-facebook " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://twitter.com/share?url=https://li-mingshuang.github.io/2023/11/21/3B1B-%E4%BD%86%E6%98%AF%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86%EF%BC%9F/&text=3B1B-但是什么是中心极限定理？"><i class="fab fa-twitter " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.linkedin.com/shareArticle?url=https://li-mingshuang.github.io/2023/11/21/3B1B-%E4%BD%86%E6%98%AF%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86%EF%BC%9F/&title=3B1B-但是什么是中心极限定理？"><i class="fab fa-linkedin " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://pinterest.com/pin/create/bookmarklet/?url=https://li-mingshuang.github.io/2023/11/21/3B1B-%E4%BD%86%E6%98%AF%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86%EF%BC%9F/&is_video=false&description=3B1B-但是什么是中心极限定理？"><i class="fab fa-pinterest " aria-hidden="true"></i></a></li>
-  <li><a class="icon" href="mailto:?subject=3B1B-但是什么是中心极限定理？&body=Check out this article: https://li-mingshuang.github.io/2023/11/21/3B1B-%E4%BD%86%E6%98%AF%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86%EF%BC%9F/"><i class="fa-solid fa-envelope " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://getpocket.com/save?url=https://li-mingshuang.github.io/2023/11/21/3B1B-%E4%BD%86%E6%98%AF%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86%EF%BC%9F/&title=3B1B-但是什么是中心极限定理？"><i class="fab fa-get-pocket " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://reddit.com/submit?url=https://li-mingshuang.github.io/2023/11/21/3B1B-%E4%BD%86%E6%98%AF%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86%EF%BC%9F/&title=3B1B-但是什么是中心极限定理？"><i class="fab fa-reddit " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.stumbleupon.com/submit?url=https://li-mingshuang.github.io/2023/11/21/3B1B-%E4%BD%86%E6%98%AF%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86%EF%BC%9F/&title=3B1B-但是什么是中心极限定理？"><i class="fab fa-stumbleupon " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://digg.com/submit?url=https://li-mingshuang.github.io/2023/11/21/3B1B-%E4%BD%86%E6%98%AF%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86%EF%BC%9F/&title=3B1B-但是什么是中心极限定理？"><i class="fab fa-digg " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.tumblr.com/share/link?url=https://li-mingshuang.github.io/2023/11/21/3B1B-%E4%BD%86%E6%98%AF%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86%EF%BC%9F/&name=3B1B-但是什么是中心极限定理？&description="><i class="fab fa-tumblr " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://news.ycombinator.com/submitlink?u=https://li-mingshuang.github.io/2023/11/21/3B1B-%E4%BD%86%E6%98%AF%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86%EF%BC%9F/&t=3B1B-但是什么是中心极限定理？"><i class="fab fa-hacker-news " aria-hidden="true"></i></a></li>
-</ul>
-
-    </div>
-    <div id="toc">
-      <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%80%9A%E8%BF%87%E6%A8%A1%E6%8B%9F%E5%B1%95%E7%A4%BA%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86"><span class="toc-number">1.</span> <span class="toc-text">通过模拟展示中心极限定理</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9D%87%E5%80%BC%E5%92%8C%E6%A0%87%E5%87%86%E5%B7%AE"><span class="toc-number">2.</span> <span class="toc-text">均值和标准差</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%9A%8F%E6%9C%BA%E5%8F%98%E9%87%8F%E9%87%87%E6%A0%B7N%E6%AC%A1%E6%80%BB%E5%92%8C%E7%9A%84%E5%9D%87%E5%80%BC%E5%92%8C%E6%96%B9%E5%B7%AE"><span class="toc-number">3.</span> <span class="toc-text">随机变量采样N次总和的均值和方差</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%AD%A3%E6%80%81%E5%88%86%E5%B8%83%E5%85%AC%E5%BC%8F%E7%9A%84%E6%8B%86%E8%A7%A3%E5%92%8C%E7%BB%84%E5%90%88"><span class="toc-number">4.</span> <span class="toc-text">正态分布公式的拆解和组合</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86"><span class="toc-number">5.</span> <span class="toc-text">中心极限定理</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%AF%BE%E5%90%8E%E9%97%AE%E9%A2%98"><span class="toc-number">6.</span> <span class="toc-text">课后问题</span></a></li></ol>
-    </div>
-  </span>
-</div>
-
-    
     <div class="content index py4 ">
         
-        <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
-  <header>
+        <header id="header">
+  
+  <div class="term-titlebar">
+    <a class="u-url u-uid term-session" href="/">
+      
+        <canvas id="logo-canvas" class="u-logo" role="img"
+          aria-label="Li Mingshuang logo"></canvas>
+        <noscript>
+          <img id="logo" alt class="u-logo" src="/images/logo.png" />
+        </noscript>
+      
+      <span class="term-host">li-mingshuang@blog</span><span class="term-colon">:</span><span class="term-path">~</span>
+    </a>
+    <button id="theme-toggle" class="term-toggle" type="button"
+      aria-label="Toggle light/dark theme" title="Toggle light/dark theme">
+      <span class="term-toggle-key">theme</span><span class="term-toggle-eq">=</span><span class="term-toggle-val" data-theme-label>dark</span>
+    </button>
+    <span class="term-tty">tty1</span>
+  </div>
+
+  
+  <div id="nav">
+    <span class="term-prompt" aria-hidden="true">$</span>
+    <span class="term-cmd">cd</span>
+    <ul>
+      <li class="icon">
+        <a href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-2x"></i></a>
+      </li>
+      <!--
+     --><li><a href="/">Home</a></li><!--
+   --><!--
+     --><li><a href="/about/">About</a></li><!--
+   --><!--
+     --><li><a href="/archives/">Writing</a></li><!--
+   --><!--
+     --><li><a href="/search/">Search</a></li><!--
+   -->
+    </ul>
+  </div>
+</header>
+
+        
+
+
+
+  
+  
+
+<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+  <header class="term-out">
     
     <h1 class="posttitle p-name" itemprop="name headline">
         3B1B-但是什么是中心极限定理？
@@ -168,7 +178,31 @@
   </header>
   
 
-  <div class="content e-content" itemprop="articleBody">
+  
+  
+  
+    <aside class="post-side">
+      
+      <details class="post-toc" open>
+        <summary class="post-toc-summary">
+          <span class="post-toc-cmd">grep -n</span>
+          <span class="post-toc-count">6</span>
+        </summary>
+        <nav aria-label="Table of contents">
+          <ul class="toc-list">
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#通过模拟展示中心极限定理">通过模拟展示中心极限定理</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#均值和标准差">均值和标准差</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#随机变量采样N次总和的均值和方差">随机变量采样N次总和的均值和方差</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#正态分布公式的拆解和组合">正态分布公式的拆解和组合</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#中心极限定理">中心极限定理</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#课后问题">课后问题</a></li>
+</ul>
+
+        </nav>
+      </details>
+    </aside>
+  
+  <div class="content e-content term-out" itemprop="articleBody">
     <p><a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1gh4y1W7ag/">【官方双语】但是什么是中心极限定理？_哔哩哔哩_bilibili</a></p>
 <h2 id="通过模拟展示中心极限定理"><a href="#通过模拟展示中心极限定理" class="headerlink" title="通过模拟展示中心极限定理"></a>通过模拟展示中心极限定理</h2><ul>
 <li>高尔顿钉板</li>
@@ -318,79 +352,31 @@
 </article>
 
 
+  <nav id="post-nav">
+    <span class="post-nav-prev">
+      
+        <span class="post-nav-label">../</span><a href="/2023/12/05/Quest-Unity%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA/">Quest-Unity开发环境搭建</a>
+      
+    </span>
+    <span class="post-nav-next">
+      
+        <a href="/2023/11/05/How%20to%20Write%20a%20Paper%20in%20a%20Weekend%20(By%20Prof.%20Pete%20Carr)/">How to Write a Paper in a Weekend (By Prof. Pete Carr)</a><span class="post-nav-label">/..</span>
+      
+    </span>
+  </nav>
 
-        
-          <div id="footer-post-container">
-  <div id="footer-post">
 
-    <div id="nav-footer" style="display: none">
-      <ul>
-        
-          <li><a href="/">Home</a></li>
-        
-          <li><a href="/about/">About</a></li>
-        
-          <li><a href="/archives/">Writing</a></li>
-        
-          <li><a href="/search/">Search</a></li>
-        
-      </ul>
-    </div>
 
-    <div id="toc-footer" style="display: none">
-      <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%80%9A%E8%BF%87%E6%A8%A1%E6%8B%9F%E5%B1%95%E7%A4%BA%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86"><span class="toc-number">1.</span> <span class="toc-text">通过模拟展示中心极限定理</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9D%87%E5%80%BC%E5%92%8C%E6%A0%87%E5%87%86%E5%B7%AE"><span class="toc-number">2.</span> <span class="toc-text">均值和标准差</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%9A%8F%E6%9C%BA%E5%8F%98%E9%87%8F%E9%87%87%E6%A0%B7N%E6%AC%A1%E6%80%BB%E5%92%8C%E7%9A%84%E5%9D%87%E5%80%BC%E5%92%8C%E6%96%B9%E5%B7%AE"><span class="toc-number">3.</span> <span class="toc-text">随机变量采样N次总和的均值和方差</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%AD%A3%E6%80%81%E5%88%86%E5%B8%83%E5%85%AC%E5%BC%8F%E7%9A%84%E6%8B%86%E8%A7%A3%E5%92%8C%E7%BB%84%E5%90%88"><span class="toc-number">4.</span> <span class="toc-text">正态分布公式的拆解和组合</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86"><span class="toc-number">5.</span> <span class="toc-text">中心极限定理</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%AF%BE%E5%90%8E%E9%97%AE%E9%A2%98"><span class="toc-number">6.</span> <span class="toc-text">课后问题</span></a></li></ol>
-    </div>
 
-    <div id="share-footer" style="display: none">
-      <ul>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.facebook.com/sharer.php?u=https://li-mingshuang.github.io/2023/11/21/3B1B-%E4%BD%86%E6%98%AF%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86%EF%BC%9F/"><i class="fab fa-facebook fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://twitter.com/share?url=https://li-mingshuang.github.io/2023/11/21/3B1B-%E4%BD%86%E6%98%AF%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86%EF%BC%9F/&text=3B1B-但是什么是中心极限定理？"><i class="fab fa-twitter fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.linkedin.com/shareArticle?url=https://li-mingshuang.github.io/2023/11/21/3B1B-%E4%BD%86%E6%98%AF%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86%EF%BC%9F/&title=3B1B-但是什么是中心极限定理？"><i class="fab fa-linkedin fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://pinterest.com/pin/create/bookmarklet/?url=https://li-mingshuang.github.io/2023/11/21/3B1B-%E4%BD%86%E6%98%AF%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86%EF%BC%9F/&is_video=false&description=3B1B-但是什么是中心极限定理？"><i class="fab fa-pinterest fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" href="mailto:?subject=3B1B-但是什么是中心极限定理？&body=Check out this article: https://li-mingshuang.github.io/2023/11/21/3B1B-%E4%BD%86%E6%98%AF%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86%EF%BC%9F/"><i class="fa-solid fa-envelope fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://getpocket.com/save?url=https://li-mingshuang.github.io/2023/11/21/3B1B-%E4%BD%86%E6%98%AF%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86%EF%BC%9F/&title=3B1B-但是什么是中心极限定理？"><i class="fab fa-get-pocket fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://reddit.com/submit?url=https://li-mingshuang.github.io/2023/11/21/3B1B-%E4%BD%86%E6%98%AF%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86%EF%BC%9F/&title=3B1B-但是什么是中心极限定理？"><i class="fab fa-reddit fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.stumbleupon.com/submit?url=https://li-mingshuang.github.io/2023/11/21/3B1B-%E4%BD%86%E6%98%AF%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86%EF%BC%9F/&title=3B1B-但是什么是中心极限定理？"><i class="fab fa-stumbleupon fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://digg.com/submit?url=https://li-mingshuang.github.io/2023/11/21/3B1B-%E4%BD%86%E6%98%AF%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86%EF%BC%9F/&title=3B1B-但是什么是中心极限定理？"><i class="fab fa-digg fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.tumblr.com/share/link?url=https://li-mingshuang.github.io/2023/11/21/3B1B-%E4%BD%86%E6%98%AF%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86%EF%BC%9F/&name=3B1B-但是什么是中心极限定理？&description="><i class="fab fa-tumblr fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://news.ycombinator.com/submitlink?u=https://li-mingshuang.github.io/2023/11/21/3B1B-%E4%BD%86%E6%98%AF%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86%EF%BC%9F/&t=3B1B-但是什么是中心极限定理？"><i class="fab fa-hacker-news fa-lg" aria-hidden="true"></i></a></li>
-</ul>
-
-    </div>
-
-    <div id="actions-footer">
-        <a id="menu" class="icon" href="#" onclick="$('#nav-footer').toggle();return false;"><i class="fa-solid fa-bars fa-lg" aria-hidden="true"></i> Menu</a>
-        <a id="toc" class="icon" href="#" onclick="$('#toc-footer').toggle();return false;"><i class="fa-solid fa-list fa-lg" aria-hidden="true"></i> TOC</a>
-        <a id="share" class="icon" href="#" onclick="$('#share-footer').toggle();return false;"><i class="fa-solid fa-share-alt fa-lg" aria-hidden="true"></i> Share</a>
-        <a id="top" style="display:none" class="icon" href="#" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');"><i class="fa-solid fa-chevron-up fa-lg" aria-hidden="true"></i> Top</a>
-    </div>
-
-  </div>
-</div>
-
-        
         <footer id="footer">
-  <div class="footer-left">
-    Copyright &copy;
+  <div class="term-line term-foot">
+    <span class="term-prompt">$</span>
+    <span class="term-cmd">echo</span>
+    <span class="term-arg">"</span><span class="term-str">Copyright &copy;
     
     
     2022-2026
-    Li Mingshuang
-  </div>
-  <div class="footer-right">
-    <nav>
-      <ul>
-        <!--
-       --><li><a href="/">Home</a></li><!--
-     --><!--
-       --><li><a href="/about/">About</a></li><!--
-     --><!--
-       --><li><a href="/archives/">Writing</a></li><!--
-     --><!--
-       --><li><a href="/search/">Search</a></li><!--
-     -->
-      </ul>
-    </nav>
+    Li Mingshuang</span><span class="term-arg">"</span>
   </div>
 </footer>
 
@@ -437,6 +423,23 @@
 
 <script src="/js/main.js"></script>
 
+
+<script src="/js/theme-toggle.js"></script>
+
+
+<script src="/js/logo-pixels.js"></script>
+
+
+<script src="/js/logo-fracture.js"></script>
+
+
+
+
+
+  
+<script src="/js/post-toc.js"></script>
+
+
 <!-- search -->
 
 <!-- Baidu Analytics -->
@@ -446,6 +449,7 @@
 <!-- Disqus Comments -->
 
 <!-- utterances Comments -->
+
 
 </body>
 </html>

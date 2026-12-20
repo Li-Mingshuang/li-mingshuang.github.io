@@ -13,13 +13,13 @@
 <meta property="og:site_name" content="Li Mingshuang">
 <meta property="og:description" content="标题一标题二标题三标题四标题五标题六第一段 第二段 斜体文本斜体文本粗体文本粗体文本粗斜体文本粗斜体文本 分隔线三个以上的星号、减号、下划线来建立(可以隔开)       删除线 文本 这是一个有下划线的文本 无序列表 第一项  第二项    第一项  第二项    第一项  第二项   有序列表 第一项  第二项   列表嵌套 第一项  a  b    第二项  a  b    第一项  a">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://li-mingshuang.github.io/%E5%9B%BE%E7%89%87%E7%9A%84%E9%93%BE%E6%8E%A5">
+<meta property="og:image" content="https://li-mingshuang.github.io/images/og-cover.png">
 <meta property="article:published_time" content="2022-08-26T14:18:52.000Z">
 <meta property="article:modified_time" content="2022-08-26T14:18:52.000Z">
 <meta property="article:author" content="Li Mingshuang">
 <meta property="article:tag" content="tool">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://li-mingshuang.github.io/%E5%9B%BE%E7%89%87%E7%9A%84%E9%93%BE%E6%8E%A5">
+<meta name="twitter:image" content="https://li-mingshuang.github.io/images/og-cover.png">
     
     
       
@@ -40,6 +40,19 @@
     
     <!-- title -->
     <title>my-first-blog</title>
+    <!-- theme: 在首屏绘制前定好明暗，避免闪烁 -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var sys = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+          var theme = saved === 'light' || saved === 'dark' ? saved : sys;
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
     <!-- async scripts -->
     <!-- Google Analytics -->
 
@@ -51,88 +64,78 @@
     
 <link rel="stylesheet" href="/css/style.css">
 
+    
+<link rel="stylesheet" href="/css/design.css">
+
     <!-- persian styles -->
     
     <!-- rss -->
     
     
+      <link rel="alternate" href="/atom.xml" title="Li Mingshuang" type="application/atom+xml" />
+    
 	<!-- mathjax -->
 	
-		<script type="text/x-mathjax-config">
-		  MathJax.Hub.Config({
-			tex2jax: {
-			  skipTags: ['script', 'noscript', 'style', 'textarea', 'pre'],
-			  inlineMath: [['$','$']]
-			}
-		  });
-		</script>
-		<script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=TeX-MML-AM_CHTML' async></script>
+	
 	
 <meta name="generator" content="Hexo 6.3.0"></head>
 
 <body class="max-width mx-auto px3 ltr">
-    
-      <div id="header-post">
-  <a id="menu-icon" href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-lg"></i></a>
-  <a id="menu-icon-tablet" href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-lg"></i></a>
-  <a id="top-icon-tablet" href="#" aria-label="Top" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');" style="display:none;"><i class="fa-solid fa-chevron-up fa-lg"></i></a>
-  <span id="menu">
-    <span id="nav">
-      <ul>
-        <!--
-       --><li><a href="/">Home</a></li><!--
-     --><!--
-       --><li><a href="/about/">About</a></li><!--
-     --><!--
-       --><li><a href="/archives/">Writing</a></li><!--
-     --><!--
-       --><li><a href="/search/">Search</a></li><!--
-     -->
-      </ul>
-    </span>
-    <br/>
-    <span id="actions">
-      <ul>
-        
-        <li><a class="icon" aria-label="Previous post" href="/2022/08/26/HEXO%E5%8D%9A%E5%AE%A2/"><i class="fa-solid fa-chevron-left" aria-hidden="true" onmouseover="$('#i-prev').toggle();" onmouseout="$('#i-prev').toggle();"></i></a></li>
-        
-        
-        <li><a class="icon" aria-label="Back to top" href="#" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');"><i class="fa-solid fa-chevron-up" aria-hidden="true" onmouseover="$('#i-top').toggle();" onmouseout="$('#i-top').toggle();"></i></a></li>
-        <li><a class="icon" aria-label="Share post" href="#"><i class="fa-solid fa-share-alt" aria-hidden="true" onmouseover="$('#i-share').toggle();" onmouseout="$('#i-share').toggle();" onclick="$('#share').toggle();return false;"></i></a></li>
-      </ul>
-      <span id="i-prev" class="info" style="display:none;">Previous post</span>
-      <span id="i-next" class="info" style="display:none;">Next post</span>
-      <span id="i-top" class="info" style="display:none;">Back to top</span>
-      <span id="i-share" class="info" style="display:none;">Share post</span>
-    </span>
-    <br/>
-    <div id="share" style="display: none">
-      <ul>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.facebook.com/sharer.php?u=https://li-mingshuang.github.io/2022/08/26/my-first-blog/"><i class="fab fa-facebook " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://twitter.com/share?url=https://li-mingshuang.github.io/2022/08/26/my-first-blog/&text=my-first-blog"><i class="fab fa-twitter " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.linkedin.com/shareArticle?url=https://li-mingshuang.github.io/2022/08/26/my-first-blog/&title=my-first-blog"><i class="fab fa-linkedin " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://pinterest.com/pin/create/bookmarklet/?url=https://li-mingshuang.github.io/2022/08/26/my-first-blog/&is_video=false&description=my-first-blog"><i class="fab fa-pinterest " aria-hidden="true"></i></a></li>
-  <li><a class="icon" href="mailto:?subject=my-first-blog&body=Check out this article: https://li-mingshuang.github.io/2022/08/26/my-first-blog/"><i class="fa-solid fa-envelope " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://getpocket.com/save?url=https://li-mingshuang.github.io/2022/08/26/my-first-blog/&title=my-first-blog"><i class="fab fa-get-pocket " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://reddit.com/submit?url=https://li-mingshuang.github.io/2022/08/26/my-first-blog/&title=my-first-blog"><i class="fab fa-reddit " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.stumbleupon.com/submit?url=https://li-mingshuang.github.io/2022/08/26/my-first-blog/&title=my-first-blog"><i class="fab fa-stumbleupon " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://digg.com/submit?url=https://li-mingshuang.github.io/2022/08/26/my-first-blog/&title=my-first-blog"><i class="fab fa-digg " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.tumblr.com/share/link?url=https://li-mingshuang.github.io/2022/08/26/my-first-blog/&name=my-first-blog&description="><i class="fab fa-tumblr " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://news.ycombinator.com/submitlink?u=https://li-mingshuang.github.io/2022/08/26/my-first-blog/&t=my-first-blog"><i class="fab fa-hacker-news " aria-hidden="true"></i></a></li>
-</ul>
-
-    </div>
-    <div id="toc">
-      <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#%E6%A0%87%E9%A2%98%E4%B8%80"><span class="toc-number">1.</span> <span class="toc-text">标题一</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%A0%87%E9%A2%98%E4%BA%8C"><span class="toc-number">1.1.</span> <span class="toc-text">标题二</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%A0%87%E9%A2%98%E4%B8%89"><span class="toc-number">1.1.1.</span> <span class="toc-text">标题三</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%A0%87%E9%A2%98%E5%9B%9B"><span class="toc-number">1.1.1.1.</span> <span class="toc-text">标题四</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E6%A0%87%E9%A2%98%E4%BA%94"><span class="toc-number">1.1.1.1.1.</span> <span class="toc-text">标题五</span></a><ol class="toc-child"><li class="toc-item toc-level-6"><a class="toc-link" href="#%E6%A0%87%E9%A2%98%E5%85%AD"><span class="toc-number">1.1.1.1.1.1.</span> <span class="toc-text">标题六</span></a></li></ol></li></ol></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%88%86%E9%9A%94%E7%BA%BF"><span class="toc-number">1.1.2.</span> <span class="toc-text">分隔线</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%97%A0%E5%BA%8F%E5%88%97%E8%A1%A8"><span class="toc-number">1.1.3.</span> <span class="toc-text">无序列表</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9C%89%E5%BA%8F%E5%88%97%E8%A1%A8"><span class="toc-number">1.1.4.</span> <span class="toc-text">有序列表</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%88%97%E8%A1%A8%E5%B5%8C%E5%A5%97"><span class="toc-number">1.1.5.</span> <span class="toc-text">列表嵌套</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81%E5%9D%97"><span class="toc-number">1.1.6.</span> <span class="toc-text">代码块</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%93%BE%E6%8E%A5%E6%8F%92%E5%85%A5"><span class="toc-number">1.1.7.</span> <span class="toc-text">链接插入</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%8F%92%E5%85%A5%E5%9B%BE%E7%89%87"><span class="toc-number">1.1.8.</span> <span class="toc-text">插入图片</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%8F%92%E5%85%A5%E8%A1%A8%E6%A0%BC"><span class="toc-number">1.1.9.</span> <span class="toc-text">插入表格</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%BD%AC%E4%B9%89%E5%AD%97%E7%AC%A6"><span class="toc-number">1.1.10.</span> <span class="toc-text">转义字符</span></a></li></ol></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E4%BA%95%E5%AD%97%E5%8F%B7"><span class="toc-number">2.</span> <span class="toc-text">井字号</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%A9%BA%E8%A1%8C"><span class="toc-number">2.0.1.</span> <span class="toc-text">空行</span></a></li></ol></li></ol></li></ol>
-    </div>
-  </span>
-</div>
-
-    
     <div class="content index py4 ">
         
-        <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
-  <header>
+        <header id="header">
+  
+  <div class="term-titlebar">
+    <a class="u-url u-uid term-session" href="/">
+      
+        <canvas id="logo-canvas" class="u-logo" role="img"
+          aria-label="Li Mingshuang logo"></canvas>
+        <noscript>
+          <img id="logo" alt class="u-logo" src="/images/logo.png" />
+        </noscript>
+      
+      <span class="term-host">li-mingshuang@blog</span><span class="term-colon">:</span><span class="term-path">~</span>
+    </a>
+    <button id="theme-toggle" class="term-toggle" type="button"
+      aria-label="Toggle light/dark theme" title="Toggle light/dark theme">
+      <span class="term-toggle-key">theme</span><span class="term-toggle-eq">=</span><span class="term-toggle-val" data-theme-label>dark</span>
+    </button>
+    <span class="term-tty">tty1</span>
+  </div>
+
+  
+  <div id="nav">
+    <span class="term-prompt" aria-hidden="true">$</span>
+    <span class="term-cmd">cd</span>
+    <ul>
+      <li class="icon">
+        <a href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-2x"></i></a>
+      </li>
+      <!--
+     --><li><a href="/">Home</a></li><!--
+   --><!--
+     --><li><a href="/about/">About</a></li><!--
+   --><!--
+     --><li><a href="/archives/">Writing</a></li><!--
+   --><!--
+     --><li><a href="/search/">Search</a></li><!--
+   -->
+    </ul>
+  </div>
+</header>
+
+        
+
+
+
+  
+  
+    
+    
+  
+
+<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+  <header class="term-out">
     
     <h1 class="posttitle p-name" itemprop="name headline">
         my-first-blog
@@ -168,7 +171,40 @@
   </header>
   
 
-  <div class="content e-content" itemprop="articleBody">
+  
+  
+  
+    <aside class="post-side">
+      
+      <details class="post-toc" open>
+        <summary class="post-toc-summary">
+          <span class="post-toc-cmd">grep -n</span>
+          <span class="post-toc-count">15</span>
+        </summary>
+        <nav aria-label="Table of contents">
+          <ul class="toc-list">
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#标题一">标题一</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#标题二">标题二</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#标题三">标题三</a></li>
+  <li class="toc-item" data-depth="3"><a class="toc-link" href="#标题四">标题四</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#分隔线">分隔线</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#无序列表">无序列表</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#有序列表">有序列表</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#列表嵌套">列表嵌套</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#代码块">代码块</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#链接插入">链接插入</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#插入图片">插入图片</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#插入表格">插入表格</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#转义字符">转义字符</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#井字号">井字号</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#空行">空行</a></li>
+</ul>
+
+        </nav>
+      </details>
+    </aside>
+  
+  <div class="content e-content term-out" itemprop="articleBody">
     <h1 id="标题一"><a href="#标题一" class="headerlink" title="标题一"></a>标题一</h1><h2 id="标题二"><a href="#标题二" class="headerlink" title="标题二"></a>标题二</h2><h3 id="标题三"><a href="#标题三" class="headerlink" title="标题三"></a>标题三</h3><h4 id="标题四"><a href="#标题四" class="headerlink" title="标题四"></a>标题四</h4><h5 id="标题五"><a href="#标题五" class="headerlink" title="标题五"></a>标题五</h5><h6 id="标题六"><a href="#标题六" class="headerlink" title="标题六"></a>标题六</h6><p>第一段</p>
 <p>第二段</p>
 <p><em>斜体文本</em><br><em>斜体文本</em><br><strong>粗体文本</strong><br><strong>粗体文本</strong><br><em><strong>粗斜体文本</strong></em><br><em><strong>粗斜体文本</strong></em></p>
@@ -254,7 +290,8 @@
 <h3 id="链接插入"><a href="#链接插入" class="headerlink" title="链接插入"></a>链接插入</h3><p><a target="_blank" rel="noopener" href="https://mrhuanhao.cn/">https://mrhuanhao.cn/</a></p>
 <p><a target="_blank" rel="noopener" href="https://mrhuanhao.cn/">huanhao的主页</a></p>
 <p><a target="_blank" rel="noopener" href="https://mrhuanhao.cn/">https://mrhuanhao.cn/</a></p>
-<h3 id="插入图片"><a href="#插入图片" class="headerlink" title="插入图片"></a>插入图片</h3><p><img src="/%E5%9B%BE%E7%89%87%E7%9A%84%E9%93%BE%E6%8E%A5" alt="图片描述"></p>
+<h3 id="插入图片"><a href="#插入图片" class="headerlink" title="插入图片"></a>插入图片</h3><figure class="highlight markdown"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">![<span class="string">图片描述</span>](<span class="link">图片的链接</span>)</span><br></pre></td></tr></table></figure>
+
 <h3 id="插入表格"><a href="#插入表格" class="headerlink" title="插入表格"></a>插入表格</h3><table>
 <thead>
 <tr>
@@ -291,79 +328,29 @@
 </article>
 
 
+  <nav id="post-nav">
+    <span class="post-nav-prev">
+      
+        <span class="post-nav-label">../</span><a href="/2022/08/26/HEXO%E5%8D%9A%E5%AE%A2/">HEXO博客</a>
+      
+    </span>
+    <span class="post-nav-next">
+      
+    </span>
+  </nav>
 
-        
-          <div id="footer-post-container">
-  <div id="footer-post">
 
-    <div id="nav-footer" style="display: none">
-      <ul>
-        
-          <li><a href="/">Home</a></li>
-        
-          <li><a href="/about/">About</a></li>
-        
-          <li><a href="/archives/">Writing</a></li>
-        
-          <li><a href="/search/">Search</a></li>
-        
-      </ul>
-    </div>
 
-    <div id="toc-footer" style="display: none">
-      <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#%E6%A0%87%E9%A2%98%E4%B8%80"><span class="toc-number">1.</span> <span class="toc-text">标题一</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%A0%87%E9%A2%98%E4%BA%8C"><span class="toc-number">1.1.</span> <span class="toc-text">标题二</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%A0%87%E9%A2%98%E4%B8%89"><span class="toc-number">1.1.1.</span> <span class="toc-text">标题三</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%A0%87%E9%A2%98%E5%9B%9B"><span class="toc-number">1.1.1.1.</span> <span class="toc-text">标题四</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E6%A0%87%E9%A2%98%E4%BA%94"><span class="toc-number">1.1.1.1.1.</span> <span class="toc-text">标题五</span></a><ol class="toc-child"><li class="toc-item toc-level-6"><a class="toc-link" href="#%E6%A0%87%E9%A2%98%E5%85%AD"><span class="toc-number">1.1.1.1.1.1.</span> <span class="toc-text">标题六</span></a></li></ol></li></ol></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%88%86%E9%9A%94%E7%BA%BF"><span class="toc-number">1.1.2.</span> <span class="toc-text">分隔线</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%97%A0%E5%BA%8F%E5%88%97%E8%A1%A8"><span class="toc-number">1.1.3.</span> <span class="toc-text">无序列表</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9C%89%E5%BA%8F%E5%88%97%E8%A1%A8"><span class="toc-number">1.1.4.</span> <span class="toc-text">有序列表</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%88%97%E8%A1%A8%E5%B5%8C%E5%A5%97"><span class="toc-number">1.1.5.</span> <span class="toc-text">列表嵌套</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81%E5%9D%97"><span class="toc-number">1.1.6.</span> <span class="toc-text">代码块</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%93%BE%E6%8E%A5%E6%8F%92%E5%85%A5"><span class="toc-number">1.1.7.</span> <span class="toc-text">链接插入</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%8F%92%E5%85%A5%E5%9B%BE%E7%89%87"><span class="toc-number">1.1.8.</span> <span class="toc-text">插入图片</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%8F%92%E5%85%A5%E8%A1%A8%E6%A0%BC"><span class="toc-number">1.1.9.</span> <span class="toc-text">插入表格</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%BD%AC%E4%B9%89%E5%AD%97%E7%AC%A6"><span class="toc-number">1.1.10.</span> <span class="toc-text">转义字符</span></a></li></ol></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E4%BA%95%E5%AD%97%E5%8F%B7"><span class="toc-number">2.</span> <span class="toc-text">井字号</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%A9%BA%E8%A1%8C"><span class="toc-number">2.0.1.</span> <span class="toc-text">空行</span></a></li></ol></li></ol></li></ol>
-    </div>
 
-    <div id="share-footer" style="display: none">
-      <ul>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.facebook.com/sharer.php?u=https://li-mingshuang.github.io/2022/08/26/my-first-blog/"><i class="fab fa-facebook fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://twitter.com/share?url=https://li-mingshuang.github.io/2022/08/26/my-first-blog/&text=my-first-blog"><i class="fab fa-twitter fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.linkedin.com/shareArticle?url=https://li-mingshuang.github.io/2022/08/26/my-first-blog/&title=my-first-blog"><i class="fab fa-linkedin fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://pinterest.com/pin/create/bookmarklet/?url=https://li-mingshuang.github.io/2022/08/26/my-first-blog/&is_video=false&description=my-first-blog"><i class="fab fa-pinterest fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" href="mailto:?subject=my-first-blog&body=Check out this article: https://li-mingshuang.github.io/2022/08/26/my-first-blog/"><i class="fa-solid fa-envelope fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://getpocket.com/save?url=https://li-mingshuang.github.io/2022/08/26/my-first-blog/&title=my-first-blog"><i class="fab fa-get-pocket fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://reddit.com/submit?url=https://li-mingshuang.github.io/2022/08/26/my-first-blog/&title=my-first-blog"><i class="fab fa-reddit fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.stumbleupon.com/submit?url=https://li-mingshuang.github.io/2022/08/26/my-first-blog/&title=my-first-blog"><i class="fab fa-stumbleupon fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://digg.com/submit?url=https://li-mingshuang.github.io/2022/08/26/my-first-blog/&title=my-first-blog"><i class="fab fa-digg fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.tumblr.com/share/link?url=https://li-mingshuang.github.io/2022/08/26/my-first-blog/&name=my-first-blog&description="><i class="fab fa-tumblr fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://news.ycombinator.com/submitlink?u=https://li-mingshuang.github.io/2022/08/26/my-first-blog/&t=my-first-blog"><i class="fab fa-hacker-news fa-lg" aria-hidden="true"></i></a></li>
-</ul>
-
-    </div>
-
-    <div id="actions-footer">
-        <a id="menu" class="icon" href="#" onclick="$('#nav-footer').toggle();return false;"><i class="fa-solid fa-bars fa-lg" aria-hidden="true"></i> Menu</a>
-        <a id="toc" class="icon" href="#" onclick="$('#toc-footer').toggle();return false;"><i class="fa-solid fa-list fa-lg" aria-hidden="true"></i> TOC</a>
-        <a id="share" class="icon" href="#" onclick="$('#share-footer').toggle();return false;"><i class="fa-solid fa-share-alt fa-lg" aria-hidden="true"></i> Share</a>
-        <a id="top" style="display:none" class="icon" href="#" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');"><i class="fa-solid fa-chevron-up fa-lg" aria-hidden="true"></i> Top</a>
-    </div>
-
-  </div>
-</div>
-
-        
         <footer id="footer">
-  <div class="footer-left">
-    Copyright &copy;
+  <div class="term-line term-foot">
+    <span class="term-prompt">$</span>
+    <span class="term-cmd">echo</span>
+    <span class="term-arg">"</span><span class="term-str">Copyright &copy;
     
     
     2022-2026
-    Li Mingshuang
-  </div>
-  <div class="footer-right">
-    <nav>
-      <ul>
-        <!--
-       --><li><a href="/">Home</a></li><!--
-     --><!--
-       --><li><a href="/about/">About</a></li><!--
-     --><!--
-       --><li><a href="/archives/">Writing</a></li><!--
-     --><!--
-       --><li><a href="/search/">Search</a></li><!--
-     -->
-      </ul>
-    </nav>
+    Li Mingshuang</span><span class="term-arg">"</span>
   </div>
 </footer>
 
@@ -410,6 +397,23 @@
 
 <script src="/js/main.js"></script>
 
+
+<script src="/js/theme-toggle.js"></script>
+
+
+<script src="/js/logo-pixels.js"></script>
+
+
+<script src="/js/logo-fracture.js"></script>
+
+
+
+
+
+  
+<script src="/js/post-toc.js"></script>
+
+
 <!-- search -->
 
 <!-- Baidu Analytics -->
@@ -419,6 +423,7 @@
 <!-- Disqus Comments -->
 
 <!-- utterances Comments -->
+
 
 </body>
 </html>

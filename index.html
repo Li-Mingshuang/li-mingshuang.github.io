@@ -13,8 +13,10 @@
 <meta property="og:site_name" content="Li Mingshuang">
 <meta property="og:description" content="Good day! Click About to know me!">
 <meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://li-mingshuang.github.io/images/og-cover.png">
 <meta property="article:author" content="Li Mingshuang">
 <meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://li-mingshuang.github.io/images/og-cover.png">
     
     
       
@@ -35,6 +37,19 @@
     
     <!-- title -->
     <title>Li Mingshuang</title>
+    <!-- theme: 在首屏绘制前定好明暗，避免闪烁 -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var sys = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+          var theme = saved === 'light' || saved === 'dark' ? saved : sys;
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
     <!-- async scripts -->
     <!-- Google Analytics -->
 
@@ -46,41 +61,49 @@
     
 <link rel="stylesheet" href="/css/style.css">
 
+    
+<link rel="stylesheet" href="/css/design.css">
+
     <!-- persian styles -->
     
     <!-- rss -->
     
     
+      <link rel="alternate" href="/atom.xml" title="Li Mingshuang" type="application/atom+xml" />
+    
 	<!-- mathjax -->
 	
-		<script type="text/x-mathjax-config">
-		  MathJax.Hub.Config({
-			tex2jax: {
-			  skipTags: ['script', 'noscript', 'style', 'textarea', 'pre'],
-			  inlineMath: [['$','$']]
-			}
-		  });
-		</script>
-		<script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=TeX-MML-AM_CHTML' async></script>
+	
 	
 <meta name="generator" content="Hexo 6.3.0"></head>
 
 <body class="max-width mx-auto px3 ltr">
-    
     <div class="content index py4 h-card">
         
-          <header id="header">
-  <a class="u-url u-uid" href="/">
+        <header id="header">
   
-    
-      <img id="logo" alt class="u-logo" src="/images/logo.png" />
-    
+  <div class="term-titlebar">
+    <a class="u-url u-uid term-session" href="/">
+      
+        <canvas id="logo-canvas" class="u-logo" role="img"
+          aria-label="Li Mingshuang logo"></canvas>
+        <noscript>
+          <img id="logo" alt class="u-logo" src="/images/logo.png" />
+        </noscript>
+      
+      <span class="term-host">li-mingshuang@blog</span><span class="term-colon">:</span><span class="term-path">~</span>
+    </a>
+    <button id="theme-toggle" class="term-toggle" type="button"
+      aria-label="Toggle light/dark theme" title="Toggle light/dark theme">
+      <span class="term-toggle-key">theme</span><span class="term-toggle-eq">=</span><span class="term-toggle-val" data-theme-label>dark</span>
+    </button>
+    <span class="term-tty">tty1</span>
+  </div>
+
   
-    <div id="title">
-      <h1 class="p-name">Li Mingshuang</h1>
-    </div>
-  </a>
   <div id="nav">
+    <span class="term-prompt" aria-hidden="true">$</span>
+    <span class="term-cmd">cd</span>
     <ul>
       <li class="icon">
         <a href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-2x"></i></a>
@@ -98,49 +121,86 @@
   </div>
 </header>
 
-        
         <section id="about" class="p-note">
-  
-    <p>Good day! Click About to know me!</p>
-
-  
-  
-    <p>
-      Find me on
+  <div class="term-line">
+    <span class="term-prompt">$</span>
+    <span class="term-cmd">cat</span>
+    <span class="term-arg">README.md</span>
+  </div>
+  <div class="term-out">
+    <p class="term-readme">
+      
+        <span class="term-desc">Good day! Click About to know me!</span>
       
       
-      
+        <span class="term-links">
+        Find me on
         
         
-          <a class="icon u-url" target="_blank" rel="noopener me" href="https://github.com/Li-Mingshuang" aria-label="github" title="github">
-            <i class="fa-brands fa-github"></i><!--
+        
+          
+          
+            <a class="icon u-url" target="_blank" rel="noopener me" href="https://github.com/Li-Mingshuang" aria-label="github" title="github">
+              <i class="fa-brands fa-github"></i><!--
       ---></a><!--
     ---><!--
     ---> and 
+          
         
-      
-        
-        
-          <a class="icon u-email" target="_blank" rel="noopener" href="mailto:limingshuang.ai@gmail.com" aria-label="mail" title="mail">
-            <i class="fa-solid fa-envelope"></i><!--
+          
+          
+            <a class="icon u-email" target="_blank" rel="noopener" href="mailto:limingshuang.ai@gmail.com" aria-label="mail" title="mail">
+              <i class="fa-solid fa-envelope"></i><!--
       ---></a>
-        <!--
+          <!--
     --->.
+          
         
+        </span>
       
     </p>
-  
+  </div>
 </section>
 
 <section id="writing">
-  <!-- <span class="h1"><a href="/archives/">Writing</a></span> -->
   
-  <span class="h2">Topics</span>
-  <span class="widget tagcloud">
-    <a href="/tags/DL/" style="font-size: 10px;">DL</a> <a href="/tags/Diffusion/" style="font-size: 10px;">Diffusion</a> <a href="/tags/Math-Possibility/" style="font-size: 13.33px;">Math/Possibility</a> <a href="/tags/VR/" style="font-size: 10px;">VR</a> <a href="/tags/about/" style="font-size: 10px;">about</a> <a href="/tags/blog/" style="font-size: 10px;">blog</a> <a href="/tags/journal/" style="font-size: 20px;">journal</a> <a href="/tags/plan/" style="font-size: 10px;">plan</a> <a href="/tags/review/" style="font-size: 10px;">review</a> <a href="/tags/solution/" style="font-size: 10px;">solution</a> <a href="/tags/test/" style="font-size: 10px;">test</a> <a href="/tags/tool/" style="font-size: 16.67px;">tool</a> <a href="/tags/%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB/" style="font-size: 10px;">社会关系</a> <a href="/tags/%E8%A7%84%E5%88%92/" style="font-size: 10px;">规划</a> <a href="/tags/%E8%AE%BA%E6%96%87%E5%86%99%E4%BD%9C/" style="font-size: 10px;">论文写作</a>
-  </span>
-  <span class="h2">Most recent</span>
   
+  
+  <div class="term-line">
+    <span class="term-prompt">$</span>
+    <span class="term-cmd">ls</span>
+    <a class="term-arg term-path-link" href="/tags/">./tags</a>
+    <a class="term-note term-note-link" href="/tags/">14 dirs</a>
+  </div>
+  <div class="term-out">
+    <ul class="tag-list">
+  <li class="tag-item is-major"><a href="/tags/journal/">journal</a><span class="tag-count">9</span></li>
+  <li class="tag-item is-major"><a href="/tags/tool/">tool</a><span class="tag-count">3</span></li>
+  <li class="tag-item is-major"><a href="/tags/Math-Possibility/">Math/Possibility</a><span class="tag-count">2</span></li>
+  <li class="tag-item"><a href="/tags/%E8%A7%84%E5%88%92/">规划</a><span class="tag-count">1</span></li>
+  <li class="tag-item"><a href="/tags/%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB/">社会关系</a><span class="tag-count">1</span></li>
+  <li class="tag-item"><a href="/tags/solution/">solution</a><span class="tag-count">1</span></li>
+  <li class="tag-item"><a href="/tags/%E8%AE%BA%E6%96%87%E5%86%99%E4%BD%9C/">论文写作</a><span class="tag-count">1</span></li>
+  <li class="tag-item"><a href="/tags/VR/">VR</a><span class="tag-count">1</span></li>
+  <li class="tag-item"><a href="/tags/blog/">blog</a><span class="tag-count">1</span></li>
+  <li class="tag-item"><a href="/tags/about/">about</a><span class="tag-count">1</span></li>
+  <li class="tag-item"><a href="/tags/DL/">DL</a><span class="tag-count">1</span></li>
+  <li class="tag-item"><a href="/tags/Diffusion/">Diffusion</a><span class="tag-count">1</span></li>
+  <li class="tag-item"><a href="/tags/plan/">plan</a><span class="tag-count">1</span></li>
+  <li class="tag-item"><a href="/tags/review/">review</a><span class="tag-count">1</span></li>
+</ul>
+
+  </div>
+  
+
+  <div class="term-line">
+    <span class="term-prompt">$</span>
+    <span class="term-cmd">ls</span>
+    <span class="term-arg">-lt</span>
+    <a class="term-arg term-path-link" href="/archives/">./posts</a>
+    <a class="term-note term-note-link" href="/archives/">54 files</a>
+  </div>
+  <div class="term-out">
   <ul class="post-list">
     
     
@@ -192,46 +252,6 @@
     <div class="meta">
       
         
-          <time datetime="2026-08-16T15:41:28.963Z" class="dt-updated" itemprop="dateModified">2026-08-16</time>
-        
-      
-    </div>
-
-
-        <span>
-    
-        <a class="" href="/2026/08/16/hello-world/">Hello World</a>
-    
-
-
-</span>
-      </li>
-    
-      <li class="post-item">
-        
-    <div class="meta">
-      
-        
-          <time datetime="2026-08-09T16:37:12.000Z" class="dt-updated" itemprop="dateModified">2026-08-09</time>
-        
-      
-    </div>
-
-
-        <span>
-    
-        <a class="" href="/2026/08/09/2026-08-09-test-post/">test-post</a>
-    
-
-
-</span>
-      </li>
-    
-      <li class="post-item">
-        
-    <div class="meta">
-      
-        
           <time datetime="2026-04-04T20:44:20.000Z" class="dt-updated" itemprop="dateModified">2026-04-04</time>
         
       
@@ -247,120 +267,75 @@
 </span>
       </li>
     
+      <li class="post-item">
+        
+    <div class="meta">
+      
+        
+          <time datetime="2024-05-23T15:38:15.000Z" class="dt-updated" itemprop="dateModified">2024-05-23</time>
+        
+      
+    </div>
+
+
+        <span>
+    
+        <a class="" href="/2024/05/23/PCC%20-%20Using%20Git%20for%20Version%20Control/">PCC - Using Git for Version Control</a>
+    
+
+
+</span>
+      </li>
+    
+      <li class="post-item">
+        
+    <div class="meta">
+      
+        
+          <time datetime="2024-01-12T23:10:45.000Z" class="dt-updated" itemprop="dateModified">2024-01-12</time>
+        
+      
+    </div>
+
+
+        <span>
+    
+        <a class="" href="/2024/01/12/3B1B-%E4%B8%BA%E4%BB%80%E4%B9%88%E6%AD%A3%E6%80%81%E5%88%86%E5%B8%83%E9%87%8C%E4%BC%9A%E6%9C%89%E4%B8%80%E4%B8%AA%CF%80%EF%BC%9F%EF%BC%88%E4%B8%8D%E6%AD%A2%E6%98%AF%E7%A7%AF%E5%88%86%E6%8A%80%E5%B7%A7%EF%BC%89/">3B1B-为什么正态分布里会有一个π？（不止是积分技巧）</a>
+    
+
+
+</span>
+      </li>
+    
   </ul>
+  </div>
   
+
+  
+  <form class="term-line term-idle term-input-line term-form" autocomplete="off">
+    <label class="term-prompt" for="term-input">$</label>
+    <span class="term-field">
+      <input id="term-input" class="term-input" type="text" spellcheck="false"
+        autocapitalize="off" autocomplete="off" autocorrect="off"
+        aria-label="终端命令输入" />
+      <span class="term-mirror" aria-hidden="true"></span>
+      <span class="term-caret" aria-hidden="true"></span>
+    </span>
+  </form>
+  <div id="term-console" class="term-console" role="log" aria-live="polite"></div>
 </section>
 
-<!-- lms231113: 添加分类栏  -->
-<!-- <section id="categories" class="left">
-  <div class="category-list-title">
-      <span class="h1"><a href="/categories">Category</a></span>
-      
-      
-      No categories
-  </div>
-  <div class="category-list">
-    
-  </div>
-</section> -->
-
-<!-- <section id="tags" class="left">
-  <div class="tag-list-title">
-      <span class="h1"><a href="/tags">Tag</a></span>
-      
-      
-        
-          
-        
-      
-        
-          
-        
-      
-        
-          
-        
-      
-        
-          
-        
-      
-        
-          
-        
-      
-        
-          
-        
-      
-        
-          
-        
-      
-        
-          
-        
-      
-        
-          
-        
-      
-        
-          
-        
-      
-        
-          
-        
-      
-        
-          
-        
-      
-        
-          
-        
-      
-        
-          
-        
-      
-        
-          
-        
-      
-      counter.tags
-  </div>
-  <div class="tag-list">
-    <ul class="tag-list" itemprop="keywords"><li class="tag-list-item"><a class="tag-list-link" href="/tags/DL/" rel="tag">DL</a><span class="tag-list-count">1</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/Diffusion/" rel="tag">Diffusion</a><span class="tag-list-count">1</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/Math-Possibility/" rel="tag">Math&#x2F;Possibility</a><span class="tag-list-count">2</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/VR/" rel="tag">VR</a><span class="tag-list-count">1</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/about/" rel="tag">about</a><span class="tag-list-count">1</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/blog/" rel="tag">blog</a><span class="tag-list-count">1</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/journal/" rel="tag">journal</a><span class="tag-list-count">9</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/plan/" rel="tag">plan</a><span class="tag-list-count">1</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/review/" rel="tag">review</a><span class="tag-list-count">1</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/solution/" rel="tag">solution</a><span class="tag-list-count">1</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/test/" rel="tag">test</a><span class="tag-list-count">1</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/tool/" rel="tag">tool</a><span class="tag-list-count">4</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB/" rel="tag">社会关系</a><span class="tag-list-count">1</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E8%A7%84%E5%88%92/" rel="tag">规划</a><span class="tag-list-count">1</span></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/%E8%AE%BA%E6%96%87%E5%86%99%E4%BD%9C/" rel="tag">论文写作</a><span class="tag-list-count">1</span></li></ul>
-  </div>
-</section> -->
 
 
-
-        
         <footer id="footer">
-  <div class="footer-left">
-    Copyright &copy;
+  <div class="term-line term-foot">
+    <span class="term-prompt">$</span>
+    <span class="term-cmd">echo</span>
+    <span class="term-arg">"</span><span class="term-str">Copyright &copy;
     
     
     2022-2026
-    Li Mingshuang
-  </div>
-  <div class="footer-right">
-    <nav>
-      <ul>
-        <!--
-       --><li><a href="/">Home</a></li><!--
-     --><!--
-       --><li><a href="/about/">About</a></li><!--
-     --><!--
-       --><li><a href="/archives/">Writing</a></li><!--
-     --><!--
-       --><li><a href="/search/">Search</a></li><!--
-     -->
-      </ul>
-    </nav>
+    Li Mingshuang</span><span class="term-arg">"</span>
   </div>
 </footer>
 
@@ -384,6 +359,23 @@
 
 <script src="/js/main.js"></script>
 
+
+<script src="/js/theme-toggle.js"></script>
+
+
+<script src="/js/logo-pixels.js"></script>
+
+
+<script src="/js/logo-fracture.js"></script>
+
+
+
+  
+<script src="/js/term-input.js"></script>
+
+
+
+
 <!-- search -->
 
 <!-- Baidu Analytics -->
@@ -393,6 +385,7 @@
 <!-- Disqus Comments -->
 
 <!-- utterances Comments -->
+
 
 </body>
 </html>

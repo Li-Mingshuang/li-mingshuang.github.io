@@ -6,57 +6,21 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="HandheldFriendly" content="True">
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
-    <meta name="description" content="#Diffusion #DL 扩散模型 - Diffusion Model【李宏毅2023】231001 问题 图片加杂讯到底是什么操作，权重和为1的相加操作？  为什么图片加很多次噪声后的结果可以看作从噪声中直接采样的数据？ 基本概念Denoising Diffusion Probilistic Models(DDPM)    如何运作Reverse Process    第一步：从normal">
+    <meta name="description" content="扩散模型 - Diffusion Model【李宏毅2023】231001 问题 图片加杂讯到底是什么操作，权重和为1的相加操作？  为什么图片加很多次噪声后的结果可以看作从噪声中直接采样的数据？ 基本概念Denoising Diffusion Probilistic Models(DDPM)   如何运作Reverse Process    第一步：从normal distribution sa">
 <meta property="og:type" content="article">
 <meta property="og:title" content="李宏毅Diffusion课程笔记">
 <meta property="og:url" content="https://li-mingshuang.github.io/2023/10/03/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/index.html">
 <meta property="og:site_name" content="Li Mingshuang">
-<meta property="og:description" content="#Diffusion #DL 扩散模型 - Diffusion Model【李宏毅2023】231001 问题 图片加杂讯到底是什么操作，权重和为1的相加操作？  为什么图片加很多次噪声后的结果可以看作从噪声中直接采样的数据？ 基本概念Denoising Diffusion Probilistic Models(DDPM)    如何运作Reverse Process    第一步：从normal">
+<meta property="og:description" content="扩散模型 - Diffusion Model【李宏毅2023】231001 问题 图片加杂讯到底是什么操作，权重和为1的相加操作？  为什么图片加很多次噪声后的结果可以看作从噪声中直接采样的数据？ 基本概念Denoising Diffusion Probilistic Models(DDPM)   如何运作Reverse Process    第一步：从normal distribution sa">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/2023-10-03-21-21-53-image.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231001215337.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002173926.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231001215926.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002175127.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002175316.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002175341.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002175514.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002175719.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002180432.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002180546.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002181243.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002181714.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002182021.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002184105.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002185127.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002190032.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002190557.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002191630.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002192709.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002211828.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002213059.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002214019.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002215610.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002215701.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002220116.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002221646.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002222048.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002232148.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002233323.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002233849.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231002234418.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231003001541.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231003001711.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231003002718.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231003002736.png">
-<meta property="og:image" content="https://li-mingshuang.github.io/images/Pasted%20image%2020231003003046.png">
+<meta property="og:image" content="https://li-mingshuang.github.io/images/og-cover.png">
 <meta property="article:published_time" content="2023-10-03T21:16:58.000Z">
 <meta property="article:modified_time" content="2023-10-03T21:16:58.000Z">
 <meta property="article:author" content="Li Mingshuang">
 <meta property="article:tag" content="DL">
 <meta property="article:tag" content="Diffusion">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://li-mingshuang.github.io/images/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/2023-10-03-21-21-53-image.png">
+<meta name="twitter:image" content="https://li-mingshuang.github.io/images/og-cover.png">
     
     
       
@@ -77,6 +41,19 @@
     
     <!-- title -->
     <title>李宏毅Diffusion课程笔记</title>
+    <!-- theme: 在首屏绘制前定好明暗，避免闪烁 -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var sys = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+          var theme = saved === 'light' || saved === 'dark' ? saved : sys;
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
     <!-- async scripts -->
     <!-- Google Analytics -->
 
@@ -88,12 +65,19 @@
     
 <link rel="stylesheet" href="/css/style.css">
 
+    
+<link rel="stylesheet" href="/css/design.css">
+
     <!-- persian styles -->
     
     <!-- rss -->
     
     
+      <link rel="alternate" href="/atom.xml" title="Li Mingshuang" type="application/atom+xml" />
+    
 	<!-- mathjax -->
+	
+	
 	
 		<script type="text/x-mathjax-config">
 		  MathJax.Hub.Config({
@@ -108,70 +92,61 @@
 <meta name="generator" content="Hexo 6.3.0"></head>
 
 <body class="max-width mx-auto px3 ltr">
-    
-      <div id="header-post">
-  <a id="menu-icon" href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-lg"></i></a>
-  <a id="menu-icon-tablet" href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-lg"></i></a>
-  <a id="top-icon-tablet" href="#" aria-label="Top" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');" style="display:none;"><i class="fa-solid fa-chevron-up fa-lg"></i></a>
-  <span id="menu">
-    <span id="nav">
-      <ul>
-        <!--
-       --><li><a href="/">Home</a></li><!--
-     --><!--
-       --><li><a href="/about/">About</a></li><!--
-     --><!--
-       --><li><a href="/archives/">Writing</a></li><!--
-     --><!--
-       --><li><a href="/search/">Search</a></li><!--
-     -->
-      </ul>
-    </span>
-    <br/>
-    <span id="actions">
-      <ul>
-        
-        <li><a class="icon" aria-label="Previous post" href="/2023/10/23/%E7%A0%94%E7%A9%B6%E7%94%9F%E6%B8%85%E5%8D%95/"><i class="fa-solid fa-chevron-left" aria-hidden="true" onmouseover="$('#i-prev').toggle();" onmouseout="$('#i-prev').toggle();"></i></a></li>
-        
-        
-        <li><a class="icon" aria-label="Next post" href="/2023/10/03/Excel%EF%BC%9A%E7%BB%9F%E8%AE%A1%E5%8C%85%E5%90%AB%E7%89%B9%E5%AE%9A%E6%96%87%E6%9C%AC%E7%9A%84%E5%8D%95%E5%85%83%E6%A0%BC%E6%95%B0%E9%87%8F/"><i class="fa-solid fa-chevron-right" aria-hidden="true" onmouseover="$('#i-next').toggle();" onmouseout="$('#i-next').toggle();"></i></a></li>
-        
-        <li><a class="icon" aria-label="Back to top" href="#" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');"><i class="fa-solid fa-chevron-up" aria-hidden="true" onmouseover="$('#i-top').toggle();" onmouseout="$('#i-top').toggle();"></i></a></li>
-        <li><a class="icon" aria-label="Share post" href="#"><i class="fa-solid fa-share-alt" aria-hidden="true" onmouseover="$('#i-share').toggle();" onmouseout="$('#i-share').toggle();" onclick="$('#share').toggle();return false;"></i></a></li>
-      </ul>
-      <span id="i-prev" class="info" style="display:none;">Previous post</span>
-      <span id="i-next" class="info" style="display:none;">Next post</span>
-      <span id="i-top" class="info" style="display:none;">Back to top</span>
-      <span id="i-share" class="info" style="display:none;">Share post</span>
-    </span>
-    <br/>
-    <div id="share" style="display: none">
-      <ul>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.facebook.com/sharer.php?u=https://li-mingshuang.github.io/2023/10/03/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/"><i class="fab fa-facebook " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://twitter.com/share?url=https://li-mingshuang.github.io/2023/10/03/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/&text=李宏毅Diffusion课程笔记"><i class="fab fa-twitter " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.linkedin.com/shareArticle?url=https://li-mingshuang.github.io/2023/10/03/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/&title=李宏毅Diffusion课程笔记"><i class="fab fa-linkedin " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://pinterest.com/pin/create/bookmarklet/?url=https://li-mingshuang.github.io/2023/10/03/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/&is_video=false&description=李宏毅Diffusion课程笔记"><i class="fab fa-pinterest " aria-hidden="true"></i></a></li>
-  <li><a class="icon" href="mailto:?subject=李宏毅Diffusion课程笔记&body=Check out this article: https://li-mingshuang.github.io/2023/10/03/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/"><i class="fa-solid fa-envelope " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://getpocket.com/save?url=https://li-mingshuang.github.io/2023/10/03/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/&title=李宏毅Diffusion课程笔记"><i class="fab fa-get-pocket " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://reddit.com/submit?url=https://li-mingshuang.github.io/2023/10/03/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/&title=李宏毅Diffusion课程笔记"><i class="fab fa-reddit " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.stumbleupon.com/submit?url=https://li-mingshuang.github.io/2023/10/03/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/&title=李宏毅Diffusion课程笔记"><i class="fab fa-stumbleupon " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://digg.com/submit?url=https://li-mingshuang.github.io/2023/10/03/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/&title=李宏毅Diffusion课程笔记"><i class="fab fa-digg " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.tumblr.com/share/link?url=https://li-mingshuang.github.io/2023/10/03/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/&name=李宏毅Diffusion课程笔记&description="><i class="fab fa-tumblr " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://news.ycombinator.com/submitlink?u=https://li-mingshuang.github.io/2023/10/03/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/&t=李宏毅Diffusion课程笔记"><i class="fab fa-hacker-news " aria-hidden="true"></i></a></li>
-</ul>
-
-    </div>
-    <div id="toc">
-      <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#%E6%89%A9%E6%95%A3%E6%A8%A1%E5%9E%8B-Diffusion-Model%E3%80%90%E6%9D%8E%E5%AE%8F%E6%AF%852023%E3%80%91"><span class="toc-number">1.</span> <span class="toc-text">扩散模型 - Diffusion Model【李宏毅2023】</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%97%AE%E9%A2%98"><span class="toc-number">1.1.</span> <span class="toc-text">问题</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5"><span class="toc-number">1.2.</span> <span class="toc-text">基本概念</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%A6%82%E4%BD%95%E8%BF%90%E4%BD%9C"><span class="toc-number">1.2.1.</span> <span class="toc-text">如何运作</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Stable-Diffusion"><span class="toc-number">1.3.</span> <span class="toc-text">Stable Diffusion</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%97%AE%E9%A2%98-1"><span class="toc-number">1.3.1.</span> <span class="toc-text">问题</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%A1%86%E6%9E%B6"><span class="toc-number">1.3.2.</span> <span class="toc-text">框架</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Metric"><span class="toc-number">1.3.3.</span> <span class="toc-text">Metric</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Decoder"><span class="toc-number">1.3.4.</span> <span class="toc-text">Decoder</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Generation-Model"><span class="toc-number">1.3.5.</span> <span class="toc-text">Generation Model</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%95%B0%E5%AD%A6%E5%8E%9F%E7%90%86"><span class="toc-number">1.4.</span> <span class="toc-text">数学原理</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%97%AE%E9%A2%98-2"><span class="toc-number">1.4.1.</span> <span class="toc-text">问题</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%AE%AD%E7%BB%83"><span class="toc-number">1.4.2.</span> <span class="toc-text">训练</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%8E%A8%E7%90%86"><span class="toc-number">1.4.3.</span> <span class="toc-text">推理</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%9B%BE%E5%83%8F%E7%94%9F%E6%88%90%E6%A8%A1%E5%9E%8B%E7%9A%84%E6%9C%AC%E8%B4%A8"><span class="toc-number">1.4.4.</span> <span class="toc-text">图像生成模型的本质</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#VAE-Compute-P-theta-x"><span class="toc-number">1.4.5.</span> <span class="toc-text">VAE: Compute $P_\theta(x)$</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#DDPM-Compute-P-theta-x"><span class="toc-number">1.4.6.</span> <span class="toc-text">DDPM: Compute $P_\theta(x)$</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#Lower-bound-of-logP-x"><span class="toc-number">1.4.6.1.</span> <span class="toc-text">Lower bound of $logP(x)$</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#Maximize-lower-bound"><span class="toc-number">1.4.6.2.</span> <span class="toc-text">Maximize lower bound</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%87%87%E6%A0%B7%E6%B5%81%E7%A8%8B"><span class="toc-number">1.4.7.</span> <span class="toc-text">采样流程</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%80%E5%90%8E%E8%BF%98%E8%A6%81%E5%8A%A0%E4%B8%80%E4%B8%AAnoise"><span class="toc-number">1.4.8.</span> <span class="toc-text">为什么最后还要加一个noise</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%BA%E4%BB%80%E4%B9%88Diffusion%E9%82%A3%E4%B9%88%E6%88%90%E5%8A%9F"><span class="toc-number">1.5.</span> <span class="toc-text">为什么Diffusion那么成功</span></a></li></ol></li></ol>
-    </div>
-  </span>
-</div>
-
-    
     <div class="content index py4 ">
         
-        <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
-  <header>
+        <header id="header">
+  
+  <div class="term-titlebar">
+    <a class="u-url u-uid term-session" href="/">
+      
+        <canvas id="logo-canvas" class="u-logo" role="img"
+          aria-label="Li Mingshuang logo"></canvas>
+        <noscript>
+          <img id="logo" alt class="u-logo" src="/images/logo.png" />
+        </noscript>
+      
+      <span class="term-host">li-mingshuang@blog</span><span class="term-colon">:</span><span class="term-path">~</span>
+    </a>
+    <button id="theme-toggle" class="term-toggle" type="button"
+      aria-label="Toggle light/dark theme" title="Toggle light/dark theme">
+      <span class="term-toggle-key">theme</span><span class="term-toggle-eq">=</span><span class="term-toggle-val" data-theme-label>dark</span>
+    </button>
+    <span class="term-tty">tty1</span>
+  </div>
+
+  
+  <div id="nav">
+    <span class="term-prompt" aria-hidden="true">$</span>
+    <span class="term-cmd">cd</span>
+    <ul>
+      <li class="icon">
+        <a href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-2x"></i></a>
+      </li>
+      <!--
+     --><li><a href="/">Home</a></li><!--
+   --><!--
+     --><li><a href="/about/">About</a></li><!--
+   --><!--
+     --><li><a href="/archives/">Writing</a></li><!--
+   --><!--
+     --><li><a href="/search/">Search</a></li><!--
+   -->
+    </ul>
+  </div>
+</header>
+
+        
+
+
+
+  
+  
+    
+    
+  
+
+<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+  <header class="term-out">
     
     <h1 class="posttitle p-name" itemprop="name headline">
         李宏毅Diffusion课程笔记
@@ -207,15 +182,53 @@
   </header>
   
 
-  <div class="content e-content" itemprop="articleBody">
-    <p>#Diffusion #DL</p>
-<h1 id="扩散模型-Diffusion-Model【李宏毅2023】"><a href="#扩散模型-Diffusion-Model【李宏毅2023】" class="headerlink" title="扩散模型 - Diffusion Model【李宏毅2023】"></a><a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV14c411J7f2">扩散模型 - Diffusion Model【李宏毅2023】</a></h1><p>231001</p>
+  
+  
+  
+    <aside class="post-side">
+      
+      <details class="post-toc" open>
+        <summary class="post-toc-summary">
+          <span class="post-toc-cmd">grep -n</span>
+          <span class="post-toc-count">22</span>
+        </summary>
+        <nav aria-label="Table of contents">
+          <ul class="toc-list">
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#扩散模型-Diffusion-Model【李宏毅2023】">扩散模型 - Diffusion Model【李宏毅2023】</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#问题">问题</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#基本概念">基本概念</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#如何运作">如何运作</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#Stable-Diffusion">Stable Diffusion</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#问题-1">问题</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#框架">框架</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#Metric">Metric</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#Decoder">Decoder</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#Generation-Model">Generation Model</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#数学原理">数学原理</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#问题-2">问题</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#训练">训练</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#推理">推理</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#图像生成模型的本质">图像生成模型的本质</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#VAE-Compute-P-theta-x">VAE: Compute $P_\theta(x)$</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#DDPM-Compute-P-theta-x">DDPM: Compute $P_\theta(x)$</a></li>
+  <li class="toc-item" data-depth="3"><a class="toc-link" href="#Lower-bound-of-logP-x">Lower bound of $logP(x)$</a></li>
+  <li class="toc-item" data-depth="3"><a class="toc-link" href="#Maximize-lower-bound">Maximize lower bound</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#采样流程">采样流程</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#为什么最后还要加一个noise">为什么最后还要加一个noise</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#为什么Diffusion那么成功">为什么Diffusion那么成功</a></li>
+</ul>
+
+        </nav>
+      </details>
+    </aside>
+  
+  <div class="content e-content term-out" itemprop="articleBody">
+    <h1 id="扩散模型-Diffusion-Model【李宏毅2023】"><a href="#扩散模型-Diffusion-Model【李宏毅2023】" class="headerlink" title="扩散模型 - Diffusion Model【李宏毅2023】"></a><a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV14c411J7f2">扩散模型 - Diffusion Model【李宏毅2023】</a></h1><p>231001</p>
 <h2 id="问题"><a href="#问题" class="headerlink" title="问题"></a>问题</h2><ol>
 <li><p>图片加杂讯到底是什么操作，权重和为1的相加操作？</p>
 </li>
 <li><p>为什么图片加很多次噪声后的结果可以看作从噪声中直接采样的数据？</p>
 <h2 id="基本概念"><a href="#基本概念" class="headerlink" title="基本概念"></a>基本概念</h2><p>Denoising Diffusion Probilistic Models(DDPM)</p>
-<p><img src="/../images/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/2023-10-03-21-21-53-image.png"></p>
 </li>
 </ol>
 <h3 id="如何运作"><a href="#如何运作" class="headerlink" title="如何运作"></a>如何运作</h3><p>Reverse Process<br>    第一步：从normal distribution sample一个vector<br>    denoise的次数事先定好<br>    同一个Denoise model反复使用，多吃一个step输入<br>    <img src="/../images/Pasted%20image%2020231001215337.png" alt="loading-ag-7485"></p>
@@ -293,79 +306,31 @@
 </article>
 
 
+  <nav id="post-nav">
+    <span class="post-nav-prev">
+      
+        <span class="post-nav-label">../</span><a href="/2023/10/23/%E7%A0%94%E7%A9%B6%E7%94%9F%E6%B8%85%E5%8D%95/">研究生清单</a>
+      
+    </span>
+    <span class="post-nav-next">
+      
+        <a href="/2023/10/03/Excel%EF%BC%9A%E7%BB%9F%E8%AE%A1%E5%8C%85%E5%90%AB%E7%89%B9%E5%AE%9A%E6%96%87%E6%9C%AC%E7%9A%84%E5%8D%95%E5%85%83%E6%A0%BC%E6%95%B0%E9%87%8F/">Excel：统计包含特定文本的单元格数量</a><span class="post-nav-label">/..</span>
+      
+    </span>
+  </nav>
 
-        
-          <div id="footer-post-container">
-  <div id="footer-post">
 
-    <div id="nav-footer" style="display: none">
-      <ul>
-        
-          <li><a href="/">Home</a></li>
-        
-          <li><a href="/about/">About</a></li>
-        
-          <li><a href="/archives/">Writing</a></li>
-        
-          <li><a href="/search/">Search</a></li>
-        
-      </ul>
-    </div>
 
-    <div id="toc-footer" style="display: none">
-      <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#%E6%89%A9%E6%95%A3%E6%A8%A1%E5%9E%8B-Diffusion-Model%E3%80%90%E6%9D%8E%E5%AE%8F%E6%AF%852023%E3%80%91"><span class="toc-number">1.</span> <span class="toc-text">扩散模型 - Diffusion Model【李宏毅2023】</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%97%AE%E9%A2%98"><span class="toc-number">1.1.</span> <span class="toc-text">问题</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5"><span class="toc-number">1.2.</span> <span class="toc-text">基本概念</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%A6%82%E4%BD%95%E8%BF%90%E4%BD%9C"><span class="toc-number">1.2.1.</span> <span class="toc-text">如何运作</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Stable-Diffusion"><span class="toc-number">1.3.</span> <span class="toc-text">Stable Diffusion</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%97%AE%E9%A2%98-1"><span class="toc-number">1.3.1.</span> <span class="toc-text">问题</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%A1%86%E6%9E%B6"><span class="toc-number">1.3.2.</span> <span class="toc-text">框架</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Metric"><span class="toc-number">1.3.3.</span> <span class="toc-text">Metric</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Decoder"><span class="toc-number">1.3.4.</span> <span class="toc-text">Decoder</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Generation-Model"><span class="toc-number">1.3.5.</span> <span class="toc-text">Generation Model</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%95%B0%E5%AD%A6%E5%8E%9F%E7%90%86"><span class="toc-number">1.4.</span> <span class="toc-text">数学原理</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%97%AE%E9%A2%98-2"><span class="toc-number">1.4.1.</span> <span class="toc-text">问题</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%AE%AD%E7%BB%83"><span class="toc-number">1.4.2.</span> <span class="toc-text">训练</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%8E%A8%E7%90%86"><span class="toc-number">1.4.3.</span> <span class="toc-text">推理</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%9B%BE%E5%83%8F%E7%94%9F%E6%88%90%E6%A8%A1%E5%9E%8B%E7%9A%84%E6%9C%AC%E8%B4%A8"><span class="toc-number">1.4.4.</span> <span class="toc-text">图像生成模型的本质</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#VAE-Compute-P-theta-x"><span class="toc-number">1.4.5.</span> <span class="toc-text">VAE: Compute $P_\theta(x)$</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#DDPM-Compute-P-theta-x"><span class="toc-number">1.4.6.</span> <span class="toc-text">DDPM: Compute $P_\theta(x)$</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#Lower-bound-of-logP-x"><span class="toc-number">1.4.6.1.</span> <span class="toc-text">Lower bound of $logP(x)$</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#Maximize-lower-bound"><span class="toc-number">1.4.6.2.</span> <span class="toc-text">Maximize lower bound</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%87%87%E6%A0%B7%E6%B5%81%E7%A8%8B"><span class="toc-number">1.4.7.</span> <span class="toc-text">采样流程</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%80%E5%90%8E%E8%BF%98%E8%A6%81%E5%8A%A0%E4%B8%80%E4%B8%AAnoise"><span class="toc-number">1.4.8.</span> <span class="toc-text">为什么最后还要加一个noise</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%BA%E4%BB%80%E4%B9%88Diffusion%E9%82%A3%E4%B9%88%E6%88%90%E5%8A%9F"><span class="toc-number">1.5.</span> <span class="toc-text">为什么Diffusion那么成功</span></a></li></ol></li></ol>
-    </div>
 
-    <div id="share-footer" style="display: none">
-      <ul>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.facebook.com/sharer.php?u=https://li-mingshuang.github.io/2023/10/03/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/"><i class="fab fa-facebook fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://twitter.com/share?url=https://li-mingshuang.github.io/2023/10/03/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/&text=李宏毅Diffusion课程笔记"><i class="fab fa-twitter fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.linkedin.com/shareArticle?url=https://li-mingshuang.github.io/2023/10/03/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/&title=李宏毅Diffusion课程笔记"><i class="fab fa-linkedin fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://pinterest.com/pin/create/bookmarklet/?url=https://li-mingshuang.github.io/2023/10/03/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/&is_video=false&description=李宏毅Diffusion课程笔记"><i class="fab fa-pinterest fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" href="mailto:?subject=李宏毅Diffusion课程笔记&body=Check out this article: https://li-mingshuang.github.io/2023/10/03/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/"><i class="fa-solid fa-envelope fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://getpocket.com/save?url=https://li-mingshuang.github.io/2023/10/03/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/&title=李宏毅Diffusion课程笔记"><i class="fab fa-get-pocket fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://reddit.com/submit?url=https://li-mingshuang.github.io/2023/10/03/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/&title=李宏毅Diffusion课程笔记"><i class="fab fa-reddit fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.stumbleupon.com/submit?url=https://li-mingshuang.github.io/2023/10/03/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/&title=李宏毅Diffusion课程笔记"><i class="fab fa-stumbleupon fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://digg.com/submit?url=https://li-mingshuang.github.io/2023/10/03/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/&title=李宏毅Diffusion课程笔记"><i class="fab fa-digg fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.tumblr.com/share/link?url=https://li-mingshuang.github.io/2023/10/03/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/&name=李宏毅Diffusion课程笔记&description="><i class="fab fa-tumblr fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://news.ycombinator.com/submitlink?u=https://li-mingshuang.github.io/2023/10/03/%E6%9D%8E%E5%AE%8F%E6%AF%85Diffusion%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0/&t=李宏毅Diffusion课程笔记"><i class="fab fa-hacker-news fa-lg" aria-hidden="true"></i></a></li>
-</ul>
-
-    </div>
-
-    <div id="actions-footer">
-        <a id="menu" class="icon" href="#" onclick="$('#nav-footer').toggle();return false;"><i class="fa-solid fa-bars fa-lg" aria-hidden="true"></i> Menu</a>
-        <a id="toc" class="icon" href="#" onclick="$('#toc-footer').toggle();return false;"><i class="fa-solid fa-list fa-lg" aria-hidden="true"></i> TOC</a>
-        <a id="share" class="icon" href="#" onclick="$('#share-footer').toggle();return false;"><i class="fa-solid fa-share-alt fa-lg" aria-hidden="true"></i> Share</a>
-        <a id="top" style="display:none" class="icon" href="#" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');"><i class="fa-solid fa-chevron-up fa-lg" aria-hidden="true"></i> Top</a>
-    </div>
-
-  </div>
-</div>
-
-        
         <footer id="footer">
-  <div class="footer-left">
-    Copyright &copy;
+  <div class="term-line term-foot">
+    <span class="term-prompt">$</span>
+    <span class="term-cmd">echo</span>
+    <span class="term-arg">"</span><span class="term-str">Copyright &copy;
     
     
     2022-2026
-    Li Mingshuang
-  </div>
-  <div class="footer-right">
-    <nav>
-      <ul>
-        <!--
-       --><li><a href="/">Home</a></li><!--
-     --><!--
-       --><li><a href="/about/">About</a></li><!--
-     --><!--
-       --><li><a href="/archives/">Writing</a></li><!--
-     --><!--
-       --><li><a href="/search/">Search</a></li><!--
-     -->
-      </ul>
-    </nav>
+    Li Mingshuang</span><span class="term-arg">"</span>
   </div>
 </footer>
 
@@ -412,6 +377,23 @@
 
 <script src="/js/main.js"></script>
 
+
+<script src="/js/theme-toggle.js"></script>
+
+
+<script src="/js/logo-pixels.js"></script>
+
+
+<script src="/js/logo-fracture.js"></script>
+
+
+
+
+
+  
+<script src="/js/post-toc.js"></script>
+
+
 <!-- search -->
 
 <!-- Baidu Analytics -->
@@ -421,6 +403,7 @@
 <!-- Disqus Comments -->
 
 <!-- utterances Comments -->
+
 
 </body>
 </html>

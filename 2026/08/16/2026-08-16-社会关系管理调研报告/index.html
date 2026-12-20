@@ -13,11 +13,13 @@
 <meta property="og:site_name" content="Li Mingshuang">
 <meta property="og:description" content="社会关系管理调研报告 主题：社会关系（维护与拓展）的方法论梳理与工具调研定位：作为「四件事（生命的基础）」中”社会关系”一项的支撑材料   一、背景与目标将”社会关系”作为生命基础之一，需要用系统化、可执行的方式去维护和拓展，而非依赖临时的、感性的社交行为。 本报告从两个维度展开：  方法论：提供理论依据，回答”为什么这样管理、依据是什么”； 工具：提供效率实现与可视化手段，回答”具体怎么落地”。">
 <meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://li-mingshuang.github.io/images/og-cover.png">
 <meta property="article:published_time" content="2026-08-16T23:30:00.000Z">
 <meta property="article:modified_time" content="2026-08-16T23:30:00.000Z">
 <meta property="article:author" content="Li Mingshuang">
 <meta property="article:tag" content="社会关系">
 <meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://li-mingshuang.github.io/images/og-cover.png">
     
     
       
@@ -38,6 +40,19 @@
     
     <!-- title -->
     <title>社会关系管理调研报告</title>
+    <!-- theme: 在首屏绘制前定好明暗，避免闪烁 -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var sys = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+          var theme = saved === 'light' || saved === 'dark' ? saved : sys;
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
     <!-- async scripts -->
     <!-- Google Analytics -->
 
@@ -49,90 +64,78 @@
     
 <link rel="stylesheet" href="/css/style.css">
 
+    
+<link rel="stylesheet" href="/css/design.css">
+
     <!-- persian styles -->
     
     <!-- rss -->
     
     
+      <link rel="alternate" href="/atom.xml" title="Li Mingshuang" type="application/atom+xml" />
+    
 	<!-- mathjax -->
 	
-		<script type="text/x-mathjax-config">
-		  MathJax.Hub.Config({
-			tex2jax: {
-			  skipTags: ['script', 'noscript', 'style', 'textarea', 'pre'],
-			  inlineMath: [['$','$']]
-			}
-		  });
-		</script>
-		<script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=TeX-MML-AM_CHTML' async></script>
+	
 	
 <meta name="generator" content="Hexo 6.3.0"></head>
 
 <body class="max-width mx-auto px3 ltr">
-    
-      <div id="header-post">
-  <a id="menu-icon" href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-lg"></i></a>
-  <a id="menu-icon-tablet" href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-lg"></i></a>
-  <a id="top-icon-tablet" href="#" aria-label="Top" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');" style="display:none;"><i class="fa-solid fa-chevron-up fa-lg"></i></a>
-  <span id="menu">
-    <span id="nav">
-      <ul>
-        <!--
-       --><li><a href="/">Home</a></li><!--
-     --><!--
-       --><li><a href="/about/">About</a></li><!--
-     --><!--
-       --><li><a href="/archives/">Writing</a></li><!--
-     --><!--
-       --><li><a href="/search/">Search</a></li><!--
-     -->
-      </ul>
-    </span>
-    <br/>
-    <span id="actions">
-      <ul>
-        
-        <li><a class="icon" aria-label="Previous post" href="/2026/08/16/2026-08-16-2026%E8%A7%84%E5%88%92/"><i class="fa-solid fa-chevron-left" aria-hidden="true" onmouseover="$('#i-prev').toggle();" onmouseout="$('#i-prev').toggle();"></i></a></li>
-        
-        
-        <li><a class="icon" aria-label="Next post" href="/2026/08/16/hello-world/"><i class="fa-solid fa-chevron-right" aria-hidden="true" onmouseover="$('#i-next').toggle();" onmouseout="$('#i-next').toggle();"></i></a></li>
-        
-        <li><a class="icon" aria-label="Back to top" href="#" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');"><i class="fa-solid fa-chevron-up" aria-hidden="true" onmouseover="$('#i-top').toggle();" onmouseout="$('#i-top').toggle();"></i></a></li>
-        <li><a class="icon" aria-label="Share post" href="#"><i class="fa-solid fa-share-alt" aria-hidden="true" onmouseover="$('#i-share').toggle();" onmouseout="$('#i-share').toggle();" onclick="$('#share').toggle();return false;"></i></a></li>
-      </ul>
-      <span id="i-prev" class="info" style="display:none;">Previous post</span>
-      <span id="i-next" class="info" style="display:none;">Next post</span>
-      <span id="i-top" class="info" style="display:none;">Back to top</span>
-      <span id="i-share" class="info" style="display:none;">Share post</span>
-    </span>
-    <br/>
-    <div id="share" style="display: none">
-      <ul>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.facebook.com/sharer.php?u=https://li-mingshuang.github.io/2026/08/16/2026-08-16-%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/"><i class="fab fa-facebook " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://twitter.com/share?url=https://li-mingshuang.github.io/2026/08/16/2026-08-16-%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/&text=社会关系管理调研报告"><i class="fab fa-twitter " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.linkedin.com/shareArticle?url=https://li-mingshuang.github.io/2026/08/16/2026-08-16-%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/&title=社会关系管理调研报告"><i class="fab fa-linkedin " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://pinterest.com/pin/create/bookmarklet/?url=https://li-mingshuang.github.io/2026/08/16/2026-08-16-%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/&is_video=false&description=社会关系管理调研报告"><i class="fab fa-pinterest " aria-hidden="true"></i></a></li>
-  <li><a class="icon" href="mailto:?subject=社会关系管理调研报告&body=Check out this article: https://li-mingshuang.github.io/2026/08/16/2026-08-16-%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/"><i class="fa-solid fa-envelope " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://getpocket.com/save?url=https://li-mingshuang.github.io/2026/08/16/2026-08-16-%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/&title=社会关系管理调研报告"><i class="fab fa-get-pocket " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://reddit.com/submit?url=https://li-mingshuang.github.io/2026/08/16/2026-08-16-%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/&title=社会关系管理调研报告"><i class="fab fa-reddit " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.stumbleupon.com/submit?url=https://li-mingshuang.github.io/2026/08/16/2026-08-16-%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/&title=社会关系管理调研报告"><i class="fab fa-stumbleupon " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://digg.com/submit?url=https://li-mingshuang.github.io/2026/08/16/2026-08-16-%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/&title=社会关系管理调研报告"><i class="fab fa-digg " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.tumblr.com/share/link?url=https://li-mingshuang.github.io/2026/08/16/2026-08-16-%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/&name=社会关系管理调研报告&description="><i class="fab fa-tumblr " aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://news.ycombinator.com/submitlink?u=https://li-mingshuang.github.io/2026/08/16/2026-08-16-%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/&t=社会关系管理调研报告"><i class="fab fa-hacker-news " aria-hidden="true"></i></a></li>
-</ul>
-
-    </div>
-    <div id="toc">
-      <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A"><span class="toc-number">1.</span> <span class="toc-text">社会关系管理调研报告</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E8%83%8C%E6%99%AF%E4%B8%8E%E7%9B%AE%E6%A0%87"><span class="toc-number">1.1.</span> <span class="toc-text">一、背景与目标</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%8C%E3%80%81%E6%96%B9%E6%B3%95%E8%AE%BA-x2F-%E7%90%86%E8%AE%BA%E4%BE%9D%E6%8D%AE"><span class="toc-number">1.2.</span> <span class="toc-text">二、方法论 &#x2F; 理论依据</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-%E9%82%93%E5%B7%B4%E6%95%B0%EF%BC%88Dunbar%E2%80%99s-Number%EF%BC%89%E2%80%94-%E5%88%86%E5%B1%82%E7%BB%B4%E6%8A%A4%E7%9A%84%E6%A0%B9%E5%9F%BA"><span class="toc-number">1.2.1.</span> <span class="toc-text">1. 邓巴数（Dunbar’s Number）— 分层维护的根基</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-%E5%BC%BA%E5%BC%B1%E5%85%B3%E7%B3%BB%E7%90%86%E8%AE%BA%EF%BC%88Granovetter-1973%EF%BC%89"><span class="toc-number">1.2.2.</span> <span class="toc-text">2. 强弱关系理论（Granovetter, 1973）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-%E7%BB%93%E6%9E%84%E6%B4%9E%EF%BC%88Ronald-Burt%EF%BC%89"><span class="toc-number">1.2.3.</span> <span class="toc-text">3. 结构洞（Ronald Burt）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-%E7%A4%BE%E4%BC%9A%E8%B5%84%E6%9C%AC%E7%90%86%E8%AE%BA%EF%BC%88Bourdieu-x2F-Coleman-x2F-Putnam%EF%BC%89"><span class="toc-number">1.2.4.</span> <span class="toc-text">4. 社会资本理论（Bourdieu &#x2F; Coleman &#x2F; Putnam）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-Give-and-Take%EF%BC%88Adam-Grant%EF%BC%89"><span class="toc-number">1.2.5.</span> <span class="toc-text">5. Give and Take（Adam Grant）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-%E7%A4%BE%E4%BC%9A%E6%94%AF%E6%8C%81%E4%B8%8E%E5%81%A5%E5%BA%B7%EF%BC%88%E5%93%88%E4%BD%9B%E6%88%90%E4%BA%BA%E5%8F%91%E5%B1%95%E7%A0%94%E7%A9%B6%EF%BC%89"><span class="toc-number">1.2.6.</span> <span class="toc-text">6. 社会支持与健康（哈佛成人发展研究）</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E6%96%B9%E6%B3%95%E8%AE%BA%E6%80%BB%E7%BB%93"><span class="toc-number">1.3.</span> <span class="toc-text">三、方法论总结</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9B%9B%E3%80%81%E5%B7%A5%E5%85%B7%EF%BC%88%E6%95%88%E7%8E%87%E5%AE%9E%E7%8E%B0-%E5%8F%AF%E8%A7%86%E5%8C%96%EF%BC%89"><span class="toc-number">1.4.</span> <span class="toc-text">四、工具（效率实现 + 可视化）</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%90%BD%E5%9C%B0%E4%BC%98%E5%85%88%E7%BA%A7%E5%BB%BA%E8%AE%AE"><span class="toc-number">1.4.1.</span> <span class="toc-text">落地优先级建议</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%94%E3%80%81%E8%BF%9B%E4%B8%80%E6%AD%A5%E4%BA%86%E8%A7%A3%E7%9A%84%E8%B5%84%E6%BA%90"><span class="toc-number">1.5.</span> <span class="toc-text">五、进一步了解的资源</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B9%A6%E7%B1%8D"><span class="toc-number">1.5.1.</span> <span class="toc-text">书籍</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%AE%BA%E6%96%87-x2F-%E7%A0%94%E7%A9%B6"><span class="toc-number">1.5.2.</span> <span class="toc-text">论文 &#x2F; 研究</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%BA%BF%E4%B8%8A%E8%B5%84%E6%BA%90"><span class="toc-number">1.5.3.</span> <span class="toc-text">线上资源</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%85%AC%E5%BC%80%E8%AF%BE"><span class="toc-number">1.5.4.</span> <span class="toc-text">公开课</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%9C%80%E7%9B%B4%E6%8E%A5%E7%9B%B8%E5%85%B3%EF%BC%9A%E5%B9%B8%E7%A6%8F%E4%B8%8E%E5%85%B3%E7%B3%BB%E7%A7%91%E5%AD%A6"><span class="toc-number">1.5.4.1.</span> <span class="toc-text">最直接相关：幸福与关系科学</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%90%86%E8%AE%BA%E5%9F%BA%E7%A1%80%EF%BC%9A%E7%A4%BE%E4%BC%9A%E5%BF%83%E7%90%86%E5%AD%A6-x2F-%E7%BD%91%E7%BB%9C%E5%88%86%E6%9E%90"><span class="toc-number">1.5.4.2.</span> <span class="toc-text">理论基础：社会心理学 &#x2F; 网络分析</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%AE%9E%E6%93%8D%E6%8A%80%E8%83%BD%EF%BC%9A%E6%B2%9F%E9%80%9A-x2F-%E8%B0%88%E5%88%A4-x2F-%E5%BD%B1%E5%93%8D%E5%8A%9B"><span class="toc-number">1.5.4.3.</span> <span class="toc-text">实操技能：沟通 &#x2F; 谈判 &#x2F; 影响力</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%B7%A5%E5%85%B7%E5%AE%98%E7%BD%91%EF%BC%88%E7%9B%B4%E6%8E%A5%E4%BD%93%E9%AA%8C%EF%BC%89"><span class="toc-number">1.5.5.</span> <span class="toc-text">工具官网（直接体验）</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%99%84%EF%BC%9A%E4%B8%80%E5%8F%A5%E8%AF%9D%E9%80%9F%E6%9F%A5"><span class="toc-number">1.6.</span> <span class="toc-text">附：一句话速查</span></a></li></ol></li></ol>
-    </div>
-  </span>
-</div>
-
-    
     <div class="content index py4 ">
         
-        <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
-  <header>
+        <header id="header">
+  
+  <div class="term-titlebar">
+    <a class="u-url u-uid term-session" href="/">
+      
+        <canvas id="logo-canvas" class="u-logo" role="img"
+          aria-label="Li Mingshuang logo"></canvas>
+        <noscript>
+          <img id="logo" alt class="u-logo" src="/images/logo.png" />
+        </noscript>
+      
+      <span class="term-host">li-mingshuang@blog</span><span class="term-colon">:</span><span class="term-path">~</span>
+    </a>
+    <button id="theme-toggle" class="term-toggle" type="button"
+      aria-label="Toggle light/dark theme" title="Toggle light/dark theme">
+      <span class="term-toggle-key">theme</span><span class="term-toggle-eq">=</span><span class="term-toggle-val" data-theme-label>dark</span>
+    </button>
+    <span class="term-tty">tty1</span>
+  </div>
+
+  
+  <div id="nav">
+    <span class="term-prompt" aria-hidden="true">$</span>
+    <span class="term-cmd">cd</span>
+    <ul>
+      <li class="icon">
+        <a href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-2x"></i></a>
+      </li>
+      <!--
+     --><li><a href="/">Home</a></li><!--
+   --><!--
+     --><li><a href="/about/">About</a></li><!--
+   --><!--
+     --><li><a href="/archives/">Writing</a></li><!--
+   --><!--
+     --><li><a href="/search/">Search</a></li><!--
+   -->
+    </ul>
+  </div>
+</header>
+
+        
+
+
+
+  
+  
+    
+    
+  
+
+<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+  <header class="term-out">
     
     <h1 class="posttitle p-name" itemprop="name headline">
         社会关系管理调研报告
@@ -168,8 +171,47 @@
   </header>
   
 
-  <div class="content e-content" itemprop="articleBody">
-    <h1 id="社会关系管理调研报告"><a href="#社会关系管理调研报告" class="headerlink" title="社会关系管理调研报告"></a>社会关系管理调研报告</h1><blockquote>
+  
+  
+  
+    <aside class="post-side">
+      
+      <details class="post-toc" open>
+        <summary class="post-toc-summary">
+          <span class="post-toc-cmd">grep -n</span>
+          <span class="post-toc-count">21</span>
+        </summary>
+        <nav aria-label="Table of contents">
+          <ul class="toc-list">
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#一、背景与目标">一、背景与目标</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#二、方法论-x2F-理论依据">二、方法论 / 理论依据</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#1-邓巴数（Dunbar’s-Number）—-分层维护的根基">1. 邓巴数（Dunbar’s Number）— 分层维护的根基</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#2-强弱关系理论（Granovetter-1973）">2. 强弱关系理论（Granovetter, 1973）</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#3-结构洞（Ronald-Burt）">3. 结构洞（Ronald Burt）</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#4-社会资本理论（Bourdieu-x2F-Coleman-x2F-Putnam）">4. 社会资本理论（Bourdieu / Coleman / Putnam）</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#5-Give-and-Take（Adam-Grant）">5. Give and Take（Adam Grant）</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#6-社会支持与健康（哈佛成人发展研究）">6. 社会支持与健康（哈佛成人发展研究）</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#三、方法论总结">三、方法论总结</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#四、工具（效率实现-可视化）">四、工具（效率实现 + 可视化）</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#落地优先级建议">落地优先级建议</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#五、进一步了解的资源">五、进一步了解的资源</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#书籍">书籍</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#论文-x2F-研究">论文 / 研究</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#线上资源">线上资源</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#公开课">公开课</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#最直接相关：幸福与关系科学">最直接相关：幸福与关系科学</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#理论基础：社会心理学-x2F-网络分析">理论基础：社会心理学 / 网络分析</a></li>
+  <li class="toc-item" data-depth="2"><a class="toc-link" href="#实操技能：沟通-x2F-谈判-x2F-影响力">实操技能：沟通 / 谈判 / 影响力</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#工具官网（直接体验）">工具官网（直接体验）</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#附：一句话速查">附：一句话速查</a></li>
+</ul>
+
+        </nav>
+      </details>
+    </aside>
+  
+  <div class="content e-content term-out" itemprop="articleBody">
+    <blockquote>
 <p>主题：社会关系（维护与拓展）的方法论梳理与工具调研<br>定位：作为「四件事（生命的基础）」中”社会关系”一项的支撑材料</p>
 </blockquote>
 <hr>
@@ -456,79 +498,31 @@
 </article>
 
 
+  <nav id="post-nav">
+    <span class="post-nav-prev">
+      
+        <span class="post-nav-label">../</span><a href="/2026/08/16/2026-08-16-2026%E8%A7%84%E5%88%92/">2026规划</a>
+      
+    </span>
+    <span class="post-nav-next">
+      
+        <a href="/2026/04/04/260404-%E5%B0%8F%E5%8C%97%E5%85%AC%E5%9B%AD%E6%A8%B1%E8%8A%B1/">260404_小北公园樱花</a><span class="post-nav-label">/..</span>
+      
+    </span>
+  </nav>
 
-        
-          <div id="footer-post-container">
-  <div id="footer-post">
 
-    <div id="nav-footer" style="display: none">
-      <ul>
-        
-          <li><a href="/">Home</a></li>
-        
-          <li><a href="/about/">About</a></li>
-        
-          <li><a href="/archives/">Writing</a></li>
-        
-          <li><a href="/search/">Search</a></li>
-        
-      </ul>
-    </div>
 
-    <div id="toc-footer" style="display: none">
-      <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A"><span class="toc-number">1.</span> <span class="toc-text">社会关系管理调研报告</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E8%83%8C%E6%99%AF%E4%B8%8E%E7%9B%AE%E6%A0%87"><span class="toc-number">1.1.</span> <span class="toc-text">一、背景与目标</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%8C%E3%80%81%E6%96%B9%E6%B3%95%E8%AE%BA-x2F-%E7%90%86%E8%AE%BA%E4%BE%9D%E6%8D%AE"><span class="toc-number">1.2.</span> <span class="toc-text">二、方法论 &#x2F; 理论依据</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-%E9%82%93%E5%B7%B4%E6%95%B0%EF%BC%88Dunbar%E2%80%99s-Number%EF%BC%89%E2%80%94-%E5%88%86%E5%B1%82%E7%BB%B4%E6%8A%A4%E7%9A%84%E6%A0%B9%E5%9F%BA"><span class="toc-number">1.2.1.</span> <span class="toc-text">1. 邓巴数（Dunbar’s Number）— 分层维护的根基</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-%E5%BC%BA%E5%BC%B1%E5%85%B3%E7%B3%BB%E7%90%86%E8%AE%BA%EF%BC%88Granovetter-1973%EF%BC%89"><span class="toc-number">1.2.2.</span> <span class="toc-text">2. 强弱关系理论（Granovetter, 1973）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-%E7%BB%93%E6%9E%84%E6%B4%9E%EF%BC%88Ronald-Burt%EF%BC%89"><span class="toc-number">1.2.3.</span> <span class="toc-text">3. 结构洞（Ronald Burt）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-%E7%A4%BE%E4%BC%9A%E8%B5%84%E6%9C%AC%E7%90%86%E8%AE%BA%EF%BC%88Bourdieu-x2F-Coleman-x2F-Putnam%EF%BC%89"><span class="toc-number">1.2.4.</span> <span class="toc-text">4. 社会资本理论（Bourdieu &#x2F; Coleman &#x2F; Putnam）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-Give-and-Take%EF%BC%88Adam-Grant%EF%BC%89"><span class="toc-number">1.2.5.</span> <span class="toc-text">5. Give and Take（Adam Grant）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-%E7%A4%BE%E4%BC%9A%E6%94%AF%E6%8C%81%E4%B8%8E%E5%81%A5%E5%BA%B7%EF%BC%88%E5%93%88%E4%BD%9B%E6%88%90%E4%BA%BA%E5%8F%91%E5%B1%95%E7%A0%94%E7%A9%B6%EF%BC%89"><span class="toc-number">1.2.6.</span> <span class="toc-text">6. 社会支持与健康（哈佛成人发展研究）</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E6%96%B9%E6%B3%95%E8%AE%BA%E6%80%BB%E7%BB%93"><span class="toc-number">1.3.</span> <span class="toc-text">三、方法论总结</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9B%9B%E3%80%81%E5%B7%A5%E5%85%B7%EF%BC%88%E6%95%88%E7%8E%87%E5%AE%9E%E7%8E%B0-%E5%8F%AF%E8%A7%86%E5%8C%96%EF%BC%89"><span class="toc-number">1.4.</span> <span class="toc-text">四、工具（效率实现 + 可视化）</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%90%BD%E5%9C%B0%E4%BC%98%E5%85%88%E7%BA%A7%E5%BB%BA%E8%AE%AE"><span class="toc-number">1.4.1.</span> <span class="toc-text">落地优先级建议</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%94%E3%80%81%E8%BF%9B%E4%B8%80%E6%AD%A5%E4%BA%86%E8%A7%A3%E7%9A%84%E8%B5%84%E6%BA%90"><span class="toc-number">1.5.</span> <span class="toc-text">五、进一步了解的资源</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B9%A6%E7%B1%8D"><span class="toc-number">1.5.1.</span> <span class="toc-text">书籍</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%AE%BA%E6%96%87-x2F-%E7%A0%94%E7%A9%B6"><span class="toc-number">1.5.2.</span> <span class="toc-text">论文 &#x2F; 研究</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%BA%BF%E4%B8%8A%E8%B5%84%E6%BA%90"><span class="toc-number">1.5.3.</span> <span class="toc-text">线上资源</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%85%AC%E5%BC%80%E8%AF%BE"><span class="toc-number">1.5.4.</span> <span class="toc-text">公开课</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%9C%80%E7%9B%B4%E6%8E%A5%E7%9B%B8%E5%85%B3%EF%BC%9A%E5%B9%B8%E7%A6%8F%E4%B8%8E%E5%85%B3%E7%B3%BB%E7%A7%91%E5%AD%A6"><span class="toc-number">1.5.4.1.</span> <span class="toc-text">最直接相关：幸福与关系科学</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%90%86%E8%AE%BA%E5%9F%BA%E7%A1%80%EF%BC%9A%E7%A4%BE%E4%BC%9A%E5%BF%83%E7%90%86%E5%AD%A6-x2F-%E7%BD%91%E7%BB%9C%E5%88%86%E6%9E%90"><span class="toc-number">1.5.4.2.</span> <span class="toc-text">理论基础：社会心理学 &#x2F; 网络分析</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%AE%9E%E6%93%8D%E6%8A%80%E8%83%BD%EF%BC%9A%E6%B2%9F%E9%80%9A-x2F-%E8%B0%88%E5%88%A4-x2F-%E5%BD%B1%E5%93%8D%E5%8A%9B"><span class="toc-number">1.5.4.3.</span> <span class="toc-text">实操技能：沟通 &#x2F; 谈判 &#x2F; 影响力</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%B7%A5%E5%85%B7%E5%AE%98%E7%BD%91%EF%BC%88%E7%9B%B4%E6%8E%A5%E4%BD%93%E9%AA%8C%EF%BC%89"><span class="toc-number">1.5.5.</span> <span class="toc-text">工具官网（直接体验）</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%99%84%EF%BC%9A%E4%B8%80%E5%8F%A5%E8%AF%9D%E9%80%9F%E6%9F%A5"><span class="toc-number">1.6.</span> <span class="toc-text">附：一句话速查</span></a></li></ol></li></ol>
-    </div>
 
-    <div id="share-footer" style="display: none">
-      <ul>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.facebook.com/sharer.php?u=https://li-mingshuang.github.io/2026/08/16/2026-08-16-%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/"><i class="fab fa-facebook fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://twitter.com/share?url=https://li-mingshuang.github.io/2026/08/16/2026-08-16-%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/&text=社会关系管理调研报告"><i class="fab fa-twitter fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.linkedin.com/shareArticle?url=https://li-mingshuang.github.io/2026/08/16/2026-08-16-%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/&title=社会关系管理调研报告"><i class="fab fa-linkedin fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://pinterest.com/pin/create/bookmarklet/?url=https://li-mingshuang.github.io/2026/08/16/2026-08-16-%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/&is_video=false&description=社会关系管理调研报告"><i class="fab fa-pinterest fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" href="mailto:?subject=社会关系管理调研报告&body=Check out this article: https://li-mingshuang.github.io/2026/08/16/2026-08-16-%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/"><i class="fa-solid fa-envelope fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://getpocket.com/save?url=https://li-mingshuang.github.io/2026/08/16/2026-08-16-%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/&title=社会关系管理调研报告"><i class="fab fa-get-pocket fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://reddit.com/submit?url=https://li-mingshuang.github.io/2026/08/16/2026-08-16-%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/&title=社会关系管理调研报告"><i class="fab fa-reddit fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.stumbleupon.com/submit?url=https://li-mingshuang.github.io/2026/08/16/2026-08-16-%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/&title=社会关系管理调研报告"><i class="fab fa-stumbleupon fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://digg.com/submit?url=https://li-mingshuang.github.io/2026/08/16/2026-08-16-%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/&title=社会关系管理调研报告"><i class="fab fa-digg fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="http://www.tumblr.com/share/link?url=https://li-mingshuang.github.io/2026/08/16/2026-08-16-%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/&name=社会关系管理调研报告&description="><i class="fab fa-tumblr fa-lg" aria-hidden="true"></i></a></li>
-  <li><a class="icon" target="_blank" rel="noopener" href="https://news.ycombinator.com/submitlink?u=https://li-mingshuang.github.io/2026/08/16/2026-08-16-%E7%A4%BE%E4%BC%9A%E5%85%B3%E7%B3%BB%E7%AE%A1%E7%90%86%E8%B0%83%E7%A0%94%E6%8A%A5%E5%91%8A/&t=社会关系管理调研报告"><i class="fab fa-hacker-news fa-lg" aria-hidden="true"></i></a></li>
-</ul>
-
-    </div>
-
-    <div id="actions-footer">
-        <a id="menu" class="icon" href="#" onclick="$('#nav-footer').toggle();return false;"><i class="fa-solid fa-bars fa-lg" aria-hidden="true"></i> Menu</a>
-        <a id="toc" class="icon" href="#" onclick="$('#toc-footer').toggle();return false;"><i class="fa-solid fa-list fa-lg" aria-hidden="true"></i> TOC</a>
-        <a id="share" class="icon" href="#" onclick="$('#share-footer').toggle();return false;"><i class="fa-solid fa-share-alt fa-lg" aria-hidden="true"></i> Share</a>
-        <a id="top" style="display:none" class="icon" href="#" onclick="$('html, body').animate({ scrollTop: 0 }, 'fast');"><i class="fa-solid fa-chevron-up fa-lg" aria-hidden="true"></i> Top</a>
-    </div>
-
-  </div>
-</div>
-
-        
         <footer id="footer">
-  <div class="footer-left">
-    Copyright &copy;
+  <div class="term-line term-foot">
+    <span class="term-prompt">$</span>
+    <span class="term-cmd">echo</span>
+    <span class="term-arg">"</span><span class="term-str">Copyright &copy;
     
     
     2022-2026
-    Li Mingshuang
-  </div>
-  <div class="footer-right">
-    <nav>
-      <ul>
-        <!--
-       --><li><a href="/">Home</a></li><!--
-     --><!--
-       --><li><a href="/about/">About</a></li><!--
-     --><!--
-       --><li><a href="/archives/">Writing</a></li><!--
-     --><!--
-       --><li><a href="/search/">Search</a></li><!--
-     -->
-      </ul>
-    </nav>
+    Li Mingshuang</span><span class="term-arg">"</span>
   </div>
 </footer>
 
@@ -575,6 +569,23 @@
 
 <script src="/js/main.js"></script>
 
+
+<script src="/js/theme-toggle.js"></script>
+
+
+<script src="/js/logo-pixels.js"></script>
+
+
+<script src="/js/logo-fracture.js"></script>
+
+
+
+
+
+  
+<script src="/js/post-toc.js"></script>
+
+
 <!-- search -->
 
 <!-- Baidu Analytics -->
@@ -584,6 +595,7 @@
 <!-- Disqus Comments -->
 
 <!-- utterances Comments -->
+
 
 </body>
 </html>
