@@ -6,12 +6,12 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="HandheldFriendly" content="True">
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
-    <meta name="description" content="字体_fonts.styl 里声明了 8 个 @font-face，local() 加 url() 双来源，系统里没有的字体就下载我这份。 lib 目录 66 个字体文件，242MB。思源宋体 57MB，苹方整套 6 个各 10MB，微软雅黑 14MB，霞鹜文楷 3 个各 16MB。 问题是这些字体大部分不是系统自带的。macOS 上没有微软雅黑，打开页面先下 14MB。字体落地前排版是悬空的。">
+    <meta name="description" content="八节按做的先后排。字体、样式、logo、目录、首页命令行是改动；修了个 bug 和删掉的是清理；最后一节交代没动什么。 字体_fonts.styl 里声明了 8 个 @font-face，local() 加 url() 双来源，系统里没有的字体就下载我这份。 lib 目录 66 个字体文件，242MB。思源宋体 57MB，苹方整套 6 个各 10MB，微软雅黑 14MB，霞鹜文楷 3 个各 16M">
 <meta property="og:type" content="article">
 <meta property="og:title" content="把博客改造成一台终端">
 <meta property="og:url" content="https://li-mingshuang.github.io/2026/12/20/2026-12-20-%E6%8A%8A%E5%8D%9A%E5%AE%A2%E6%94%B9%E9%80%A0%E6%88%90%E4%B8%80%E5%8F%B0%E7%BB%88%E7%AB%AF/index.html">
 <meta property="og:site_name" content="Li Mingshuang">
-<meta property="og:description" content="字体_fonts.styl 里声明了 8 个 @font-face，local() 加 url() 双来源，系统里没有的字体就下载我这份。 lib 目录 66 个字体文件，242MB。思源宋体 57MB，苹方整套 6 个各 10MB，微软雅黑 14MB，霞鹜文楷 3 个各 16MB。 问题是这些字体大部分不是系统自带的。macOS 上没有微软雅黑，打开页面先下 14MB。字体落地前排版是悬空的。">
+<meta property="og:description" content="八节按做的先后排。字体、样式、logo、目录、首页命令行是改动；修了个 bug 和删掉的是清理；最后一节交代没动什么。 字体_fonts.styl 里声明了 8 个 @font-face，local() 加 url() 双来源，系统里没有的字体就下载我这份。 lib 目录 66 个字体文件，242MB。思源宋体 57MB，苹方整套 6 个各 10MB，微软雅黑 14MB，霞鹜文楷 3 个各 16M">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://li-mingshuang.github.io/images/og-cover.png">
 <meta property="article:published_time" content="2026-12-20T21:50:00.000Z">
@@ -177,14 +177,18 @@
       <details class="post-toc" open>
         <summary class="post-toc-summary">
           <span class="post-toc-cmd">grep -n</span>
-          <span class="post-toc-count">4</span>
+          <span class="post-toc-count">8</span>
         </summary>
         <nav aria-label="Table of contents">
           <ul class="toc-list">
   <li class="toc-item" data-depth="0"><a class="toc-link" href="#字体">字体</a></li>
   <li class="toc-item" data-depth="0"><a class="toc-link" href="#样式">样式</a></li>
-  <li class="toc-item" data-depth="0"><a class="toc-link" href="#目录和命令行">目录和命令行</a></li>
-  <li class="toc-item" data-depth="0"><a class="toc-link" href="#清理">清理</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#logo">logo</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#目录">目录</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#首页命令行">首页命令行</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#修了个-bug">修了个 bug</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#删掉的">删掉的</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#没动的">没动的</a></li>
 </ul>
 
         </nav>
@@ -192,26 +196,32 @@
     </aside>
   
   <div class="content e-content term-out" itemprop="articleBody">
-    <h2 id="字体"><a href="#字体" class="headerlink" title="字体"></a>字体</h2><p><code>_fonts.styl</code> 里声明了 8 个 <code>@font-face</code>，<code>local()</code> 加 <code>url()</code> 双来源，系统里没有的字体就下载我这份。</p>
+    <p>八节按做的先后排。字体、样式、logo、目录、首页命令行是改动；修了个 bug 和删掉的是清理；最后一节交代没动什么。</p>
+<h2 id="字体"><a href="#字体" class="headerlink" title="字体"></a>字体</h2><p><code>_fonts.styl</code> 里声明了 8 个 <code>@font-face</code>，<code>local()</code> 加 <code>url()</code> 双来源，系统里没有的字体就下载我这份。</p>
 <p>lib 目录 66 个字体文件，242MB。思源宋体 57MB，苹方整套 6 个各 10MB，微软雅黑 14MB，霞鹜文楷 3 个各 16MB。</p>
 <p>问题是这些字体大部分不是系统自带的。macOS 上没有微软雅黑，打开页面先下 14MB。字体落地前排版是悬空的。</p>
 <p>全删了，改成系统字体栈：</p>
 <figure class="highlight stylus"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="variable">$font</span>-family-<span class="selector-tag">body</span> = system-ui, -apple-system, <span class="string">&quot;PingFang SC&quot;</span>, <span class="string">&quot;Hiragino Sans GB&quot;</span>, <span class="string">&quot;Microsoft YaHei&quot;</span>, <span class="string">&quot;Noto Sans CJK SC&quot;</span>, sans-serif</span><br></pre></td></tr></table></figure>
 
-<h2 id="样式"><a href="#样式" class="headerlink" title="样式"></a>样式</h2><p>新写 <code>design.styl</code>，1277 行，叠在主题原样式上面。单一绿色相，靠亮度分层，20 个色值全是绿的。CRT 扫描线、荧光晕、暗角三层。浅色主题是同一色相反转明度，辉光全关。正文 14px，段距 12px，标题上边距 28~44px。</p>
-<p>标题栏那个仙人掌改成 Canvas 逐像素画（<code>logo-fracture.js</code>，302 行）。平时纯绿剪影，每 5~8 秒裂变一次：扫描线扫过，整行错位，逐个熄灭，从噪声收敛，收敛时露出插画原色再褪回单色。开了「减少动态效果」就不跑。</p>
-<h2 id="目录和命令行"><a href="#目录和命令行" class="headerlink" title="目录和命令行"></a>目录和命令行</h2><p>文章页目录原来藏在右上角汉堡里，得点开才看得到。现在浮在正文右侧留白，<code>position: fixed</code> 吸顶。窄屏没留白，落到标题下方，21 条有 584px 高会把正文推出首屏，所以用 <code>&lt;details&gt;</code> 默认收起。上下篇也从汉堡搬到文末。</p>
-<p>首页那行原来是 CSS 画的假光标，敲不了字。换成真 <code>&lt;input&gt;</code>，原生光标 <code>caret-color: transparent</code> 藏掉，另放一个方块光标按文本宽度定位。<code>help</code> <code>ls</code> <code>ls tags</code> <code>grep</code> <code>cd</code> <code>theme</code> <code>clear</code>，上下键翻历史，Tab 补全，数据读 <code>search.xml</code>。</p>
-<h2 id="清理"><a href="#清理" class="headerlink" title="清理"></a>清理</h2><p>搜索页样式写的是 <code>.search-result li</code>，<code>search.js</code> 生成的其实是 <code>#search-result ul.search-result-list</code>。选择器对不上，标题落回主题的 <code>#363533</code> 深灰，近黑底上看不见；关键词高亮是 <code>#2bbc8a</code> 青绿，全站唯一的异色。用同等权重覆盖回来了。</p>
-<p>顺手删掉死的：</p>
-<ul>
+<h2 id="样式"><a href="#样式" class="headerlink" title="样式"></a>样式</h2><p>新写 <code>design.styl</code>，1277 行，叠在主题原样式上面。单一绿色相，靠亮度分层，20 个色值全是绿的。CRT 扫描线、荧光晕、暗角三层。浅色主题是同一色相反转明度，辉光全关。</p>
+<p>正文 14px，段距 12px，标题上边距 28~44px。</p>
+<h2 id="logo"><a href="#logo" class="headerlink" title="logo"></a>logo</h2><p><code>logo-fracture.js</code>，302 行，Canvas 逐像素画。平时纯绿剪影，每 5~8 秒裂变一次：扫描线扫过，整行错位，逐个熄灭，从噪声收敛。收敛时露出插画原色，再褪回单色。</p>
+<p>开了「减少动态效果」就不跑。</p>
+<h2 id="目录"><a href="#目录" class="headerlink" title="目录"></a>目录</h2><p>原来藏在右上角汉堡里。现在浮在正文右侧留白，<code>position: fixed</code> 吸顶。</p>
+<p>窄屏没留白，落到标题下方。21 条有 584px 高，会把正文推出首屏，所以用 <code>&lt;details&gt;</code> 默认收起。</p>
+<p>上下篇搬到文末。</p>
+<h2 id="首页命令行"><a href="#首页命令行" class="headerlink" title="首页命令行"></a>首页命令行</h2><p>原来是 CSS 画的假光标，敲不了字。换成真 <code>&lt;input&gt;</code>，原生光标 <code>caret-color: transparent</code> 藏掉，另放一个方块光标按文本宽度定位。</p>
+<p><code>help</code> <code>ls</code> <code>ls tags</code> <code>grep</code> <code>cd</code> <code>theme</code> <code>clear</code>，上下键翻历史，Tab 补全。数据读 <code>search.xml</code>。</p>
+<h2 id="修了个-bug"><a href="#修了个-bug" class="headerlink" title="修了个 bug"></a>修了个 bug</h2><p>搜索页样式写的是 <code>.search-result li</code>，<code>search.js</code> 生成的其实是 <code>#search-result ul.search-result-list</code>。选择器对不上，标题落回主题的 <code>#363533</code> 深灰，近黑底上看不见。关键词高亮是 <code>#2bbc8a</code> 青绿，全站唯一的异色。</p>
+<p>用同等权重覆盖回来了。</p>
+<h2 id="删掉的"><a href="#删掉的" class="headerlink" title="删掉的"></a>删掉的</h2><ul>
 <li>文章页汉堡面板 3 个 partial 和 2 个样式文件，目录和上下篇搬走后没人 include</li>
 <li><code>main.js</code> 里 <code>#menu</code> &#x2F; <code>#footer-post</code> &#x2F; <code>#menu-icon</code> 那套滚动逻辑</li>
 <li><code>.term-perm</code>、<code>#header #title h1</code>、<code>body .h2</code>、<code>#error-404</code>，模板里查不到对应元素</li>
 <li>8MB 的重复图片，webp 版本还在</li>
 <li>一份样式备份</li>
 </ul>
-<p>Hexo 6.3 和 cactus 主题没换，原来的文章一篇没少。</p>
+<h2 id="没动的"><a href="#没动的" class="headerlink" title="没动的"></a>没动的</h2><p>Hexo 6.3，cactus 主题，54 篇文章，permalink 结构。</p>
 
   </div>
 </article>
