@@ -11,7 +11,23 @@
   <rights>All rights reserved 2026, Li Mingshuang</rights>
   <subtitle>Good day! Click About to know me!</subtitle>
   <title>Li Mingshuang</title>
-  <updated>2026-08-16T23:30:00.000Z</updated>
+  <updated>2026-12-20T21:50:00.000Z</updated>
+  <entry>
+    <author>
+      <name>Li Mingshuang</name>
+    </author>
+    <category term="blog" scheme="https://li-mingshuang.github.io/tags/blog/"/>
+    <category term="tool" scheme="https://li-mingshuang.github.io/tags/tool/"/>
+    <id>https://li-mingshuang.github.io/2026/12/20/2026-12-20-%E6%8A%8A%E5%8D%9A%E5%AE%A2%E6%94%B9%E9%80%A0%E6%88%90%E4%B8%80%E5%8F%B0%E7%BB%88%E7%AB%AF/</id>
+    <link href="https://li-mingshuang.github.io/2026/12/20/2026-12-20-%E6%8A%8A%E5%8D%9A%E5%AE%A2%E6%94%B9%E9%80%A0%E6%88%90%E4%B8%80%E5%8F%B0%E7%BB%88%E7%AB%AF/"/>
+    <published>2026-12-20T21:50:00.000Z</published>
+    <summary>
+      <![CDATA[<p>前前后后迭代了十几版，把这个博客从里到外换了一遍。记一下改了什么、为什么这么改。</p>
+<h2 id="先砍掉-242MB-字体"><a href="#先砍掉-242MB-字体" class="headerlink" title="先砍掉 242MB]]>
+    </summary>
+    <title>把博客改造成一台终端</title>
+    <updated>2026-12-20T21:50:00.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Li Mingshuang</name>
@@ -202,8 +218,8 @@
     <author>
       <name>Li Mingshuang</name>
     </author>
-    <category term="solution" scheme="https://li-mingshuang.github.io/tags/solution/"/>
     <category term="tool" scheme="https://li-mingshuang.github.io/tags/tool/"/>
+    <category term="solution" scheme="https://li-mingshuang.github.io/tags/solution/"/>
     <id>https://li-mingshuang.github.io/2023/10/03/Excel%EF%BC%9A%E7%BB%9F%E8%AE%A1%E5%8C%85%E5%90%AB%E7%89%B9%E5%AE%9A%E6%96%87%E6%9C%AC%E7%9A%84%E5%8D%95%E5%85%83%E6%A0%BC%E6%95%B0%E9%87%8F/</id>
     <link href="https://li-mingshuang.github.io/2023/10/03/Excel%EF%BC%9A%E7%BB%9F%E8%AE%A1%E5%8C%85%E5%90%AB%E7%89%B9%E5%AE%9A%E6%96%87%E6%9C%AC%E7%9A%84%E5%8D%95%E5%85%83%E6%A0%BC%E6%95%B0%E9%87%8F/"/>
     <published>2023-10-03T21:14:22.000Z</published>
@@ -335,20 +351,5 @@
     </summary>
     <title>221029-周六</title>
     <updated>2022-10-30T00:58:02.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Li Mingshuang</name>
-    </author>
-    <category term="journal" scheme="https://li-mingshuang.github.io/tags/journal/"/>
-    <id>https://li-mingshuang.github.io/2022/10/30/%E6%97%A5%E5%BF%97/221028-%E5%91%A8%E4%BA%94/</id>
-    <link href="https://li-mingshuang.github.io/2022/10/30/%E6%97%A5%E5%BF%97/221028-%E5%91%A8%E4%BA%94/"/>
-    <published>2022-10-30T00:48:14.000Z</published>
-    <summary>
-      <![CDATA[<h3 id="完成"><a href="#完成" class="headerlink" title="完成"></a>完成</h3><ol>
-<li><p>配置好stable]]>
-    </summary>
-    <title>221028-周五</title>
-    <updated>2022-10-30T00:48:14.000Z</updated>
   </entry>
 </feed>

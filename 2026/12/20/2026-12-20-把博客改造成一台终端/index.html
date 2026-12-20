@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang=en>
+<head>
+    <!-- so meta -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="HandheldFriendly" content="True">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+    <meta name="description" content="前前后后迭代了十几版，把这个博客从里到外换了一遍。记一下改了什么、为什么这么改。 先砍掉 242MB 字体themes&#x2F;cactus&#x2F;source&#x2F;lib&#x2F; 里原来塞了 66 个字体文件，242MB。思源宋体 57MB，苹方一整套 10MB × 6，微软雅黑 14MB，霞鹜文楷三个版本各 16MB，还有 Meslo、Georgia、Times New Roman、Vazir。 _fonts.sty">
+<meta property="og:type" content="article">
+<meta property="og:title" content="把博客改造成一台终端">
+<meta property="og:url" content="https://li-mingshuang.github.io/2026/12/20/2026-12-20-%E6%8A%8A%E5%8D%9A%E5%AE%A2%E6%94%B9%E9%80%A0%E6%88%90%E4%B8%80%E5%8F%B0%E7%BB%88%E7%AB%AF/index.html">
+<meta property="og:site_name" content="Li Mingshuang">
+<meta property="og:description" content="前前后后迭代了十几版，把这个博客从里到外换了一遍。记一下改了什么、为什么这么改。 先砍掉 242MB 字体themes&#x2F;cactus&#x2F;source&#x2F;lib&#x2F; 里原来塞了 66 个字体文件，242MB。思源宋体 57MB，苹方一整套 10MB × 6，微软雅黑 14MB，霞鹜文楷三个版本各 16MB，还有 Meslo、Georgia、Times New Roman、Vazir。 _fonts.sty">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://li-mingshuang.github.io/images/og-cover.png">
+<meta property="article:published_time" content="2026-12-20T21:50:00.000Z">
+<meta property="article:modified_time" content="2026-12-20T21:50:00.000Z">
+<meta property="article:author" content="Li Mingshuang">
+<meta property="article:tag" content="blog">
+<meta property="article:tag" content="tool">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://li-mingshuang.github.io/images/og-cover.png">
+    
+    
+      
+        
+          <link rel="shortcut icon" href="/images/favicon.ico">
+        
+      
+      
+        
+          <link rel="icon" type="image/png" href="/images/favicon-192x192.png" sizes="192x192">
+        
+      
+      
+        
+          <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+        
+      
+    
+    <!-- title -->
+    <title>把博客改造成一台终端</title>
+    <!-- theme: 在首屏绘制前定好明暗，避免闪烁 -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var sys = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+          var theme = saved === 'light' || saved === 'dark' ? saved : sys;
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
+    <!-- async scripts -->
+    <!-- Google Analytics -->
+
+
+    <!-- Umami Analytics -->
+
+
+    <!-- styles -->
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+<link rel="stylesheet" href="/css/design.css">
+
+    <!-- persian styles -->
+    
+    <!-- rss -->
+    
+    
+      <link rel="alternate" href="/atom.xml" title="Li Mingshuang" type="application/atom+xml" />
+    
+	<!-- mathjax -->
+	
+	
+	
+<meta name="generator" content="Hexo 6.3.0"></head>
+
+<body class="max-width mx-auto px3 ltr">
+    <div class="content index py4 ">
+        
+        <header id="header">
+  
+  <div class="term-titlebar">
+    <a class="u-url u-uid term-session" href="/">
+      
+        <canvas id="logo-canvas" class="u-logo" role="img"
+          aria-label="Li Mingshuang logo"></canvas>
+        <noscript>
+          <img id="logo" alt class="u-logo" src="/images/logo.png" />
+        </noscript>
+      
+      <span class="term-host">li-mingshuang@blog</span><span class="term-colon">:</span><span class="term-path">~</span>
+    </a>
+    <button id="theme-toggle" class="term-toggle" type="button"
+      aria-label="Toggle light/dark theme" title="Toggle light/dark theme">
+      <span class="term-toggle-key">theme</span><span class="term-toggle-eq">=</span><span class="term-toggle-val" data-theme-label>dark</span>
+    </button>
+    <span class="term-tty">tty1</span>
+  </div>
+
+  
+  <div id="nav">
+    <span class="term-prompt" aria-hidden="true">$</span>
+    <span class="term-cmd">cd</span>
+    <ul>
+      <li class="icon">
+        <a href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-2x"></i></a>
+      </li>
+      <!--
+     --><li><a href="/">Home</a></li><!--
+   --><!--
+     --><li><a href="/about/">About</a></li><!--
+   --><!--
+     --><li><a href="/archives/">Writing</a></li><!--
+   --><!--
+     --><li><a href="/search/">Search</a></li><!--
+   -->
+    </ul>
+  </div>
+</header>
+
+        
+
+
+
+  
+  
+
+<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+  <header class="term-out">
+    
+    <h1 class="posttitle p-name" itemprop="name headline">
+        把博客改造成一台终端
+    </h1>
+
+
+
+    <div class="meta">
+      <span class="author p-author h-card" itemprop="author" itemscope itemtype="http://schema.org/Person">
+        <span class="p-name" itemprop="name">Li Mingshuang</span>
+      </span>
+      
+    <div class="postdate">
+      
+        <time datetime="2026-12-20T21:50:00.000Z" class="dt-published" itemprop="datePublished">2026-12-20</time>
+        
+        (Updated: <time datetime="2026-12-20T21:50:00.000Z" class="dt-updated" itemprop="dateModified">2026-12-20</time>)
+        
+      
+    </div>
+
+
+      
+
+      
+    <div class="article-tag">
+        <i class="fa-solid fa-tag"></i>
+        <a class="p-category" href="/tags/blog/" rel="tag">blog</a>, <a class="p-category" href="/tags/tool/" rel="tag">tool</a>
+    </div>
+
+
+    </div>
+  </header>
+  
+
+  
+  
+  
+    <aside class="post-side">
+      
+      <details class="post-toc" open>
+        <summary class="post-toc-summary">
+          <span class="post-toc-cmd">grep -n</span>
+          <span class="post-toc-count">7</span>
+        </summary>
+        <nav aria-label="Table of contents">
+          <ul class="toc-list">
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#先砍掉-242MB-字体">先砍掉 242MB 字体</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#样子换成纯绿磷光屏">样子换成纯绿磷光屏</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#logo-会裂开">logo 会裂开</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#目录搬了个家">目录搬了个家</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#首页能敲命令了">首页能敲命令了</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#顺手修了个-bug">顺手修了个 bug</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#清理">清理</a></li>
+</ul>
+
+        </nav>
+      </details>
+    </aside>
+  
+  <div class="content e-content term-out" itemprop="articleBody">
+    <p>前前后后迭代了十几版，把这个博客从里到外换了一遍。记一下改了什么、为什么这么改。</p>
+<h2 id="先砍掉-242MB-字体"><a href="#先砍掉-242MB-字体" class="headerlink" title="先砍掉 242MB 字体"></a>先砍掉 242MB 字体</h2><p><code>themes/cactus/source/lib/</code> 里原来塞了 66 个字体文件，242MB。思源宋体 57MB，苹方一整套 10MB × 6，微软雅黑 14MB，霞鹜文楷三个版本各 16MB，还有 Meslo、Georgia、Times New Roman、Vazir。</p>
+<p><code>_fonts.styl</code> 声明了 8 个 <code>@font-face</code>，每个都写了 <code>local()</code> 加 <code>url()</code> 两个来源：访客系统里有这个字体就用本地的，没有就从我这儿下载。</p>
+<p>麻烦在于这些字体大多不是系统自带的。macOS 上没有微软雅黑，访客打开页面会先下载 14MB 的微软雅黑；思源宋体和霞鹜文楷两个系统都没有。字体落地之前，页面排版是悬空的。</p>
+<p>现在全删了，改成系统字体栈：<code>system-ui, -apple-system, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;</code>。每个访客都用自己系统里最好的那个中文字体，一个字节都不用下。</p>
+<h2 id="样子换成纯绿磷光屏"><a href="#样子换成纯绿磷光屏" class="headerlink" title="样子换成纯绿磷光屏"></a>样子换成纯绿磷光屏</h2><p>配色重写成单一绿色相，靠亮度分层级：最亮的文字、次亮的正文、暗的元信息、更暗的边框。20 个色值全是绿的。</p>
+<p>叠了三层 CRT 质感：每 3px 一条扫描线、一圈荧光晕、四周暗角。暗色下文字带辉光，浅色下全部关掉，像把终端打印在纸上。</p>
+<p>样式是新写的 <code>design.styl</code>，1277 行，叠在主题原样式上面跑。主题的 reset、版心、代码高亮都还在，只是被我一条条盖掉。</p>
+<h2 id="logo-会裂开"><a href="#logo-会裂开" class="headerlink" title="logo 会裂开"></a>logo 会裂开</h2><p>标题栏那个仙人掌现在是 Canvas 逐像素画的。平时是纯绿剪影，每隔几秒触发一次裂变：扫描线自上而下扫过，整行粒子横向错位，逐个熄灭，再从噪声里收敛回来。收敛那一瞬粒子露出插画原色，粉花盆、青绿茎叶，然后褪回单色。</p>
+<p>颜色跟着粒子化一起发生。扫描错位期间保持纯绿，每个粒子越过自己熄灭阈值的那一刻才染上原色，归位后卡住片刻再整体褪回。这样能看到颜色是怎么爬上去的。</p>
+<p>系统开了「减少动态效果」的话，这套动画不跑。</p>
+<h2 id="目录搬了个家"><a href="#目录搬了个家" class="headerlink" title="目录搬了个家"></a>目录搬了个家</h2><p>原来文章页的目录藏在右上角汉堡里，得点开才看得到。现在浮在正文右侧的留白里，吸顶跟随滚动。</p>
+<p>窄屏没有留白可放，目录落到标题下方。21 条目录有 584px 高，展开会把正文推到首屏之外，所以默认收起，点一下才展开。宽屏空间够，一直开着。</p>
+<p>上下篇导航也从汉堡里搬到文末，写成 <code>../ 上一条</code> 和 <code>下一条 /..</code>。</p>
+<h2 id="首页能敲命令了"><a href="#首页能敲命令了" class="headerlink" title="首页能敲命令了"></a>首页能敲命令了</h2><p>首页底部那行原来是 CSS 画的闪烁光标，敲不了字。现在是真 <code>&lt;input&gt;</code>：原生光标用 <code>caret-color</code> 藏起来，另放一个方块光标按已输入文本的宽度定位。块状光标的观感保住了，中文输入法也能用。</p>
+<p><code>help</code> &#x2F; <code>ls</code> &#x2F; <code>ls tags</code> &#x2F; <code>grep</code> &#x2F; <code>cd</code> &#x2F; <code>theme</code> &#x2F; <code>clear</code>，上下键翻历史，Tab 补全。数据直接读 <code>search.xml</code>，没往页面里塞 JSON。</p>
+<h2 id="顺手修了个-bug"><a href="#顺手修了个-bug" class="headerlink" title="顺手修了个 bug"></a>顺手修了个 bug</h2><p>搜索页的结果列表样式写的是 <code>.search-result li</code>，但 <code>search.js</code> 生成的其实是 <code>#search-result ul.search-result-list</code>。选择器对不上，标题落回主题默认的深灰 <code>#363533</code>，在近黑底上几乎看不见。关键词高亮是青绿 <code>#2bbc8a</code>，全站唯一的异色。</p>
+<p>换成和主题同等权重的选择器，整体覆盖回来了。</p>
+<h2 id="清理"><a href="#清理" class="headerlink" title="清理"></a>清理</h2><p>删掉的东西都有明确证据是死的：</p>
+<ul>
+<li>文章页汉堡面板的 3 个 partial 和 2 个样式文件，目录和上下篇搬走后没有任何模板 include 它们</li>
+<li><code>main.js</code> 里配套的 <code>#menu</code> &#x2F; <code>#footer-post</code> &#x2F; <code>#menu-icon</code> 滚动显隐逻辑</li>
+<li>几个模板里查不到对应元素的选择器：<code>.term-perm</code>、<code>#header #title h1</code>、<code>body .h2</code>、<code>#error-404</code></li>
+<li>一个 8MB 的重复图片，webp 版本还在</li>
+<li>一份样式备份文件</li>
+</ul>
+<p>一共动了 108 个文件，拆成 8 个提交。Hexo 6.3 和 cactus 主题没换，原来的文章一篇没少，链接结构也没动。</p>
+
+  </div>
+</article>
+
+
+  <nav id="post-nav">
+    <span class="post-nav-prev">
+      
+    </span>
+    <span class="post-nav-next">
+      
+        <a href="/2026/08/16/2026-08-16-2026%E8%A7%84%E5%88%92/">2026规划</a><span class="post-nav-label">/..</span>
+      
+    </span>
+  </nav>
+
+
+
+
+        <footer id="footer">
+  <div class="term-line term-foot">
+    <span class="term-prompt">$</span>
+    <span class="term-cmd">echo</span>
+    <span class="term-arg">"</span><span class="term-str">Copyright &copy;
+    
+    
+    2022-2026
+    Li Mingshuang</span><span class="term-arg">"</span>
+  </div>
+</footer>
+
+    </div>
+    <!-- styles -->
+
+
+
+  <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" onload="this.onload=null;this.rel='stylesheet'"/>
+
+
+    <!-- jquery -->
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" crossorigin="anonymous"></script>
+
+
+
+
+<!-- clipboard -->
+
+  
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.7/clipboard.min.js" crossorigin="anonymous"></script>
+  
+  <script type="text/javascript">
+  $(function() {
+    // copy-btn HTML
+    var btn = "<span class=\"btn-copy tooltipped tooltipped-sw\" aria-label=\"Copy to clipboard!\">";
+    btn += '<i class="fa-regular fa-clone"></i>';
+    btn += '</span>';
+    // mount it!
+    $(".highlight table").before(btn);
+    var clip = new ClipboardJS('.btn-copy', {
+      text: function(trigger) {
+        return Array.from(trigger.nextElementSibling.querySelectorAll('.code')).reduce((str,it)=>str+it.innerText+'\n','')
+      }
+    });
+    clip.on('success', function(e) {
+      e.trigger.setAttribute('aria-label', "Copied!");
+      e.clearSelection();
+    })
+  })
+  </script>
+
+
+<script src="/js/main.js"></script>
+
+
+<script src="/js/theme-toggle.js"></script>
+
+
+<script src="/js/logo-pixels.js"></script>
+
+
+<script src="/js/logo-fracture.js"></script>
+
+
+
+
+
+  
+<script src="/js/post-toc.js"></script>
+
+
+<!-- search -->
+
+<!-- Baidu Analytics -->
+
+<!-- Cloudflare Analytics -->
+
+<!-- Disqus Comments -->
+
+<!-- utterances Comments -->
+
+
+</body>
+</html>
