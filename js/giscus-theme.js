@@ -15,9 +15,10 @@
 
   var BASE = (function () {
     var s = document.querySelector('script[src*="giscus.app/client.js"]');
-    return s ? s.getAttribute('data-theme').replace(/\/giscus-theme[^/]*$/, '') : '';
+    // 两份主题 CSS 同在一个目录，砍掉文件名就是前缀
+    var t = s ? s.getAttribute('data-theme') : '';
+    return /^https?:\/\//.test(t) ? t.replace(/\/[^/]+$/, '') : 'https://li-mingshuang.github.io/css';
   })();
-  if (!BASE) return;
 
   function url() {
     var light = document.documentElement.getAttribute('data-theme') === 'light';
@@ -36,19 +37,20 @@
 
   function sync() {
     var theme = url();
-    // 先把脚本标签改掉，iframe 若还没建好就按新值初始化
+    // 脚本标签改掉，iframe 若还没建好就按新值初始化
     var s = document.querySelector('script[src*="giscus.app/client.js"]');
     if (s) s.setAttribute('data-theme', theme);
     send(theme);
   }
 
-  // iframe 是异步建的，装好后补发一次
+  // iframe 是 client.js 异步建的。建好不等于 widget 已经能收消息，
+  // 所以装好后再隔几拍补发几次，覆盖它还在加载的情况。
   var tries = 0;
   var timer = setInterval(function () {
-    if (frame() || ++tries > 40) {
-      clearInterval(timer);
-      sync();
-    }
+    if (++tries > 40) { clearInterval(timer); return; }
+    if (!frame()) return;
+    sync();
+    if (tries > 12) clearInterval(timer);
   }, 250);
 
   // theme-toggle.js 切换时会派发这个事件

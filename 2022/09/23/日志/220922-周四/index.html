@@ -232,6 +232,7 @@
 
 
 
+
 <section id="comments" class="term-comments">
   <div class="term-line">
     <span class="term-prompt">$</span>
@@ -244,12 +245,39 @@
     <noscript>Please enable JavaScript to view the comments.</noscript>
   </div>
 </section>
-<script src="https://giscus.app/client.js"
+
+<script>
+  (function () {
+    var s = document.currentScript;
+    var light = document.documentElement.getAttribute('data-theme') === 'light';
+    var base = 'https://li-mingshuang.github.io/css';
+    var g = document.createElement('script');
+    g.src = 'https://giscus.app/client.js';
+    g.crossOrigin = 'anonymous';
+    g.async = true;
+    [['repo', 'Li-Mingshuang/li-mingshuang.github.io'],
+     ['repoId', 'R_kgDOH4oYTA'],
+     ['category', 'General'],
+     ['categoryId', 'DIC_kwDOH4oYTM4DN-oV'],
+     ['mapping', 'og:title'],
+     ['term', ''],
+     ['strict', '0'],
+     ['reactionsEnabled', '1'],
+     ['emitMetadata', '0'],
+     ['inputPosition', 'top'],
+     ['theme', base + (light ? '/giscus-theme-light.css' : '/giscus-theme.css')],
+     ['lang', 'en'],
+     ['loading', 'lazy']
+    ].forEach(function (pair) { g.setAttribute('data-' + pair[0], pair[1]); });
+    s.parentNode.insertBefore(g, s);
+  })();
+</script>
   data-repo="Li-Mingshuang/li-mingshuang.github.io"
   data-repo-id="R_kgDOH4oYTA"
   data-category="General"
   data-category-id="DIC_kwDOH4oYTM4DN-oV"
   data-mapping="og:title"
+  data-term=""
   data-strict="0"
   data-reactions-enabled="1"
   data-emit-metadata="0"

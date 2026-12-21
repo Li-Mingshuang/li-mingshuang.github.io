@@ -146,15 +146,17 @@
     archives: '/archives/',
     posts: '/archives/',
     search: '/search/',
-    tags: '/tags/'
+    tags: '/tags/',
+    guestbook: '/guestbook/'
   };
 
   var HELP = [
     ['help', '列出可用命令'],
     ['ls', '最近的文章'],
     ['ls tags', '全部标签与篇数'],
-    ['cd <dir>', '跳转：home / about / writing / search / tags'],
+    ['cd <dir>', '跳转：home / about / writing / search / tags / guestbook'],
     ['grep <关键词>', '全文检索'],
+    ['guestbook', '打开留言板'],
     ['theme', '切换明暗'],
     ['clear', '清空输出']
   ];
@@ -260,11 +262,18 @@
     row('term-dim').textContent = 'theme = ' + (label ? label.textContent : '?');
   }
 
+  // 留言板：先给一行提示再跳，让人知道要发生什么
+  function cmdGuestbook() {
+    row('term-dim').textContent = 'opening guestbook …';
+    setTimeout(function () { location.href = ROUTES.guestbook; }, 350);
+  }
+
   var CMDS = {
     help: cmdHelp,
     ls: cmdLs,
     cd: cmdCd,
     grep: cmdGrep,
+    guestbook: cmdGuestbook,
     theme: cmdTheme,
     clear: function () { out.innerHTML = ''; }
   };
