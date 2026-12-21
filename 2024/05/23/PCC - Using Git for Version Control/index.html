@@ -395,20 +395,24 @@
     g.src = 'https://giscus.app/client.js';
     g.crossOrigin = 'anonymous';
     g.async = true;
-    [['repo', 'Li-Mingshuang/li-mingshuang.github.io'],
-     ['repoId', 'R_kgDOH4oYTA'],
-     ['category', 'General'],
-     ['categoryId', 'DIC_kwDOH4oYTM4DN-oV'],
-     ['mapping', 'og:title'],
-     ['term', ''],
-     ['strict', '0'],
-     ['reactionsEnabled', '1'],
-     ['emitMetadata', '0'],
-     ['inputPosition', 'top'],
-     ['theme', base + (light ? '/giscus-theme-light.css' : '/giscus-theme.css')],
-     ['lang', 'en'],
-     ['loading', 'lazy']
-    ].forEach(function (pair) { g.setAttribute('data-' + pair[0], pair[1]); });
+    // 属性名必须写完整的连字符形式：setAttribute 会把名字小写化，
+    // 拼 'data-' + 'repoId' 得到的是 data-repoid，而 giscus 读的是
+    // dataset.repoId（对应 data-repo-id），结果 repoId / categoryId /
+    // reactionsEnabled / emitMetadata / inputPosition 全部读不到。
+    [['data-repo', 'Li-Mingshuang/li-mingshuang.github.io'],
+     ['data-repo-id', 'R_kgDOH4oYTA'],
+     ['data-category', 'General'],
+     ['data-category-id', 'DIC_kwDOH4oYTM4DN-oV'],
+     ['data-mapping', 'og:title'],
+     ['data-term', ''],
+     ['data-strict', '0'],
+     ['data-reactions-enabled', '1'],
+     ['data-emit-metadata', '0'],
+     ['data-input-position', 'top'],
+     ['data-theme', base + (light ? '/giscus-theme-light.css' : '/giscus-theme.css')],
+     ['data-lang', 'en'],
+     ['data-loading', 'lazy']
+    ].forEach(function (pair) { g.setAttribute(pair[0], pair[1]); });
     s.parentNode.insertBefore(g, s);
   })();
 </script>
