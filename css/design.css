@@ -938,6 +938,15 @@ body .highlight td {
   white-space: nowrap;
   text-align: right;
 }
+.term-comments {
+  margin-top: 2rem;
+}
+.term-comments .term-out {
+  padding-left: 1rem;
+}
+.term-comments .giscus-frame {
+  min-height: 0;
+}
 .post-side {
   position: fixed;
   top: 10.5rem;
