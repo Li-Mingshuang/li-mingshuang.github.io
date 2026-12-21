@@ -48,6 +48,14 @@
         } catch (e) {
           document.documentElement.setAttribute('data-theme', 'dark');
         }
+        // 字号档位：与主题同样在首屏绘制前定好，避免正文先按 14px 排一遍再跳
+        try {
+          var font = localStorage.getItem('font');
+          document.documentElement.setAttribute('data-font',
+            font === '16' || font === '18' ? font : '14');
+        } catch (e) {
+          document.documentElement.setAttribute('data-font', '14');
+        }
       })();
     </script>
     <!-- async scripts -->
@@ -96,6 +104,10 @@
     <button id="theme-toggle" class="term-toggle" type="button"
       aria-label="Toggle light/dark theme" title="Toggle light/dark theme">
       <span class="term-toggle-key">theme</span><span class="term-toggle-eq">=</span><span class="term-toggle-val" data-theme-label>dark</span>
+    </button>
+    <button id="font-toggle" class="term-toggle" type="button"
+      aria-label="Cycle text size (14 / 16 / 18px)" title="Cycle text size (14 / 16 / 18px)">
+      <span class="term-toggle-key">font</span><span class="term-toggle-eq">=</span><span class="term-toggle-val" data-font-label>14</span>
     </button>
     <span class="term-tty">tty1</span>
   </div>
@@ -272,6 +284,9 @@
 
 
 <script src="/js/theme-toggle.js"></script>
+
+
+<script src="/js/font-toggle.js"></script>
 
 
 <script src="/js/logo-pixels.js"></script>
