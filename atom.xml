@@ -11,7 +11,23 @@
   <rights>All rights reserved 2026, Li Mingshuang</rights>
   <subtitle>Good day! Click About to know me!</subtitle>
   <title>Li Mingshuang</title>
-  <updated>2026-12-20T21:50:00.000Z</updated>
+  <updated>2026-12-22T09:00:00.000Z</updated>
+  <entry>
+    <author>
+      <name>Li Mingshuang</name>
+    </author>
+    <category term="AI" scheme="https://li-mingshuang.github.io/tags/AI/"/>
+    <category term="周报" scheme="https://li-mingshuang.github.io/tags/%E5%91%A8%E6%8A%A5/"/>
+    <id>https://li-mingshuang.github.io/2026/12/22/2026-12-22-AI%E5%89%8D%E6%B2%BF%E5%91%A8%E6%8A%A5%E7%B2%BE%E7%BC%96/</id>
+    <link href="https://li-mingshuang.github.io/2026/12/22/2026-12-22-AI%E5%89%8D%E6%B2%BF%E5%91%A8%E6%8A%A5%E7%B2%BE%E7%BC%96/"/>
+    <published>2026-12-22T09:00:00.000Z</published>
+    <summary>
+      <![CDATA[<p>本文编译自 The Batch &#x2F; Import AI &#x2F; Interconnects AI &#x2F; SemiAnalysis，原文链接见各条；属编译与摘要，不替代原文。</p>
+<p>本期编译自 <a]]>
+    </summary>
+    <title>AI 前沿周报精编｜2026-12-22</title>
+    <updated>2026-12-22T09:00:00.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Li Mingshuang</name>
@@ -336,20 +352,5 @@
     </summary>
     <title>221030-周日</title>
     <updated>2022-10-31T00:00:41.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Li Mingshuang</name>
-    </author>
-    <category term="journal" scheme="https://li-mingshuang.github.io/tags/journal/"/>
-    <id>https://li-mingshuang.github.io/2022/10/30/%E6%97%A5%E5%BF%97/221029-%E5%91%A8%E5%85%AD/</id>
-    <link href="https://li-mingshuang.github.io/2022/10/30/%E6%97%A5%E5%BF%97/221029-%E5%91%A8%E5%85%AD/"/>
-    <published>2022-10-30T00:58:02.000Z</published>
-    <summary>
-      <![CDATA[<p>    今天既没有学些什么也没有完成些什么，而是看了下剧看了下比赛，然后和同学去看了下迎新晚会。</p>
-<h3 id="明日计划"><a href="#明日计划" class="headerlink"]]>
-    </summary>
-    <title>221029-周六</title>
-    <updated>2022-10-30T00:58:02.000Z</updated>
   </entry>
 </feed>
