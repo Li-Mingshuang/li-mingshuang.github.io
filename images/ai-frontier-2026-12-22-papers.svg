@@ -1,21 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 226" width="100%" role="img" aria-label="Daily Papers upvotes 前 6（正向反馈代理）">
-<text x="0" y="16" font-size="13" font-weight="600" fill="currentColor">Daily Papers upvotes 前 6（正向反馈代理）</text>
-<text x="207" y="50" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Self-Managing Agent Teams Achieve…</text>
-<rect x="215" y="39" width="395.0" height="17" rx="2" fill="var(--viz-series-3,#39a275)" opacity="0.85"/>
-<text x="616.0" y="52" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">144</text>
-<text x="207" y="80" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">CyberPlayground: A Controllable B…</text>
-<rect x="215" y="69" width="318.2" height="17" rx="2" fill="var(--viz-series-3,#39a275)" opacity="0.85"/>
-<text x="539.2" y="82" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">116</text>
-<text x="207" y="110" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Ichnia: From General to Medical D…</text>
-<rect x="215" y="99" width="118.0" height="17" rx="2" fill="var(--viz-series-3,#39a275)" opacity="0.85"/>
-<text x="339.0" y="112" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">43</text>
-<text x="207" y="140" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Keep Moving, Robot</text>
-<rect x="215" y="129" width="93.3" height="17" rx="2" fill="var(--viz-series-3,#39a275)" opacity="0.85"/>
-<text x="314.3" y="142" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">34</text>
-<text x="207" y="170" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">CoSiT: Construct, Simulate, and T…</text>
-<rect x="215" y="159" width="93.3" height="17" rx="2" fill="var(--viz-series-3,#39a275)" opacity="0.85"/>
-<text x="314.3" y="172" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">34</text>
-<text x="207" y="200" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">LLScenes: A Dataset of High-Fidel…</text>
-<rect x="215" y="189" width="87.8" height="17" rx="2" fill="var(--viz-series-3,#39a275)" opacity="0.85"/>
-<text x="308.8" y="202" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">32</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 334" width="100%" role="img" aria-label="Daily Papers upvotes 前 10（本期共 50 篇）">
+<text x="0" y="15" font-size="13" font-weight="600" fill="currentColor">Daily Papers upvotes 前 10（本期共 50 篇）</text>
+<text x="217" y="48" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Self-Managing Agent Teams Achieve…</text>
+<rect x="225" y="37" width="399.0" height="17" rx="2" fill="#7c6cf0"/>
+<text x="630.0" y="50" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">144</text>
+<text x="217" y="77" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">CyberPlayground: A Controllable B…</text>
+<rect x="225" y="66" width="321.4" height="17" rx="2" fill="#7c6cf0"/>
+<text x="552.4" y="79" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">116</text>
+<text x="217" y="106" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Ichnia: From General to Medical D…</text>
+<rect x="225" y="95" width="119.1" height="17" rx="2" fill="#7c6cf0"/>
+<text x="350.1" y="108" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">43</text>
+<text x="217" y="135" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Keep Moving, Robot</text>
+<rect x="225" y="124" width="94.2" height="17" rx="2" fill="#7c6cf0"/>
+<text x="325.2" y="137" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">34</text>
+<text x="217" y="164" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">CoSiT: Construct, Simulate, and T…</text>
+<rect x="225" y="153" width="94.2" height="17" rx="2" fill="#7c6cf0"/>
+<text x="325.2" y="166" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">34</text>
+<text x="217" y="193" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">LLScenes: A Dataset of High-Fidel…</text>
+<rect x="225" y="182" width="88.7" height="17" rx="2" fill="#7c6cf0"/>
+<text x="319.7" y="195" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">32</text>
+<text x="217" y="222" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">SwiftWAM: Rolling Multi-Horizon L…</text>
+<rect x="225" y="211" width="88.7" height="17" rx="2" fill="#7c6cf0"/>
+<text x="319.7" y="224" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">32</text>
+<text x="217" y="251" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Hidden Positives: Why Code Retrie…</text>
+<rect x="225" y="240" width="80.4" height="17" rx="2" fill="#7c6cf0"/>
+<text x="311.4" y="253" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">29</text>
+<text x="217" y="280" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">MiaodaBench: Benchmarking End-to-…</text>
+<rect x="225" y="269" width="49.9" height="17" rx="2" fill="#7c6cf0"/>
+<text x="280.9" y="282" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">18</text>
+<text x="217" y="309" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">RealQ-Bench: Evaluating AI Agents…</text>
+<rect x="225" y="298" width="41.6" height="17" rx="2" fill="#7c6cf0"/>
+<text x="272.6" y="311" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">15</text>
 </svg>

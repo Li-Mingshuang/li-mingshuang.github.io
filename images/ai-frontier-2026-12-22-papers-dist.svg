@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 235" width="100%" role="img" aria-label="本期 50 篇论文的 upvotes 分布（长尾）">
+<text x="0" y="15" font-size="13" font-weight="600" fill="currentColor">本期 50 篇论文的 upvotes 分布（长尾）</text>
+<rect x="74.2" y="183.1" width="78.9" height="9.9" rx="2" fill="#7c6cf0"/>
+<text x="113.6" y="178.1" text-anchor="middle" font-size="10" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">2</text>
+<text x="113.6" y="217" text-anchor="middle" font-size="10" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">0</text>
+<rect x="201.4" y="34.0" width="78.9" height="159.0" rx="2" fill="#7c6cf0"/>
+<text x="240.8" y="29.0" text-anchor="middle" font-size="10" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">32</text>
+<text x="240.8" y="217" text-anchor="middle" font-size="10" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">1–9</text>
+<rect x="328.6" y="148.3" width="78.9" height="44.7" rx="2" fill="#7c6cf0"/>
+<text x="368.0" y="143.3" text-anchor="middle" font-size="10" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">9</text>
+<text x="368.0" y="217" text-anchor="middle" font-size="10" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">10–29</text>
+<rect x="455.8" y="168.2" width="78.9" height="24.8" rx="2" fill="#7c6cf0"/>
+<text x="495.2" y="163.2" text-anchor="middle" font-size="10" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">5</text>
+<text x="495.2" y="217" text-anchor="middle" font-size="10" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">30–99</text>
+<rect x="583.0" y="183.1" width="78.9" height="9.9" rx="2" fill="#7c6cf0"/>
+<text x="622.4" y="178.1" text-anchor="middle" font-size="10" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">2</text>
+<text x="622.4" y="217" text-anchor="middle" font-size="10" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">100+</text>
+<line x1="50" y1="193" x2="686" y2="193" stroke="currentColor" opacity="0.35"/></svg>

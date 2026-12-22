@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 334" width="100%" role="img" aria-label="HF 近 30 天下载量前 10（百万次）">
+<text x="0" y="15" font-size="13" font-weight="600" fill="currentColor">HF 近 30 天下载量前 10（百万次）</text>
+<text x="217" y="48" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">sentence-transformers/all-MiniLM-…</text>
+<rect x="225" y="37" width="399.0" height="17" rx="2" fill="#e8913a"/>
+<text x="630.0" y="50" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">140.5M</text>
+<text x="217" y="77" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">autogluon/chronos-2</text>
+<rect x="225" y="66" width="372.1" height="17" rx="2" fill="#e8913a"/>
+<text x="603.1" y="79" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">131.0M</text>
+<text x="217" y="106" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">argmaxinc/whisperkit-coreml</text>
+<rect x="225" y="95" width="291.9" height="17" rx="2" fill="#e8913a"/>
+<text x="522.9" y="108" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">102.8M</text>
+<text x="217" y="135" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">cross-encoder/ms-marco-MiniLM-L6-…</text>
+<rect x="225" y="124" width="135.3" height="17" rx="2" fill="#e8913a"/>
+<text x="366.3" y="137" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">47.6M</text>
+<text x="217" y="164" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">unsloth/Qwen4-35B-A3B-GGUF</text>
+<rect x="225" y="153" width="116.9" height="17" rx="2" fill="#e8913a"/>
+<text x="347.9" y="166" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">41.2M</text>
+<text x="217" y="193" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">BAAI/bge-small-en-v1.5</text>
+<rect x="225" y="182" width="106.4" height="17" rx="2" fill="#e8913a"/>
+<text x="337.4" y="195" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">37.4M</text>
+<text x="217" y="222" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Comfy-Org/MiniMax-H3</text>
+<rect x="225" y="211" width="104.9" height="17" rx="2" fill="#e8913a"/>
+<text x="335.9" y="224" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">36.9M</text>
+<text x="217" y="251" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">BAAI/bge-m3</text>
+<rect x="225" y="240" width="85.5" height="17" rx="2" fill="#e8913a"/>
+<text x="316.5" y="253" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">30.1M</text>
+<text x="217" y="280" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">openai-community/gpt2</text>
+<rect x="225" y="269" width="79.6" height="17" rx="2" fill="#e8913a"/>
+<text x="310.6" y="282" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">28.0M</text>
+<text x="217" y="309" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">google-bert/bert-base-uncased</text>
+<rect x="225" y="298" width="78.1" height="17" rx="2" fill="#e8913a"/>
+<text x="309.1" y="311" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">27.5M</text>
+</svg>

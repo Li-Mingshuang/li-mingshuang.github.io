@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 250" width="100%" role="img" aria-label="Anthropic 年化 run rate 披露演进（十亿美元）">
+<text x="0" y="15" font-size="13" font-weight="600" fill="currentColor">Anthropic 年化 run rate 披露演进（十亿美元）</text>
+<polyline points="54.0,205.8 93.2,205.8 132.5,203.9 171.8,203.0 211.0,201.8 250.2,199.6 289.5,197.5 328.8,195.4 368.0,191.1 407.2,186.9 446.5,176.3 485.8,165.7 525.0,142.3 564.2,106.2 603.5,68.0 642.8,55.2 682.0,34.0" fill="none" stroke="#4c8bf5" stroke-width="2"/>
+<circle cx="54.0" cy="205.8" r="3.5" fill="#4c8bf5"><title>2023-10-01: 0.1B</title></circle>
+<circle cx="93.2" cy="205.8" r="3.5" fill="#4c8bf5"><title>2024-01-01: 0.1B</title></circle>
+<circle cx="132.5" cy="203.9" r="3.5" fill="#4c8bf5"><title>2024-12-31: 1.0B</title></circle>
+<circle cx="171.8" cy="203.0" r="3.5" fill="#4c8bf5"><title>2025-03-01: 1.4B</title></circle>
+<circle cx="211.0" cy="201.8" r="3.5" fill="#4c8bf5"><title>2025-03-31: 2.0B</title></circle>
+<circle cx="250.2" cy="199.6" r="3.5" fill="#4c8bf5"><title>2025-05-30: 3.0B</title></circle>
+<circle cx="289.5" cy="197.5" r="3.5" fill="#4c8bf5"><title>2025-07-01: 4.0B</title></circle>
+<circle cx="328.8" cy="195.4" r="3.5" fill="#4c8bf5"><title>2025-07-29: 5.0B</title></circle>
+<circle cx="368.0" cy="191.1" r="3.5" fill="#4c8bf5"><title>2025-10-21: 7.0B</title></circle>
+<circle cx="407.2" cy="186.9" r="3.5" fill="#4c8bf5"><title>2025-12-31: 9.0B</title></circle>
+<circle cx="446.5" cy="176.3" r="3.5" fill="#4c8bf5"><title>2026-02-12: 14.0B</title></circle>
+<circle cx="485.8" cy="165.7" r="3.5" fill="#4c8bf5"><title>2026-03-03: 19.0B</title></circle>
+<circle cx="525.0" cy="142.3" r="3.5" fill="#4c8bf5"><title>2026-04-06: 30.0B</title></circle>
+<circle cx="564.2" cy="106.2" r="3.5" fill="#4c8bf5"><title>2026-05-15: 47.0B</title></circle>
+<circle cx="603.5" cy="68.0" r="3.5" fill="#4c8bf5"><title>2026-07-31: 65.0B</title></circle>
+<circle cx="642.8" cy="55.2" r="3.5" fill="#4c8bf5"><title>2026-09-30: 71.0B</title></circle>
+<circle cx="682.0" cy="34.0" r="3.5" fill="#4c8bf5"><title>2026-10-31: 81.0B</title></circle>
+<text x="54.0" y="232" text-anchor="middle" font-size="9" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">2023-10-01</text>
+<text x="132.5" y="232" text-anchor="middle" font-size="9" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">2024-12-31</text>
+<text x="211.0" y="232" text-anchor="middle" font-size="9" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">2025-03-31</text>
+<text x="289.5" y="232" text-anchor="middle" font-size="9" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">2025-07-01</text>
+<text x="368.0" y="232" text-anchor="middle" font-size="9" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">2025-10-21</text>
+<text x="446.5" y="232" text-anchor="middle" font-size="9" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">2026-02-12</text>
+<text x="525.0" y="232" text-anchor="middle" font-size="9" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">2026-04-06</text>
+<text x="603.5" y="232" text-anchor="middle" font-size="9" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">2026-07-31</text>
+<text x="682.0" y="232" text-anchor="middle" font-size="9" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">2026-10-31</text>
+<line x1="54" y1="206" x2="682" y2="206" stroke="currentColor" opacity="0.35"/></svg>
