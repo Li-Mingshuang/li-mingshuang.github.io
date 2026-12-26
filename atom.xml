@@ -11,7 +11,22 @@
   <rights>All rights reserved 2026, Li Mingshuang</rights>
   <subtitle>Good day! Click About to know me!</subtitle>
   <title>Li Mingshuang</title>
-  <updated>2026-12-22T09:00:00.000Z</updated>
+  <updated>2026-12-26T09:00:00.000Z</updated>
+  <entry>
+    <author>
+      <name>Li Mingshuang</name>
+    </author>
+    <category term="AI" scheme="https://li-mingshuang.github.io/tags/AI/"/>
+    <category term="周报" scheme="https://li-mingshuang.github.io/tags/%E5%91%A8%E6%8A%A5/"/>
+    <id>https://li-mingshuang.github.io/2026/12/26/2026-12-26-AI%E5%89%8D%E6%B2%BF%E5%91%A8%E6%8A%A5%E7%B2%BE%E7%BC%96/</id>
+    <link href="https://li-mingshuang.github.io/2026/12/26/2026-12-26-AI%E5%89%8D%E6%B2%BF%E5%91%A8%E6%8A%A5%E7%B2%BE%E7%BC%96/"/>
+    <published>2026-12-26T09:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="AI-前沿周报精编｜2026-12-26"><a href="#AI-前沿周报精编｜2026-12-26" class="headerlink" title="AI 前沿周报精编｜2026-12-26"></a>AI]]>
+    </summary>
+    <title>AI 前沿周报精编｜2026-12-26</title>
+    <updated>2026-12-26T09:00:00.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Li Mingshuang</name>
@@ -335,21 +350,5 @@
     </summary>
     <title>230429</title>
     <updated>2023-04-29T03:45:44.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Li Mingshuang</name>
-    </author>
-    <category term="journal" scheme="https://li-mingshuang.github.io/tags/journal/"/>
-    <id>https://li-mingshuang.github.io/2022/10/31/%E6%97%A5%E5%BF%97/221030-%E5%91%A8%E6%97%A5/</id>
-    <link href="https://li-mingshuang.github.io/2022/10/31/%E6%97%A5%E5%BF%97/221030-%E5%91%A8%E6%97%A5/"/>
-    <published>2022-10-31T00:00:41.000Z</published>
-    <summary>
-      <![CDATA[<p>    今日无战事。</p>
-<p>    主要看毒枭，好看极了；其次看了下ti11，都是很快一边倒的局势，没太大意思。</p>
-<h3 id="明日计划"><a href="#明日计划" class="headerlink"]]>
-    </summary>
-    <title>221030-周日</title>
-    <updated>2022-10-31T00:00:41.000Z</updated>
   </entry>
 </feed>

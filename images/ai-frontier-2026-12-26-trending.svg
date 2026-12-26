@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 276" width="100%" role="img" aria-label="HF trendingScore 前 8">
+<text x="0" y="15" font-size="13" font-weight="600" fill="currentColor">HF trendingScore 前 8</text>
+<text x="217" y="48" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">meta-models/Muse-Glimmer-1.5-30B</text>
+<rect x="225" y="37" width="399.0" height="17" rx="2" fill="#39a275"/>
+<text x="630.0" y="50" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">1281</text>
+<text x="217" y="77" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">mistralai/NemoChonk-Nano-95B-A7B-…</text>
+<rect x="225" y="66" width="306.8" height="17" rx="2" fill="#39a275"/>
+<text x="537.8" y="79" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">985</text>
+<text x="217" y="106" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">zai-org/GLM-5.4</text>
+<rect x="225" y="95" width="235.2" height="17" rx="2" fill="#39a275"/>
+<text x="466.2" y="108" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">755</text>
+<text x="217" y="135" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">nvidia/Nemotron-Labs-Cascade-3-30…</text>
+<rect x="225" y="124" width="225.8" height="17" rx="2" fill="#39a275"/>
+<text x="456.8" y="137" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">725</text>
+<text x="217" y="164" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">deepseek-ai/DeepSeek-V4.1-Flash-1…</text>
+<rect x="225" y="153" width="223.3" height="17" rx="2" fill="#39a275"/>
+<text x="454.3" y="166" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">717</text>
+<text x="217" y="193" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Qwen/Qwen4-35B-A3B</text>
+<rect x="225" y="182" width="216.5" height="17" rx="2" fill="#39a275"/>
+<text x="447.5" y="195" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">695</text>
+<text x="217" y="222" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">unsloth/Muse-Glimmer-1.5-30B-GGUF</text>
+<rect x="225" y="211" width="183.8" height="17" rx="2" fill="#39a275"/>
+<text x="414.8" y="224" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">590</text>
+<text x="217" y="251" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">AtomicChat/Muse-Glimmer-1.5-30B-U…</text>
+<rect x="225" y="240" width="155.2" height="17" rx="2" fill="#39a275"/>
+<text x="386.2" y="253" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">498</text>
+</svg>
