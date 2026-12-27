@@ -11,7 +11,26 @@
   <rights>All rights reserved 2026, Li Mingshuang</rights>
   <subtitle>Good day! Click About to know me!</subtitle>
   <title>Li Mingshuang</title>
-  <updated>2026-12-26T09:00:00.000Z</updated>
+  <updated>2026-12-27T23:40:00.000Z</updated>
+  <entry>
+    <author>
+      <name>Li Mingshuang</name>
+    </author>
+    <category term="主题追踪" scheme="https://li-mingshuang.github.io/tags/%E4%B8%BB%E9%A2%98%E8%BF%BD%E8%B8%AA/"/>
+    <category term="推荐算法" scheme="https://li-mingshuang.github.io/tags/%E6%8E%A8%E8%8D%90%E7%AE%97%E6%B3%95/"/>
+    <category term="大模型" scheme="https://li-mingshuang.github.io/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B/"/>
+    <category term="Agent" scheme="https://li-mingshuang.github.io/tags/Agent/"/>
+    <category term="arXiv" scheme="https://li-mingshuang.github.io/tags/arXiv/"/>
+    <id>https://li-mingshuang.github.io/2026/12/27/2026-12-27-%E4%B8%BB%E9%A2%98%E5%92%8C%E8%AE%BA%E6%96%87%E8%BF%BD%E8%B8%AA-%E8%AF%95%E8%B7%91%E5%88%8A/</id>
+    <link href="https://li-mingshuang.github.io/2026/12/27/2026-12-27-%E4%B8%BB%E9%A2%98%E5%92%8C%E8%AE%BA%E6%96%87%E8%BF%BD%E8%B8%AA-%E8%AF%95%E8%B7%91%E5%88%8A/"/>
+    <published>2026-12-27T23:40:00.000Z</published>
+    <summary>
+      <![CDATA[<blockquote>
+<p><strong>本期说明</strong>：这是「主题和论文追踪」的首次手动试跑，检索完成于 2026 年 12 月 27 日晚（北京时间）。受圣诞假期影响，检索窗口放宽到 <strong>12 月 23–27]]>
+    </summary>
+    <title>主题和论文追踪 · 2026-12-27（试跑刊）</title>
+    <updated>2026-12-27T23:40:00.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Li Mingshuang</name>
@@ -327,28 +346,5 @@
     </summary>
     <title>230502</title>
     <updated>2023-05-03T02:23:55.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Li Mingshuang</name>
-    </author>
-    <category term="journal" scheme="https://li-mingshuang.github.io/tags/journal/"/>
-    <id>https://li-mingshuang.github.io/2023/04/29/%E6%97%A5%E5%BF%97/230429/</id>
-    <link href="https://li-mingshuang.github.io/2023/04/29/%E6%97%A5%E5%BF%97/230429/"/>
-    <published>2023-04-29T03:45:44.000Z</published>
-    <summary>
-      <![CDATA[<ol>
-<li><p>写支气管论文实验和总结</p>
-</li>
-<li><p>和yy师姐讨论实验安排和写论文思路</p>
-</li>
-<li><p>备份iphone相册内容（从最新至22.7）：</p>
-<ol>
-<li><p>完善备份相册内容相关代码</p>
-<ol>
-<l]]>
-    </summary>
-    <title>230429</title>
-    <updated>2023-04-29T03:45:44.000Z</updated>
   </entry>
 </feed>
