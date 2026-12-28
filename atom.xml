@@ -11,7 +11,22 @@
   <rights>All rights reserved 2026, Li Mingshuang</rights>
   <subtitle>Good day! Click About to know me!</subtitle>
   <title>Li Mingshuang</title>
-  <updated>2026-12-27T23:40:00.000Z</updated>
+  <updated>2026-12-28T09:00:00.000Z</updated>
+  <entry>
+    <author>
+      <name>Li Mingshuang</name>
+    </author>
+    <category term="AI" scheme="https://li-mingshuang.github.io/tags/AI/"/>
+    <category term="周报" scheme="https://li-mingshuang.github.io/tags/%E5%91%A8%E6%8A%A5/"/>
+    <id>https://li-mingshuang.github.io/2026/12/28/2026-12-28-AI%E5%89%8D%E6%B2%BF%E5%91%A8%E6%8A%A5%E7%B2%BE%E7%BC%96/</id>
+    <link href="https://li-mingshuang.github.io/2026/12/28/2026-12-28-AI%E5%89%8D%E6%B2%BF%E5%91%A8%E6%8A%A5%E7%B2%BE%E7%BC%96/"/>
+    <published>2026-12-28T09:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="AI-前沿周报精编｜2026-12-28"><a href="#AI-前沿周报精编｜2026-12-28" class="headerlink" title="AI 前沿周报精编｜2026-12-28"></a>AI]]>
+    </summary>
+    <title>AI 前沿周报精编｜2026-12-28</title>
+    <updated>2026-12-28T09:00:00.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Li Mingshuang</name>
@@ -323,28 +338,5 @@
     </summary>
     <title>230503</title>
     <updated>2023-05-04T02:24:30.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Li Mingshuang</name>
-    </author>
-    <category term="journal" scheme="https://li-mingshuang.github.io/tags/journal/"/>
-    <id>https://li-mingshuang.github.io/2023/05/03/%E6%97%A5%E5%BF%97/230502/</id>
-    <link href="https://li-mingshuang.github.io/2023/05/03/%E6%97%A5%E5%BF%97/230502/"/>
-    <published>2023-05-03T02:23:55.000Z</published>
-    <summary>
-      <![CDATA[<ol>
-<li><p>检索支气管分割代码，粗读和总结一篇。</p>
-</li>
-<li><p>修改好结合unimatch方法的代码。</p>
-</li>
-<li><p>练字。</p>
-</li>
-<li><p>背单词。</p>
-</li>
-<li><p>onenote中开了一个]]>
-    </summary>
-    <title>230502</title>
-    <updated>2023-05-03T02:23:55.000Z</updated>
   </entry>
 </feed>

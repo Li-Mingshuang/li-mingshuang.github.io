@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 218" width="100%" role="img" aria-label="融资记录的 Status / Confidence 构成（含传闻与在谈）">
+<text x="0" y="15" font-size="13" font-weight="600" fill="currentColor">融资记录的 Status / Confidence 构成（含传闻与在谈）</text>
+<text x="217" y="48" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Closed/Confident</text>
+<rect x="225" y="37" width="399.0" height="17" rx="2" fill="#d45f8a"/>
+<text x="630.0" y="50" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">28</text>
+<text x="217" y="77" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Closed/Likely</text>
+<rect x="225" y="66" width="384.8" height="17" rx="2" fill="#d45f8a"/>
+<text x="615.8" y="79" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">27</text>
+<text x="217" y="106" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Closed/Uncertain</text>
+<rect x="225" y="95" width="28.5" height="17" rx="2" fill="#d45f8a"/>
+<text x="259.5" y="108" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">2</text>
+<text x="217" y="135" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Late discussions/Confident</text>
+<rect x="225" y="124" width="14.2" height="17" rx="2" fill="#d45f8a"/>
+<text x="245.2" y="137" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">1</text>
+<text x="217" y="164" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Late discussions/Uncertain</text>
+<rect x="225" y="153" width="14.2" height="17" rx="2" fill="#d45f8a"/>
+<text x="245.2" y="166" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">1</text>
+<text x="217" y="193" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Cancelled/Likely</text>
+<rect x="225" y="182" width="14.2" height="17" rx="2" fill="#d45f8a"/>
+<text x="245.2" y="195" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">1</text>
+</svg>

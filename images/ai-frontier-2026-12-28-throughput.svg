@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 334" width="100%" role="img" aria-label="模型吞吐前 10（p50_throughput）">
+<text x="0" y="15" font-size="13" font-weight="600" fill="currentColor">模型吞吐前 10（p50_throughput）</text>
+<text x="217" y="48" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">OpenAI: gpt-oss-120b</text>
+<rect x="225" y="37" width="399.0" height="17" rx="2" fill="#57a9c9"/>
+<text x="630.0" y="50" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">994 tok/s</text>
+<text x="217" y="77" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Qwen: Qwen3.8 27B</text>
+<rect x="225" y="66" width="267.7" height="17" rx="2" fill="#57a9c9"/>
+<text x="498.7" y="79" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">667 tok/s</text>
+<text x="217" y="106" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">DeepSeek: DeepSeek V4.1 Flash 1214</text>
+<rect x="225" y="95" width="266.3" height="17" rx="2" fill="#57a9c9"/>
+<text x="497.3" y="108" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">664 tok/s</text>
+<text x="217" y="135" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Thinking Machines: Inkling 2 Small</text>
+<rect x="225" y="124" width="255.3" height="17" rx="2" fill="#57a9c9"/>
+<text x="486.3" y="137" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">636 tok/s</text>
+<text x="217" y="164" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">OpenAI: gpt-oss-20b</text>
+<rect x="225" y="153" width="248.1" height="17" rx="2" fill="#57a9c9"/>
+<text x="479.1" y="166" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">618 tok/s</text>
+<text x="217" y="193" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">DeepSeek: DeepSeek V4.1 Flash 1017</text>
+<rect x="225" y="182" width="245.7" height="17" rx="2" fill="#57a9c9"/>
+<text x="476.7" y="195" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">612 tok/s</text>
+<text x="217" y="222" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">OpenAI: gpt-oss-safeguard-20b</text>
+<rect x="225" y="211" width="232.8" height="17" rx="2" fill="#57a9c9"/>
+<text x="463.8" y="224" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">580 tok/s</text>
+<text x="217" y="251" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">NVIDIA: Nemotron 3.5 Lightning</text>
+<rect x="225" y="240" width="185.0" height="17" rx="2" fill="#57a9c9"/>
+<text x="416.0" y="253" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">461 tok/s</text>
+<text x="217" y="280" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">NVIDIA: Nemotron 3.5 Super VL</text>
+<rect x="225" y="269" width="179.4" height="17" rx="2" fill="#57a9c9"/>
+<text x="410.4" y="282" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">447 tok/s</text>
+<text x="217" y="309" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Meta: Muse Ember</text>
+<rect x="225" y="298" width="147.3" height="17" rx="2" fill="#57a9c9"/>
+<text x="378.3" y="311" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">367 tok/s</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 334" width="100%" role="img" aria-label="各厂商 token 份额 · 2026-12-28（52 周时序的期末截面）">
+<text x="0" y="15" font-size="13" font-weight="600" fill="currentColor">各厂商 token 份额 · 2026-12-28（52 周时序的期末截面）</text>
+<text x="217" y="48" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">deepseek</text>
+<rect x="225" y="37" width="399.0" height="17" rx="2" fill="#4c8bf5"/>
+<text x="630.0" y="50" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">55.1%</text>
+<text x="217" y="77" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">tencent</text>
+<rect x="225" y="66" width="102.9" height="17" rx="2" fill="#4c8bf5"/>
+<text x="333.9" y="79" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">14.2%</text>
+<text x="217" y="106" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Others</text>
+<rect x="225" y="95" width="74.9" height="17" rx="2" fill="#4c8bf5"/>
+<text x="305.9" y="108" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">10.4%</text>
+<text x="217" y="135" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">openai</text>
+<rect x="225" y="124" width="23.9" height="17" rx="2" fill="#4c8bf5"/>
+<text x="254.9" y="137" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">3.3%</text>
+<text x="217" y="164" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">google</text>
+<rect x="225" y="153" width="23.5" height="17" rx="2" fill="#4c8bf5"/>
+<text x="254.5" y="166" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">3.3%</text>
+<text x="217" y="193" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">anthropic</text>
+<rect x="225" y="182" width="23.5" height="17" rx="2" fill="#4c8bf5"/>
+<text x="254.5" y="195" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">3.2%</text>
+<text x="217" y="222" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">z-ai</text>
+<rect x="225" y="211" width="22.3" height="17" rx="2" fill="#4c8bf5"/>
+<text x="253.3" y="224" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">3.1%</text>
+<text x="217" y="251" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">moonshotai</text>
+<rect x="225" y="240" width="21.6" height="17" rx="2" fill="#4c8bf5"/>
+<text x="252.6" y="253" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">3.0%</text>
+<text x="217" y="280" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">upstage</text>
+<rect x="225" y="269" width="16.0" height="17" rx="2" fill="#4c8bf5"/>
+<text x="247.0" y="282" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">2.2%</text>
+<text x="217" y="309" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">typesafe</text>
+<rect x="225" y="298" width="15.9" height="17" rx="2" fill="#4c8bf5"/>
+<text x="246.9" y="311" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">2.2%</text>
+</svg>

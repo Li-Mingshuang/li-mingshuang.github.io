@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 276" width="100%" role="img" aria-label="投后估值前 8（十亿美元）">
+<text x="0" y="15" font-size="13" font-weight="600" fill="currentColor">投后估值前 8（十亿美元）</text>
+<text x="217" y="48" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Anthropic · 2026-11-19</text>
+<rect x="225" y="37" width="399.0" height="17" rx="2" fill="#4c8bf5"/>
+<text x="630.0" y="50" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">1500B</text>
+<text x="217" y="77" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">OpenAI · 2026-11-12</text>
+<rect x="225" y="66" width="332.5" height="17" rx="2" fill="#4c8bf5"/>
+<text x="563.5" y="79" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">1250B</text>
+<text x="217" y="106" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Anthropic · 2026-05-28</text>
+<rect x="225" y="95" width="256.7" height="17" rx="2" fill="#4c8bf5"/>
+<text x="487.7" y="108" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">965B</text>
+<text x="217" y="135" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">OpenAI · 2026-03-31</text>
+<rect x="225" y="124" width="226.6" height="17" rx="2" fill="#4c8bf5"/>
+<text x="457.6" y="137" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">852B</text>
+<text x="217" y="164" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">OpenAI · 2026-02-27</text>
+<rect x="225" y="153" width="223.4" height="17" rx="2" fill="#4c8bf5"/>
+<text x="454.4" y="166" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">840B</text>
+<text x="217" y="193" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">OpenAI · </text>
+<rect x="225" y="182" width="133.0" height="17" rx="2" fill="#4c8bf5"/>
+<text x="364.0" y="195" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">500B</text>
+<text x="217" y="222" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">OpenAI · 2025-10-01</text>
+<rect x="225" y="211" width="133.0" height="17" rx="2" fill="#4c8bf5"/>
+<text x="364.0" y="224" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">500B</text>
+<text x="217" y="251" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Anthropic · 2026-02-12</text>
+<rect x="225" y="240" width="101.1" height="17" rx="2" fill="#4c8bf5"/>
+<text x="332.1" y="253" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">380B</text>
+</svg>

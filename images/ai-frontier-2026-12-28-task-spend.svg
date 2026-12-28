@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 276" width="100%" role="img" aria-label="30 天任务花费结构（macroCategories，%）">
+<text x="0" y="15" font-size="13" font-weight="600" fill="currentColor">30 天任务花费结构（macroCategories，%）</text>
+<text x="217" y="48" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Software</text>
+<rect x="225" y="37" width="399.0" height="17" rx="2" fill="#7c6cf0"/>
+<text x="630.0" y="50" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">39.5%</text>
+<text x="217" y="77" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Data</text>
+<rect x="225" y="66" width="250.2" height="17" rx="2" fill="#7c6cf0"/>
+<text x="481.2" y="79" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">24.8%</text>
+<text x="217" y="106" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Information</text>
+<rect x="225" y="95" width="124.7" height="17" rx="2" fill="#7c6cf0"/>
+<text x="355.7" y="108" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">12.4%</text>
+<text x="217" y="135" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Writing</text>
+<rect x="225" y="124" width="64.6" height="17" rx="2" fill="#7c6cf0"/>
+<text x="295.6" y="137" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">6.4%</text>
+<text x="217" y="164" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Assistance</text>
+<rect x="225" y="153" width="64.0" height="17" rx="2" fill="#7c6cf0"/>
+<text x="295.0" y="166" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">6.3%</text>
+<text x="217" y="193" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Creative</text>
+<rect x="225" y="182" width="58.7" height="17" rx="2" fill="#7c6cf0"/>
+<text x="289.7" y="195" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">5.8%</text>
+<text x="217" y="222" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Media</text>
+<rect x="225" y="211" width="46.2" height="17" rx="2" fill="#7c6cf0"/>
+<text x="277.2" y="224" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">4.6%</text>
+<text x="217" y="251" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">Retrieval</text>
+<rect x="225" y="240" width="1.7" height="17" rx="2" fill="#7c6cf0"/>
+<text x="232.7" y="253" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">0.2%</text>
+</svg>

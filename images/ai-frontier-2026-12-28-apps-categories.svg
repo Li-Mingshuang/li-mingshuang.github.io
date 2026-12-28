@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 392" width="100%" role="img" aria-label="Top20 应用/agent 的类别构成">
+<text x="0" y="15" font-size="13" font-weight="600" fill="currentColor">Top20 应用/agent 的类别构成</text>
+<text x="217" y="48" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">cli-agent</text>
+<rect x="225" y="37" width="399.0" height="17" rx="2" fill="#e8913a"/>
+<text x="630.0" y="50" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">11</text>
+<text x="217" y="77" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">personal-agent</text>
+<rect x="225" y="66" width="108.8" height="17" rx="2" fill="#e8913a"/>
+<text x="339.8" y="79" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">3</text>
+<text x="217" y="106" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">未标注</text>
+<rect x="225" y="95" width="108.8" height="17" rx="2" fill="#e8913a"/>
+<text x="339.8" y="108" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">3</text>
+<text x="217" y="135" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">security</text>
+<rect x="225" y="124" width="72.5" height="17" rx="2" fill="#e8913a"/>
+<text x="303.5" y="137" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">2</text>
+<text x="217" y="164" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">ide-extension</text>
+<rect x="225" y="153" width="36.3" height="17" rx="2" fill="#e8913a"/>
+<text x="267.3" y="166" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">1</text>
+<text x="217" y="193" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">agent-framework</text>
+<rect x="225" y="182" width="36.3" height="17" rx="2" fill="#e8913a"/>
+<text x="267.3" y="195" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">1</text>
+<text x="217" y="222" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">game</text>
+<rect x="225" y="211" width="36.3" height="17" rx="2" fill="#e8913a"/>
+<text x="267.3" y="224" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">1</text>
+<text x="217" y="251" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">research</text>
+<rect x="225" y="240" width="36.3" height="17" rx="2" fill="#e8913a"/>
+<text x="267.3" y="253" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">1</text>
+<text x="217" y="280" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">programming-app</text>
+<rect x="225" y="269" width="36.3" height="17" rx="2" fill="#e8913a"/>
+<text x="267.3" y="282" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">1</text>
+<text x="217" y="309" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">general-chat</text>
+<rect x="225" y="298" width="36.3" height="17" rx="2" fill="#e8913a"/>
+<text x="267.3" y="311" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">1</text>
+<text x="217" y="338" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">roleplay</text>
+<rect x="225" y="327" width="36.3" height="17" rx="2" fill="#e8913a"/>
+<text x="267.3" y="340" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">1</text>
+<text x="217" y="367" text-anchor="end" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">creative-writing</text>
+<rect x="225" y="356" width="36.3" height="17" rx="2" fill="#e8913a"/>
+<text x="267.3" y="369" font-size="11" fill="currentColor" font-family="system-ui,-apple-system,sans-serif">1</text>
+</svg>
