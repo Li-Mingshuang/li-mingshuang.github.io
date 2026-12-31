@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 640 478" role="img" aria-labelledby="label desc" style="font-family:system-ui,-apple-system,sans-serif;color:#173831;font-variant-numeric:tabular-nums">
+<title id="label">短期热度与累计点赞的榜首各是谁？</title><desc id="desc">Hugging Face 热度榜前 12  ·  两列分别按各自最大值缩放</desc>
+<rect x="0.0" y="0.0" width="640.00" height="478" rx="0" fill="#f9fbfa"/>
+<text x="18.0" y="31.0" font-size="21" fill="currentColor" font-weight="700" text-anchor="start">短期热度与累计点赞的榜首各是谁？</text>
+<text x="18.0" y="56.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="start">Hugging Face 热度榜前 12  ·  两列分别按各自最大值缩放</text>
+<text x="215.0" y="87.0" font-size="15" fill="#50655e" font-weight="650" text-anchor="start">热度分</text>
+<text x="425.0" y="87.0" font-size="15" fill="#50655e" font-weight="650" text-anchor="start">累计点赞</text>
+<text x="18.0" y="115.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">TinyASR</text>
+<rect x="215.0" y="103.0" width="122.00" height="12" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="407.0" y="115.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">2753</text>
+<rect x="425.0" y="103.0" width="32.73" height="12" rx="3" fill="var(--viz-series-6, #137895)"/>
+<text x="617.0" y="115.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">3,371</text>
+<text x="18.0" y="146.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">MiniCPM-o 5.5</text>
+<rect x="215.0" y="134.0" width="31.29" height="12" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="407.0" y="146.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">706</text>
+<rect x="425.0" y="134.0" width="8.30" height="12" rx="3" fill="var(--viz-series-6, #137895)"/>
+<text x="617.0" y="146.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">855</text>
+<text x="18.0" y="177.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">Neutrino-2</text>
+<rect x="215.0" y="165.0" width="30.00" height="12" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="407.0" y="177.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">677</text>
+<rect x="425.0" y="165.0" width="11.69" height="12" rx="3" fill="var(--viz-series-6, #137895)"/>
+<text x="617.0" y="177.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">1,204</text>
+<text x="18.0" y="208.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">Qwen4 35B A3B</text>
+<rect x="215.0" y="196.0" width="25.53" height="12" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="407.0" y="208.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">576</text>
+<rect x="425.0" y="196.0" width="122.00" height="12" rx="3" fill="var(--viz-series-6, #137895)"/>
+<text x="617.0" y="208.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">12,564</text>
+<text x="18.0" y="239.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">Muse Glimmer 1.5 30B</text>
+<rect x="215.0" y="227.0" width="24.02" height="12" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="407.0" y="239.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">542</text>
+<rect x="425.0" y="227.0" width="24.98" height="12" rx="3" fill="var(--viz-series-6, #137895)"/>
+<text x="617.0" y="239.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">2,573</text>
+<text x="18.0" y="270.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">MAGI-2</text>
+<rect x="215.0" y="258.0" width="22.73" height="12" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="407.0" y="270.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">513</text>
+<rect x="425.0" y="258.0" width="6.35" height="12" rx="3" fill="var(--viz-series-6, #137895)"/>
+<text x="617.0" y="270.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">654</text>
+<text x="18.0" y="301.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">neutts-mini-1</text>
+<rect x="215.0" y="289.0" width="21.54" height="12" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="407.0" y="301.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">486</text>
+<rect x="425.0" y="289.0" width="9.30" height="12" rx="3" fill="var(--viz-series-6, #137895)"/>
+<text x="617.0" y="301.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">958</text>
+<text x="18.0" y="332.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">GLM-5.4</text>
+<rect x="215.0" y="320.0" width="21.09" height="12" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="407.0" y="332.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">476</text>
+<rect x="425.0" y="320.0" width="14.02" height="12" rx="3" fill="var(--viz-series-6, #137895)"/>
+<text x="617.0" y="332.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">1,444</text>
+<text x="18.0" y="363.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">Ling 3.3 Flash</text>
+<rect x="215.0" y="351.0" width="19.68" height="12" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="407.0" y="363.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">444</text>
+<rect x="425.0" y="351.0" width="6.35" height="12" rx="3" fill="var(--viz-series-6, #137895)"/>
+<text x="617.0" y="363.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">654</text>
+<text x="18.0" y="394.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">NemoChonk Nano</text>
+<rect x="215.0" y="382.0" width="19.32" height="12" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="407.0" y="394.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">436</text>
+<rect x="425.0" y="382.0" width="31.81" height="12" rx="3" fill="var(--viz-series-6, #137895)"/>
+<text x="617.0" y="394.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">3,276</text>
+<text x="18.0" y="425.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">Qwen4 35B GGUF</text>
+<rect x="215.0" y="413.0" width="17.73" height="12" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="407.0" y="425.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">400</text>
+<rect x="425.0" y="413.0" width="52.58" height="12" rx="3" fill="var(--viz-series-6, #137895)"/>
+<text x="617.0" y="425.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">5,415</text>
+<text x="18.0" y="456.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">DeepSeek 1214</text>
+<rect x="215.0" y="444.0" width="17.59" height="12" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="407.0" y="456.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">397</text>
+<rect x="425.0" y="444.0" width="55.30" height="12" rx="3" fill="var(--viz-series-6, #137895)"/>
+<text x="617.0" y="456.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">5,695</text>
+</svg>

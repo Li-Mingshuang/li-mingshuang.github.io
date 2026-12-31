@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 640 330" role="img" aria-labelledby="label desc" style="font-family:system-ui,-apple-system,sans-serif;color:#173831;font-variant-numeric:tabular-nums">
+<title id="label">三个厂商在 OpenRouter 的完整自然周份额</title><desc id="desc">2026 年 1 月 5 日至 12 月 27 日  ·  周一为起点  ·  断线处当周未单列该厂商</desc>
+<rect x="0.0" y="0.0" width="640.00" height="330" rx="0" fill="#f9fbfa"/>
+<text x="18.0" y="31.0" font-size="21" fill="currentColor" font-weight="700" text-anchor="start">三个厂商在 OpenRouter 的完整自然周份额</text>
+<text x="18.0" y="56.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="start">2026 年 1 月 5 日至 12 月 27 日  ·  周一为起点  ·  断线处当周未单列该厂商</text>
+<path d="M58.0 286.0 L590.0 286.0" stroke="#dae4df"/>
+<text x="50.0" y="291.0" font-size="14" fill="#50655e" font-weight="450" text-anchor="end">0%</text>
+<path d="M58.0 242.2 L590.0 242.2" stroke="#dae4df"/>
+<text x="50.0" y="247.2" font-size="14" fill="#50655e" font-weight="450" text-anchor="end">15%</text>
+<path d="M58.0 198.5 L590.0 198.5" stroke="#dae4df"/>
+<text x="50.0" y="203.5" font-size="14" fill="#50655e" font-weight="450" text-anchor="end">30%</text>
+<path d="M58.0 154.8 L590.0 154.8" stroke="#dae4df"/>
+<text x="50.0" y="159.8" font-size="14" fill="#50655e" font-weight="450" text-anchor="end">45%</text>
+<path d="M58.0 111.0 L590.0 111.0" stroke="#dae4df"/>
+<text x="50.0" y="116.0" font-size="14" fill="#50655e" font-weight="450" text-anchor="end">60%</text>
+<text x="58.0" y="311.0" font-size="14" fill="#50655e" font-weight="450" text-anchor="middle">26.01.05</text>
+<text x="164.4" y="311.0" font-size="14" fill="#50655e" font-weight="450" text-anchor="middle">26.03.16</text>
+<text x="270.8" y="311.0" font-size="14" fill="#50655e" font-weight="450" text-anchor="middle">26.05.25</text>
+<text x="377.2" y="311.0" font-size="14" fill="#50655e" font-weight="450" text-anchor="middle">26.08.03</text>
+<text x="483.6" y="311.0" font-size="14" fill="#50655e" font-weight="450" text-anchor="middle">26.10.12</text>
+<text x="590.0" y="311.0" font-size="14" fill="#50655e" font-weight="450" text-anchor="middle">26.12.21</text>
+<rect x="22.0" y="77.0" width="16.00" height="6" rx="3" fill="var(--viz-series-1, #3366b9)"/>
+<text x="44.0" y="86.0" font-size="16" fill="currentColor" font-weight="650" text-anchor="start">deepseek  56.8%</text>
+<circle cx="590.0" cy="120.2" r="3.5" fill="var(--viz-series-1, #3366b9)"><title>2026-12-21 · 56.849%</title></circle>
+<path d="M58.0 259.1 L68.6 261.8 L79.3 260.1 L89.9 258.1 L100.6 258.9 L111.2 263.8 L121.8 265.5 L132.5 264.2 L143.1 265.4 L153.8 264.7 L164.4 266.6 L175.0 267.1 L185.7 270.6 L196.3 265.2 L207.0 264.7 L217.6 263.7 L228.2 259.0 L238.9 252.1 L249.5 240.0 L260.2 228.1 L270.8 234.6 L281.4 231.5 L292.1 235.5 L302.7 231.9 L313.4 238.4 L324.0 233.9 L334.6 238.3 L345.3 245.9 L355.9 235.2 L366.6 222.3 L377.2 210.5 L387.8 208.8 L398.5 222.0 L409.1 231.4 L419.8 233.3 L430.4 230.2 L441.0 211.2 L451.7 219.6 L462.3 221.1 L473.0 198.5 L483.6 203.6 L494.2 192.3 L504.9 178.4 L515.5 173.2 L526.2 172.8 L536.8 205.7 L547.4 151.7 L558.1 156.3 L568.7 168.5 L579.4 120.0 L590.0 120.2" stroke="var(--viz-series-1, #3366b9)" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<rect x="222.0" y="77.0" width="16.00" height="6" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="244.0" y="86.0" font-size="16" fill="currentColor" font-weight="650" text-anchor="start">tencent  6.4%</text>
+<circle cx="590.0" cy="267.2" r="3.5" fill="var(--viz-series-2, #bd6418)"><title>2026-12-21 · 6.44059%</title></circle>
+<path d="M228.2 248.8 L238.9 246.0 L249.5 257.2 L260.2 255.0 L270.8 258.2 L281.4 262.2 L292.1 259.0 L302.7 263.3 L313.4 265.0 L324.0 266.5 L334.6 249.5 L345.3 232.2 L355.9 257.2 L366.6 261.1 L377.2 251.8 L387.8 247.4 L398.5 260.3 L409.1 260.9 L419.8 238.8 L430.4 238.5 L441.0 246.8 L451.7 261.6 L462.3 270.9 L473.0 267.7 L483.6 267.0 L494.2 267.3 L504.9 267.7 L515.5 259.8 L526.2 257.9 L536.8 178.6 L547.4 249.7 L558.1 270.7 L568.7 276.1 L579.4 279.7 L590.0 267.2" stroke="var(--viz-series-2, #bd6418)" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<rect x="422.0" y="77.0" width="16.00" height="6" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="444.0" y="86.0" font-size="16" fill="currentColor" font-weight="650" text-anchor="start">openai  5.5%</text>
+<circle cx="590.0" cy="270.0" r="3.5" fill="var(--viz-series-3, #147657)"><title>2026-12-21 · 5.47587%</title></circle>
+<path d="M58.0 254.0 L68.6 249.5 L79.3 248.4 L89.9 244.0 L100.6 249.7 L111.2 253.5 L121.8 255.8 L132.5 254.9 L143.1 246.1 L153.8 250.3 L164.4 257.8 L175.0 258.1 L185.7 264.1 L196.3 249.7 L207.0 250.3 L217.6 252.0 L228.2 254.9 L238.9 256.2 L249.5 257.2 L260.2 256.0 L270.8 259.0 L281.4 262.7 L292.1 265.3 L302.7 262.5 L313.4 263.2 L324.0 263.0 L334.6 265.5 L345.3 266.1 L355.9 265.9 L366.6 257.3 L377.2 249.8 L387.8 248.2 L398.5 254.8 L409.1 252.8 L419.8 239.2 L430.4 230.9 L441.0 247.8 L451.7 249.1 L462.3 252.9 L473.0 257.0 L483.6 260.5 L494.2 259.5 L504.9 252.4 L515.5 260.0 L526.2 261.1 L536.8 269.7 L547.4 267.8 L558.1 262.8 L568.7 264.1 L579.4 267.2 L590.0 270.0" stroke="var(--viz-series-3, #147657)" fill="none" stroke-width="3" stroke-linejoin="round"/>
+</svg>

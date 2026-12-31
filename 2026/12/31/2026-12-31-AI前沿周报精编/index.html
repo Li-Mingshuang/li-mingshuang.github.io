@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang=en>
+<head>
+    <!-- so meta -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="HandheldFriendly" content="True">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+    <meta name="description" content="AI 前沿周报精编｜2026-12-31腾讯优图的演示录像里，智能体正在京东查青柠的价格，用户临时让它把截图放进莫吉托的配方里。几分钟后，网页上那排青柠出现在一份两页的 LibreOffice 文档里。 如果只看这几分钟，很难判断把工作交给智能体到底能省多少时间。这周的研究给出了两个值得追问的细节。模型提速后，任务完成率会不会下降？交出来的工程文件，换个环境还能不能重新渲染？ 本周看点 桌面操作提">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI 前沿周报精编｜2026-12-31">
+<meta property="og:url" content="https://li-mingshuang.github.io/2026/12/31/2026-12-31-AI%E5%89%8D%E6%B2%BF%E5%91%A8%E6%8A%A5%E7%B2%BE%E7%BC%96/index.html">
+<meta property="og:site_name" content="Li Mingshuang">
+<meta property="og:description" content="AI 前沿周报精编｜2026-12-31腾讯优图的演示录像里，智能体正在京东查青柠的价格，用户临时让它把截图放进莫吉托的配方里。几分钟后，网页上那排青柠出现在一份两页的 LibreOffice 文档里。 如果只看这几分钟，很难判断把工作交给智能体到底能省多少时间。这周的研究给出了两个值得追问的细节。模型提速后，任务完成率会不会下降？交出来的工程文件，换个环境还能不能重新渲染？ 本周看点 桌面操作提">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://li-mingshuang.github.io/images/og-cover.png">
+<meta property="article:published_time" content="2026-12-31T09:00:00.000Z">
+<meta property="article:modified_time" content="2026-12-31T09:00:00.000Z">
+<meta property="article:author" content="Li Mingshuang">
+<meta property="article:tag" content="AI">
+<meta property="article:tag" content="周报">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://li-mingshuang.github.io/images/og-cover.png">
+    
+    
+      
+        
+          <link rel="shortcut icon" href="/images/favicon.ico">
+        
+      
+      
+        
+          <link rel="icon" type="image/png" href="/images/favicon-192x192.png" sizes="192x192">
+        
+      
+      
+        
+          <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+        
+      
+    
+    <!-- title -->
+    <title>AI 前沿周报精编｜2026-12-31</title>
+    <!-- theme: 在首屏绘制前定好明暗，避免闪烁 -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var sys = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+          var theme = saved === 'light' || saved === 'dark' ? saved : sys;
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+        // 字号档位：与主题同样在首屏绘制前定好，避免正文先按 14px 排一遍再跳
+        try {
+          var font = localStorage.getItem('font');
+          document.documentElement.setAttribute('data-font',
+            font === '16' || font === '18' ? font : '14');
+        } catch (e) {
+          document.documentElement.setAttribute('data-font', '14');
+        }
+      })();
+    </script>
+    <!-- async scripts -->
+    <!-- Google Analytics -->
+
+
+    <!-- Umami Analytics -->
+
+
+    <!-- styles -->
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+<link rel="stylesheet" href="/css/design.css">
+
+    <!-- persian styles -->
+    
+    <!-- rss -->
+    
+    
+      <link rel="alternate" href="/atom.xml" title="Li Mingshuang" type="application/atom+xml" />
+    
+	<!-- mathjax -->
+	
+	
+	
+<meta name="generator" content="Hexo 6.3.0"></head>
+
+<body class="max-width mx-auto px3 ltr">
+    <div class="content index py4 ">
+        
+        <header id="header">
+  
+  <div class="term-titlebar">
+    <a class="u-url u-uid term-session" href="/">
+      
+        <canvas id="logo-canvas" class="u-logo" role="img"
+          aria-label="Li Mingshuang logo"></canvas>
+        <noscript>
+          <img id="logo" alt class="u-logo" src="/images/logo.png" />
+        </noscript>
+      
+      <span class="term-host">li-mingshuang@blog</span><span class="term-colon">:</span><span class="term-path">~</span>
+    </a>
+    <button id="theme-toggle" class="term-toggle" type="button"
+      aria-label="Toggle light/dark theme" title="Toggle light/dark theme">
+      <span class="term-toggle-key">theme</span><span class="term-toggle-eq">=</span><span class="term-toggle-val" data-theme-label>dark</span>
+    </button>
+    <button id="font-toggle" class="term-toggle" type="button"
+      aria-label="Cycle text size (14 / 16 / 18px)" title="Cycle text size (14 / 16 / 18px)">
+      <span class="term-toggle-key">font</span><span class="term-toggle-eq">=</span><span class="term-toggle-val" data-font-label>14</span>
+    </button>
+    <span class="term-tty">tty1</span>
+  </div>
+
+  
+  <div id="nav">
+    <span class="term-prompt" aria-hidden="true">$</span>
+    <span class="term-cmd">cd</span>
+    <ul>
+      <li class="icon">
+        <a href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-2x"></i></a>
+      </li>
+      <!--
+     --><li><a href="/">Home</a></li><!--
+   --><!--
+     --><li><a href="/about/">About</a></li><!--
+   --><!--
+     --><li><a href="/archives/">Writing</a></li><!--
+   --><!--
+     --><li><a href="/search/">Search</a></li><!--
+   -->
+    </ul>
+  </div>
+</header>
+
+        
+
+
+
+  
+  
+    
+    
+  
+
+<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+  <header class="term-out">
+    
+    <h1 class="posttitle p-name" itemprop="name headline">
+        AI 前沿周报精编｜2026-12-31
+    </h1>
+
+
+
+    <div class="meta">
+      <span class="author p-author h-card" itemprop="author" itemscope itemtype="http://schema.org/Person">
+        <span class="p-name" itemprop="name">Li Mingshuang</span>
+      </span>
+      
+    <div class="postdate">
+      
+        <time datetime="2026-12-31T09:00:00.000Z" class="dt-published" itemprop="datePublished">2026-12-31</time>
+        
+        (Updated: <time datetime="2026-12-31T09:00:00.000Z" class="dt-updated" itemprop="dateModified">2026-12-31</time>)
+        
+      
+    </div>
+
+
+      
+
+      
+    <div class="article-tag">
+        <i class="fa-solid fa-tag"></i>
+        <a class="p-category" href="/tags/AI/" rel="tag">AI</a>, <a class="p-category" href="/tags/%E5%91%A8%E6%8A%A5/" rel="tag">周报</a>
+    </div>
+
+
+    </div>
+  </header>
+  
+
+  
+  
+  
+    <aside class="post-side">
+      
+      <details class="post-toc" open>
+        <summary class="post-toc-summary">
+          <span class="post-toc-cmd">grep -n</span>
+          <span class="post-toc-count">27</span>
+        </summary>
+        <nav aria-label="Table of contents">
+          <ul class="toc-list">
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#本周看点">本周看点</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#智能体怎样把任务做完">智能体怎样把任务做完</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#优图和-DeepSeek，换一组桌面任务排名就反了">优图和 DeepSeek，换一组桌面任务排名就反了</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#SkyCUA-把长推理留给难判断的那一步">SkyCUA 把长推理留给难判断的那一步</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#一段视频做完了，工程文件还能重新渲染吗？">一段视频做完了，工程文件还能重新渲染吗？</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#机器人该记住什么，什么时候再看一眼？">机器人该记住什么，什么时候再看一眼？</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#语音助手如何应对中途改口">语音助手如何应对中途改口</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#TinyASR-的中文转写包只有-35-5-MiB">TinyASR 的中文转写包只有 35.5 MiB</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#MiniCPM-o-5-5-在工具运行时继续听用户说话">MiniCPM-o 5.5 在工具运行时继续听用户说话</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#听懂用户改了主意，离及时纠正自己的话还有多远？">听懂用户改了主意，离及时纠正自己的话还有多远？</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#模型与应用的成本怎么算">模型与应用的成本怎么算</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#千问修一张图，参考图也要计费">千问修一张图，参考图也要计费</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#MAGI-2-每个-token-激活-270-亿参数，权重文件接近-1-TB">MAGI-2 每个 token 激活 270 亿参数，权重文件接近 1 TB</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#工作现场与用户反馈">工作现场与用户反馈</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#工程师把省下的时间花在了哪些项目上？">工程师把省下的时间花在了哪些项目上？</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#医院用智能体催款，保险公司也用智能体接电话">医院用智能体催款，保险公司也用智能体接电话</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#Claude-Desktop-已停用的反欺诈测试收集了哪些信息？">Claude Desktop 已停用的反欺诈测试收集了哪些信息？</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#数据面板">数据面板</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#模型调用量">模型调用量</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#下载与热度">下载与热度</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#论文反馈">论文反馈</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#资本流动">资本流动</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#厂商与应用格局">厂商与应用格局</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#智能与价格">智能与价格</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#待验证问题">待验证问题</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#本期覆盖">本期覆盖</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#口径与来源">口径与来源</a></li>
+</ul>
+
+        </nav>
+      </details>
+    </aside>
+  
+  <div class="content e-content term-out" itemprop="articleBody">
+    <p>腾讯优图的<a target="_blank" rel="noopener" href="https://tencentcloudadp.github.io/youtu-vl/">演示录像</a>里，智能体正在京东查青柠的价格，用户临时让它把截图放进莫吉托的配方里。几分钟后，网页上那排青柠出现在一份两页的 LibreOffice 文档里。</p>
+<p>如果只看这几分钟，很难判断把工作交给智能体到底能省多少时间。这周的研究给出了两个值得追问的细节。模型提速后，任务完成率会不会下降？交出来的工程文件，换个环境还能不能重新渲染？</p>
+<h2 id="本周看点"><a href="#本周看点" class="headerlink" title="本周看点"></a>本周看点</h2><ul>
+<li><strong>桌面操作提速。</strong> SkyCUA-27B 在四组任务中把平均模型耗时从 291 秒压到 67 秒。分开看，其中三组的完成率提高，一组下降。</li>
+<li><strong>音视频智能体常在交付环节丢分。</strong> 在 OmniALE 的 88 项专业音视频任务中，70.5% 的零分案例缺少交付物或没通过验收。</li>
+<li><strong>语音模型登上热度榜首。</strong> Telegram 的 TinyASR 从 Hugging Face 第七升至第一，简体中文语言包只有 35.5 MiB。</li>
+<li><strong>腾讯 Hy4.1 flash 的周用量还在涨，日用量已经回落。</strong> 相隔三天的两次 OpenRouter 周榜读数增长了 79%，12 月 30 日的单日用量却比 28 日低了 23%。<a href="#%E6%95%B0%E6%8D%AE%E9%9D%A2%E6%9D%BF">看逐日走势与数据面板</a></li>
+</ul>
+<h2 id="智能体怎样把任务做完"><a href="#智能体怎样把任务做完" class="headerlink" title="智能体怎样把任务做完"></a>智能体怎样把任务做完</h2><h3 id="优图和-DeepSeek，换一组桌面任务排名就反了"><a href="#优图和-DeepSeek，换一组桌面任务排名就反了" class="headerlink" title="优图和 DeepSeek，换一组桌面任务排名就反了"></a>优图和 DeepSeek，换一组桌面任务排名就反了</h3><p>Youtu-VL-GUI 每次接收一张截图，决定点击位置或要输入的文字。执行程序 Freedive 操作完，再把新截图送回模型。这个循环让用户能看着它操作，也能在中途补充要求。</p>
+<p>优图团队要求所有参评模型只用截图、鼠标和键盘，不能调用命令行或应用接口。每步激活约 30 亿参数的 Youtu-VL-GUI 在 MacAgentBench 上拿到 75.0 分，比 DeepSeek V4.1 Flash 1214 高 5.2 分。换到 Windows Agent Arena，优图以 67.5 分落后 4.4 分。两个评测的任务也不同，单凭这组结果还无法把差距归因于操作系统。</p>
+<p>研究团队自测 · 12 月 30 日 · <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.48633">Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use</a> · <a target="_blank" rel="noopener" href="https://tencentcloudadp.github.io/youtu-vl/">逐项对照与录像</a></p>
+<h3 id="SkyCUA-把长推理留给难判断的那一步"><a href="#SkyCUA-把长推理留给难判断的那一步" class="headerlink" title="SkyCUA 把长推理留给难判断的那一步"></a>SkyCUA 把长推理留给难判断的那一步</h3><p>连续填表时，点进下一个输入框通常很简单。每一步都生成一段推理，等待时间会逐次累积。上海交大、阿里巴巴等机构的研究者让 SkyCUA 在常规步骤中直接预测动作，遇到拿不准的操作，再调用慢速模型，给后面几步留一份短计划。</p>
+<p>研究者用 Qwen3.8-27B 做对照。下表的时间只计模型推理，应用启动、网页加载等耗时另算。</p>
+<table>
+<thead>
+<tr>
+<th>评测集</th>
+<th align="right">基线完成率</th>
+<th align="right">SkyCUA-27B 完成率</th>
+<th align="right">每轮模型耗时</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>OSWorld-50</td>
+<td align="right">57.62%</td>
+<td align="right">65.62%</td>
+<td align="right">307 → 76 秒</td>
+</tr>
+<tr>
+<td>WebArena-282</td>
+<td align="right">54.26%</td>
+<td align="right">62.77%</td>
+<td align="right">134 → 33 秒</td>
+</tr>
+<tr>
+<td>ScaleWoB-162</td>
+<td align="right">77.78%</td>
+<td align="right">84.57%</td>
+<td align="right">36 → 8 秒</td>
+</tr>
+<tr>
+<td>WebGames-22</td>
+<td align="right">63.64%</td>
+<td align="right">54.55%</td>
+<td align="right">687 → 152 秒</td>
+</tr>
+</tbody></table>
+<p>WebGames 是提速最多的一组，模型耗时缩短了 78%，完成率却下降了 9.1 个百分点。</p>
+<p>研究团队自测 · 12 月 30 日 · <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.48821">SkyCUA: Towards Real-Time Computer-Use Agents</a> · <a target="_blank" rel="noopener" href="https://accio-org.github.io/SkyCUA/">分项成绩</a></p>
+<h3 id="一段视频做完了，工程文件还能重新渲染吗？"><a href="#一段视频做完了，工程文件还能重新渲染吗？" class="headerlink" title="一段视频做完了，工程文件还能重新渲染吗？"></a>一段视频做完了，工程文件还能重新渲染吗？</h3><p>Omni Agents’ Last Exam（OmniALE）把验收放在智能体的工作环境之外。评分程序先检查文件是否齐全，再打开工程重新渲染，结合可计算的指标和多模态模型评判成品。所有参评系统都能使用专业媒体软件和 24 个本地专用模型。</p>
+<p>作者在 8 个领域安排了 88 项任务，测试 17 种模型与执行框架组合，每种跑三轮。采用 Claude Opus 5.6 的组合以 62.34 分居首，满分 100 分。把所有错误放在一起看，最常见的是感知和理解出错。单看零分案例，文件缺失或验收失败占了 70.5%。</p>
+<p>论文摘要 · 12 月 30 日 · <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.48994">Omni Agents’ Last Exam</a></p>
+<h3 id="机器人该记住什么，什么时候再看一眼？"><a href="#机器人该记住什么，什么时候再看一眼？" class="headerlink" title="机器人该记住什么，什么时候再看一眼？"></a>机器人该记住什么，什么时候再看一眼？</h3><p>绿色方块被罩住，几个罩子又互换了位置。机器人该掀开哪一个？WoRV-0 把整个过程记成多轮对话。模型每轮用文字记下方块的位置，更新计划，指定夹爪要经过的几个位置，再决定何时请求下一次观察。</p>
+<p>研究团队用 2.6 万条模拟示范训练这个 90 亿参数模型，机器人监督训练阶段消耗 401 个 H200 GPU 小时。它在考查记忆的 RoboMME 上成功率为 93.1%，在会改变物体位置、目标或指令措辞的 LIBERO-PRO 上为 71.5%。两项结果都来自模拟环境。</p>
+<p>研究团队自测 · 12 月 29 日 · <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.47164">WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations</a> · <a target="_blank" rel="noopener" href="https://worv-ai.github.io/worv-0/">任务回放</a></p>
+<h2 id="语音助手如何应对中途改口"><a href="#语音助手如何应对中途改口" class="headerlink" title="语音助手如何应对中途改口"></a>语音助手如何应对中途改口</h2><h3 id="TinyASR-的中文转写包只有-35-5-MiB"><a href="#TinyASR-的中文转写包只有-35-5-MiB" class="headerlink" title="TinyASR 的中文转写包只有 35.5 MiB"></a>TinyASR 的中文转写包只有 35.5 MiB</h3><p>Telegram 把语音识别拆成可按需下载的语言包。录音时，TinyASR 实时更新正在说的句子。录音结束后，它再利用完整上下文修订一遍。项目提供 38 个量化语言包，覆盖 75 种语言及书写变体，单个模型运行时约占 100 MiB 内存。</p>
+<p>在项目组公布的简体中文测试中，TinyASR 在 FLEURS 和 Common Voice 17 上的错误率分别为 10.0% 和 13.1%，比同表的 Apple Speech 高 0.8 和 0.9 个百分点。想听听环境噪声和口音对识别的影响，可以用自己的录音在浏览器里试一遍。</p>
+<p>热榜回访 · 12 月 31 日查阅 · <a target="_blank" rel="noopener" href="https://huggingface.co/TelegramMessenger/TinyASR">TinyASR 模型说明与分语种自测成绩</a> · <a target="_blank" rel="noopener" href="https://dkaraush.github.io/tinyasr/web/">浏览器试用</a></p>
+<h3 id="MiniCPM-o-5-5-在工具运行时继续听用户说话"><a href="#MiniCPM-o-5-5-在工具运行时继续听用户说话" class="headerlink" title="MiniCPM-o 5.5 在工具运行时继续听用户说话"></a>MiniCPM-o 5.5 在工具运行时继续听用户说话</h3><p>用户让助手查一趟车，查询还在跑，又把出发时间改到下午。OpenBMB 把这种中途插话纳入了 MiniCPM-o 5.5 的运行方式。模型把音视频输入、说话、推理和工具调用交错安排在同一条时间线上，前台对话可以更新或取消后台任务。</p>
+<p>据 OpenBMB 的模型说明，优化专家调度、内存管理和量化后，内存占用从 42.4 GiB 降到 7.58 GiB，单帧决策延迟的第 95 百分位从 2.28 秒降到 0.88 秒。团队称这让搭载 M4 的 iPad 能在本地实时对话。至于多久能拿到车次，仍要看后台查询速度。</p>
+<p>官方模型卡，团队自测 · 12 月 31 日查阅 · <a target="_blank" rel="noopener" href="https://huggingface.co/openbmb/MiniCPM-o-5_5">MiniCPM-o 5.5 — See, listen, and speak while thinking and acting</a></p>
+<h3 id="听懂用户改了主意，离及时纠正自己的话还有多远？"><a href="#听懂用户改了主意，离及时纠正自己的话还有多远？" class="headerlink" title="听懂用户改了主意，离及时纠正自己的话还有多远？"></a>听懂用户改了主意，离及时纠正自己的话还有多远？</h3><p>VisualFD 团队从 30 万段真实视频出发，合成了近 60 万段中英文对话。画面在对话中持续变化，双方可能打断对方，也可能说到一半发现自己刚才讲错了。训练样本只允许角色使用当时已经看到和听到的信息。</p>
+<p>作者用这批数据微调了 MiniCPM-o 4.5。在团队自建的 VisualFD-Bench 上，模型跟踪用户意图变化的成绩由 70% 提高到 81%。实时自我纠正的成功率从 8.16% 提高到 15.31%，微调后仍有超过八成的尝试失败。新版 5.5 在这项测试里表现如何，还需要单独验证。</p>
+<p>论文摘要 · 12 月 29 日 · <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.46430">VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout</a></p>
+<h2 id="模型与应用的成本怎么算"><a href="#模型与应用的成本怎么算" class="headerlink" title="模型与应用的成本怎么算"></a>模型与应用的成本怎么算</h2><h3 id="千问修一张图，参考图也要计费"><a href="#千问修一张图，参考图也要计费" class="headerlink" title="千问修一张图，参考图也要计费"></a>千问修一张图，参考图也要计费</h3><p>阿里发布的 Qwen-Image-3.5 把文生图、图生图和多轮编辑放进了同一个模型，支持透明背景和最多 10 张参考图。按 AINews 汇总的报价，1K 输出每张 0.012 美元，输入图片每张 0.008 美元。</p>
+<p>如果每次生成都传入 5 张参考图，再输出 1 张 1K 图片，单次图片费用就是 0.052 美元。其中约 77% 花在输入上。按相同设置跑 1,000 次，图片费用约为 52 美元。这个算例按每次重新计费的公开单价计算。</p>
+<p>厂商发布与编辑报道 · <a target="_blank" rel="noopener" href="https://qwen.ai/blog?id=qwen-image-3.5">Qwen-Image-3.5 正式发布</a> · <a target="_blank" rel="noopener" href="https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/">AINews，12 月 30 日，Qwen Image 3.5 and Qwen Audio 4</a></p>
+<h3 id="MAGI-2-每个-token-激活-270-亿参数，权重文件接近-1-TB"><a href="#MAGI-2-每个-token-激活-270-亿参数，权重文件接近-1-TB" class="headerlink" title="MAGI-2 每个 token 激活 270 亿参数，权重文件接近 1 TB"></a>MAGI-2 每个 token 激活 270 亿参数，权重文件接近 1 TB</h3><p>Sand AI 的 MAGI-2 把视频、音频和文本放在同一条时间轴上生成，最高输出 720p 画面和 44.1 kHz 立体声。模型有 4,820 亿参数，每次处理一个 token 只动用约 270 亿个。部署时，系统还得为其余随时可能被选中的参数安排存储空间。</p>
+<p>仅扩散模型的 BF16 权重就有约 965 GB。官方示例使用 8 张每张约 240 GB 显存的 GPU，单卡峰值约 195 GB。使用 80 GB 级显卡时，项目给出的另一条路径是用 vLLM-Omni 做低精度量化和逐层卸载。</p>
+<p>官方模型卡 · 12 月 31 日查阅 · <a target="_blank" rel="noopener" href="https://huggingface.co/sand-ai/MAGI-2">MAGI-2 模型与运行要求</a> · <a target="_blank" rel="noopener" href="https://recipes.vllm.ai/sand-ai/MAGI-2">vLLM 部署说明</a></p>
+<h2 id="工作现场与用户反馈"><a href="#工作现场与用户反馈" class="headerlink" title="工作现场与用户反馈"></a>工作现场与用户反馈</h2><h3 id="工程师把省下的时间花在了哪些项目上？"><a href="#工程师把省下的时间花在了哪些项目上？" class="headerlink" title="工程师把省下的时间花在了哪些项目上？"></a>工程师把省下的时间花在了哪些项目上？</h3><p>《The Pragmatic Engineer》汇总了约 80 篇工程师投稿。多位作者提到，长期排不上期的框架迁移和旧代码重构终于有人动手了。还有一家过去把内部系统外包的企业，改由一名资深工程师配合 AI 工具承接这部分工作。</p>
+<p>投稿者也提到，团队写了更多需求说明和技术方案。智能体可以帮忙起草，后续执行时又依赖这些文档。愿意投稿的工程师可能更乐于尝试新工具，很难据此推算整个行业节省了多少工时。</p>
+<p>工程师投稿选编 · 12 月 30 日 · <a target="_blank" rel="noopener" href="https://blog.pragmaticengineer.com/how-is-ai-changing-the-way-we-build-software-essays-from-software-engineers/">How is AI changing the way we build software? Essays from software engineers</a></p>
+<h3 id="医院用智能体催款，保险公司也用智能体接电话"><a href="#医院用智能体催款，保险公司也用智能体接电话" class="headerlink" title="医院用智能体催款，保险公司也用智能体接电话"></a>医院用智能体催款，保险公司也用智能体接电话</h3><p>医疗软件公司 Commure 的联合创始人 Dhruv Parthasarathy 在访谈中说，智能体已经负责撰写并提交约 70% 的保险申诉，登录保险公司网站查理赔进度的工作也有约 90% 交给了它们。</p>
+<p>他更愿意把工程资源投在首次提交时就把材料填对。保险公司接电话的一方可能也是智能体，能决定付款的人很少在电话那头。有些保险合同还限制自动拨号。要衡量这套系统为医院带来的收益，还需要知道首轮通过率和实际回款天数。</p>
+<p>企业访谈，受访者自述 · 12 月 30 日 · <a target="_blank" rel="noopener" href="https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/">How AI Agents are Transforming Healthcare — Dhruv Parthasarathy, Commure</a></p>
+<h3 id="Claude-Desktop-已停用的反欺诈测试收集了哪些信息？"><a href="#Claude-Desktop-已停用的反欺诈测试收集了哪些信息？" class="headerlink" title="Claude Desktop 已停用的反欺诈测试收集了哪些信息？"></a>Claude Desktop 已停用的反欺诈测试收集了哪些信息？</h3><p>上期提到开发者对 Anthropic 使用条款的质疑。这次争议落在桌面客户端。Anthropic 称，12 月 15 日至 27 日的反欺诈测试覆盖了不到 10% 的 Free、Pro、Max 和 Ultra 桌面端账号，在工作电脑上登录个人账号也可能被选中。Team、Enterprise、API 账号和终端里的 Claude Code 不在测试范围内。</p>
+<p>按公司披露，测试收集了设备标识、杀毒软件状态以及是否使用 VPN 或代理等信息，未读取聊天、文档或键入内容。公司称测试已关闭，正在删除数据，更新客户端可移除停用的代码。AINews 记录了部分开发者卸载客户端的反应，报道没有提供总体卸载率。</p>
+<p>厂商说明与编辑评论 · <a target="_blank" rel="noopener" href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">Removing a fraud prevention test from Claude</a> · <a target="_blank" rel="noopener" href="https://latent.space/p/ainews-declaude/">AINews，12 月 28 日，#DeClaude</a></p>
+<h2 id="数据面板"><a href="#数据面板" class="headerlink" title="数据面板"></a>数据面板</h2><p>本期对比北京时间 12 月 28 日和 31 日的两次采集。两次滚动七天榜单有四天重叠，增幅不能直接当作整周环比。各节可展开查看明细。</p>
+<h3 id="模型调用量"><a href="#模型调用量" class="headerlink" title="模型调用量"></a>模型调用量</h3><p><img src="/images/ai-frontier-2026-12-31-tokens.svg" alt="OpenRouter 周榜前十的用量和较上期增减，单位为万亿 token"></p>
+<p>前十合计从 205.6 万亿增至 219.7 万亿 token，增加 6.9%。Hy4.1 flash 从 13.9 万亿增至 24.9 万亿，贡献了前十净增量的约 78%。MiniMax M4 新进第九，Nemotron 3.5 Super VL 免费版跌出前十。</p>
+<p><img src="/images/ai-frontier-2026-12-31-tokens-share.svg" alt="Hy4.1 flash 在 12 月 24 日至 30 日的逐日用量，28 日为七天最高点"></p>
+<p><strong>周榜为什么涨得这么快？</strong> 逐日记录里，Hy4.1 flash 的上一窗口只有 4 天出现用量。这次移出窗口的三天用量全为零，新进入的三天合计约 11 万亿 token。即使日用量从 28 日的 4.31 万亿降至 30 日的 3.31 万亿，七天总量仍然会涨。</p>
+<details>
+<summary>展开看爬升榜的增速与实际用量</summary>
+
+<p><img src="/images/ai-frontier-2026-12-31-breakouts.svg" alt="OpenRouter 爬升榜八个模型分别按七天增幅和实际用量对照"></p>
+</details>
+
+<h3 id="下载与热度"><a href="#下载与热度" class="headerlink" title="下载与热度"></a>下载与热度</h3><p><img src="/images/ai-frontier-2026-12-31-trending.svg" alt="Hugging Face 热度榜前八，TinyASR 从第七升至第一"></p>
+<p>TinyASR 的热度分从 529 升到 2,753，单个项目增加了 2,224 分，超过前 50 名合计增加的 1,724.5 分。把它从两期榜单都拿掉，其余 49 个席位的合计分数反而下降了 4.0%。两期有 14 个席位换了项目。</p>
+<details>
+<summary>展开看累计点赞、近 30 天下载榜和模型类型</summary>
+
+<p><img src="/images/ai-frontier-2026-12-31-heat-vs-likes.svg" alt="短期热度与累计点赞并排对比"></p>
+<p><img src="/images/ai-frontier-2026-12-31-downloads.svg" alt="近 30 天下载前十名与上期变化，单位为百万次"></p>
+<p><img src="/images/ai-frontier-2026-12-31-downloads-mix.svg" alt="下载前五十名按主任务分类，文本生成模型占一成"></p>
+</details>
+
+<h3 id="论文反馈"><a href="#论文反馈" class="headerlink" title="论文反馈"></a>论文反馈</h3><p><img src="/images/ai-frontier-2026-12-31-papers.svg" alt="Daily Papers 前十篇论文，WoRV-0 获 92 票，OmniALE 获 60 票"></p>
+<p>这次的 50 篇论文与上次完全不同。当前榜单共 660 票，前五篇拿走 295 票，约占 45%。每篇论文积累投票的时间各异，这个排序更适合用来选读。</p>
+<details>
+<summary>展开看 50 篇论文的得票分布</summary>
+
+<p><img src="/images/ai-frontier-2026-12-31-papers-dist.svg" alt="50 篇论文中有 32 篇不足 10 票"></p>
+</details>
+
+<h3 id="资本流动"><a href="#资本流动" class="headerlink" title="资本流动"></a>资本流动</h3><p><img src="/images/ai-frontier-2026-12-31-funding.svg" alt="Epoch AI 跟踪样本过去八个季度已披露的股权融资额，Anthropic 新股发行占本季度的 74.8%"></p>
+<p>Epoch AI 的四张公司数据表自上期以来没有变化，样本中最近一笔成交停在 11 月 19 日。按 Anthropic 的<a target="_blank" rel="noopener" href="https://www.anthropic.com/news/ipo-close">发行完成公告</a>，公司首次公开发行约 11.03 亿股新股，每股 83 美元。扣除这笔约 915.8 亿美元的发行，样本内四季度另外两笔已披露的融资合计 309 亿美元。</p>
+<details>
+<summary>展开看融资笔数、估值、记录可信度和两家公司年化收入</summary>
+
+<p><img src="/images/ai-frontier-2026-12-31-funding-count.svg" alt="各季度披露金额的已完成股权融资笔数"></p>
+<p><img src="/images/ai-frontier-2026-12-31-valuation.svg" alt="各公司最近一次已完成股权融资的投后估值或上市估值"></p>
+<p><img src="/images/ai-frontier-2026-12-31-funding-quality.svg" alt="融资原表按状态与可信程度分组"></p>
+<p><img src="/images/ai-frontier-2026-12-31-revenue-anthropic.svg" alt="Anthropic 公司整体年化运行率，最近记录为 10 月底"></p>
+<p><img src="/images/ai-frontier-2026-12-31-revenue-openai.svg" alt="OpenAI 公司整体年化运行率，最近记录为 11 月底"></p>
+</details>
+
+<h3 id="厂商与应用格局"><a href="#厂商与应用格局" class="headerlink" title="厂商与应用格局"></a>厂商与应用格局</h3><p><img src="/images/ai-frontier-2026-12-31-task-spend.svg" alt="OpenRouter 近 30 天各类任务的 token 占比与支出占比"></p>
+<p>软件开发用掉了平台过半的 token，支出占比低了 13.1 个百分点。应用周榜也能看到用量和请求数的差别。pi 与 Claude Code 的用量相差约 3%，前者的请求次数却多约 53%。</p>
+<details>
+<summary>展开看厂商七天份额、年内走势、应用用量和类别</summary>
+
+<p><img src="/images/ai-frontier-2026-12-31-author-share.svg" alt="12 月 24 日至 30 日 OpenRouter 各厂商七天 token 份额"></p>
+<p><img src="/images/ai-frontier-2026-12-31-author-share-trend.svg" alt="DeepSeek、腾讯和 OpenAI 在 51 个完整自然周的份额"></p>
+<p><img src="/images/ai-frontier-2026-12-31-apps.svg" alt="应用周榜前十的 token 量与请求次数"></p>
+<p><img src="/images/ai-frontier-2026-12-31-apps-categories.svg" alt="应用前二十名的类别构成，允许多标签"></p>
+</details>
+
+<h3 id="智能与价格"><a href="#智能与价格" class="headerlink" title="智能与价格"></a>智能与价格</h3><p><img src="/images/ai-frontier-2026-12-31-intelligence-price.svg" alt="104 个配置的智能指数与输入报价，另列 Kimi K3.2 Flash 五个推理档得分"></p>
+<p>Artificial Analysis 智能指数前十名的顺序与上期相同。Kimi K3.2 Flash 新增四个推理档的成绩，连同已有的 Max 档，最高与最低相差 15.78 分。五档每百万 token 输入均为 0.30 美元、输出均为 1.20 美元，算一项任务的总价还得知道各档实际生成了多少 token。</p>
+<details>
+<summary>展开看输入价格分布与模型输出速度</summary>
+
+<p><img src="/images/ai-frontier-2026-12-31-price-dist.svg" alt="196 个有输入报价的模型配置按价格分组"></p>
+<p><img src="/images/ai-frontier-2026-12-31-throughput.svg" alt="OpenRouter 输出速度中位数前十名"></p>
+</details>
+
+<h2 id="待验证问题"><a href="#待验证问题" class="headerlink" title="待验证问题"></a>待验证问题</h2><ul>
+<li>Hy4.1 flash 的下一个完整七天里，日均用量能否维持在 12 月 28 日峰值附近？</li>
+<li>把工程文件缺失、重新渲染失败和内容错误分开计数，哪一项最值得优先修复？</li>
+<li>在同一组任务、同一验收标准下，Kimi K3.2 Flash 哪个推理档每完成一项任务花费最低？</li>
+</ul>
+<h2 id="本期覆盖"><a href="#本期覆盖" class="headerlink" title="本期覆盖"></a>本期覆盖</h2><p>本期共 12 条。5 条来自 arXiv 论文和项目页，3 条回访 Hugging Face 热榜模型，3 条据 AINews 与 Latent Space 的报道和访谈编译，1 条来自 The Pragmatic Engineer 的工程师投稿。Interconnects 的年度回顾与往期选题重合。The Batch、Import AI 和 SemiAnalysis 自上期采集以来没有新文章。</p>
+<h2 id="口径与来源"><a href="#口径与来源" class="headerlink" title="口径与来源"></a>口径与来源</h2><ul>
+<li>模型前十采用 OpenRouter 公开周榜。逐日用量和厂商七天份额采用 Discovery 统计，最近完整日为 12 月 30 日。两个接口的七天总量略有差异，各图沿用对应来源的读数。年度趋势取截至 12 月 27 日的 51 个完整自然周。所有用量仅覆盖该平台。<a target="_blank" rel="noopener" href="https://openrouter.ai/rankings.md">周榜</a> · <a target="_blank" rel="noopener" href="https://openrouter.ai/api/frontend/v1/public/stats/rankings/discovery">逐日数据</a> · <a target="_blank" rel="noopener" href="https://openrouter.ai/api/frontend/v1/public/stats/rankings/author-market-share">厂商份额</a> · <a target="_blank" rel="noopener" href="https://openrouter.ai/api/frontend/v1/public/stats/rankings/task-spend">任务支出</a> · <a target="_blank" rel="noopener" href="https://openrouter.ai/apps">应用榜</a></li>
+<li>Hugging Face 的下载量按近 30 天统计，热度分反映短期关注，论文投票记录读者推荐。公开接口缺少负向投票，无法据此计算好评率。<a target="_blank" rel="noopener" href="https://huggingface.co/models?sort=downloads">下载榜</a> · <a target="_blank" rel="noopener" href="https://huggingface.co/models?sort=trending">热度榜</a> · <a target="_blank" rel="noopener" href="https://huggingface.co/papers">论文</a></li>
+<li>智能指数、价格按模型配置统计，同一模型的推理档分别计入。共 321 个配置，106 个有分数，196 个有输入报价，104 个两项齐全。输出速度取 OpenRouter 吞吐量中位数。<a target="_blank" rel="noopener" href="https://artificialanalysis.ai/leaderboards/models">Artificial Analysis</a> · <a target="_blank" rel="noopener" href="https://openrouter.ai/api/frontend/v1/public/stats/rankings/performance">吞吐量</a></li>
+<li>融资图按成交日期统计，纳入 Epoch AI 标为 Closed 且置信度为 Confident 或 Likely 的一级融资，混合轮只取股权部分。金额图和笔数图均要求披露正额。年化运行率（annualized run rate）按当时收入速度外推一年，实际全年收入需另查财报。<a target="_blank" rel="noopener" href="https://epoch.ai/data">Epoch AI 数据集</a> · <a target="_blank" rel="noopener" href="https://epoch.ai/data/ai_companies_funding_rounds.csv">融资明细</a></li>
+</ul>
+<p>本文由 AI 辅助编译并根据公开数据生成图表。厂商自测、研究结果与受访者判断均随文注明来源。</p>
+
+  </div>
+</article>
+
+
+  <nav id="post-nav">
+    <span class="post-nav-prev">
+      
+    </span>
+    <span class="post-nav-next">
+      
+        <a href="/2026/12/28/2026-12-28-AI%E5%89%8D%E6%B2%BF%E5%91%A8%E6%8A%A5%E7%B2%BE%E7%BC%96/">AI 前沿周报精编｜2026-12-28</a><span class="post-nav-label">/..</span>
+      
+    </span>
+  </nav>
+
+
+
+
+<section id="comments" class="term-comments">
+  <div class="term-line">
+    <span class="term-prompt">$</span>
+    <span class="term-cmd">tail</span>
+    <span class="term-arg">-f</span>
+    <span class="term-arg">guestbook.log</span>
+  </div>
+  <div class="term-out">
+    <div class="giscus"></div>
+    <noscript>Please enable JavaScript to view the comments.</noscript>
+  </div>
+</section>
+
+<script>
+  (function () {
+    var s = document.currentScript;
+    var light = document.documentElement.getAttribute('data-theme') === 'light';
+    var base = 'https://li-mingshuang.github.io/css';
+    var g = document.createElement('script');
+    g.src = 'https://giscus.app/client.js';
+    g.crossOrigin = 'anonymous';
+    g.async = true;
+    // 属性名必须写完整的连字符形式：setAttribute 会把名字小写化，
+    // 拼 'data-' + 'repoId' 得到的是 data-repoid，而 giscus 读的是
+    // dataset.repoId（对应 data-repo-id），结果 repoId / categoryId /
+    // reactionsEnabled / emitMetadata / inputPosition 全部读不到。
+    [['data-repo', 'Li-Mingshuang/li-mingshuang.github.io'],
+     ['data-repo-id', 'R_kgDOH4oYTA'],
+     ['data-category', 'General'],
+     ['data-category-id', 'DIC_kwDOH4oYTM4DN-oV'],
+     ['data-mapping', 'og:title'],
+     ['data-term', ''],
+     ['data-strict', '0'],
+     ['data-reactions-enabled', '1'],
+     ['data-emit-metadata', '0'],
+     ['data-input-position', 'top'],
+     ['data-theme', base + (light ? '/giscus-theme-light.css' : '/giscus-theme.css')],
+     ['data-lang', 'zh-CN'],
+     ['data-loading', 'lazy']
+    ].forEach(function (pair) { g.setAttribute(pair[0], pair[1]); });
+    s.parentNode.insertBefore(g, s);
+  })();
+</script>
+
+
+        <footer id="footer">
+  <div class="term-line term-foot">
+    <span class="term-prompt">$</span>
+    <span class="term-cmd">echo</span>
+    <span class="term-arg">"</span><span class="term-str">Copyright &copy;
+    
+    
+    2022-2026
+    Li Mingshuang</span><span class="term-arg">"</span>
+  </div>
+</footer>
+
+    </div>
+    <!-- styles -->
+
+
+
+  <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" onload="this.onload=null;this.rel='stylesheet'"/>
+
+
+    <!-- jquery -->
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" crossorigin="anonymous"></script>
+
+
+
+
+<!-- clipboard -->
+
+  
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.7/clipboard.min.js" crossorigin="anonymous"></script>
+  
+  <script type="text/javascript">
+  $(function() {
+    // copy-btn HTML
+    var btn = "<span class=\"btn-copy tooltipped tooltipped-sw\" aria-label=\"Copy to clipboard!\">";
+    btn += '<i class="fa-regular fa-clone"></i>';
+    btn += '</span>';
+    // mount it!
+    $(".highlight table").before(btn);
+    var clip = new ClipboardJS('.btn-copy', {
+      text: function(trigger) {
+        return Array.from(trigger.nextElementSibling.querySelectorAll('.code')).reduce((str,it)=>str+it.innerText+'\n','')
+      }
+    });
+    clip.on('success', function(e) {
+      e.trigger.setAttribute('aria-label', "Copied!");
+      e.clearSelection();
+    })
+  })
+  </script>
+
+
+<script src="/js/main.js"></script>
+
+
+<script src="/js/theme-toggle.js"></script>
+
+
+<script src="/js/font-toggle.js"></script>
+
+
+<script src="/js/logo-pixels.js"></script>
+
+
+<script src="/js/logo-fracture.js"></script>
+
+
+
+
+
+  
+<script src="/js/post-toc.js"></script>
+
+
+
+
+  
+<script src="/js/giscus-theme.js"></script>
+
+
+<!-- search -->
+
+<!-- Baidu Analytics -->
+
+<!-- Cloudflare Analytics -->
+
+<!-- Disqus Comments -->
+
+<!-- utterances Comments -->
+
+
+</body>
+</html>

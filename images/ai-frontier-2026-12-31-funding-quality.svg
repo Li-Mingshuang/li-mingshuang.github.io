@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 640 269" role="img" aria-labelledby="label desc" style="font-family:system-ui,-apple-system,sans-serif;color:#173831;font-variant-numeric:tabular-nums">
+<title id="label">Epoch AI 融资表的 60 条记录如何分类？</title><desc id="desc">单位为记录条数  ·  含估值更新与二级交易  ·  英文标注为数据源置信等级</desc>
+<rect x="0.0" y="0.0" width="640.00" height="269" rx="0" fill="#f9fbfa"/>
+<text x="18.0" y="31.0" font-size="21" fill="currentColor" font-weight="700" text-anchor="start">Epoch AI 融资表的 60 条记录如何分类？</text>
+<text x="18.0" y="56.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="start">单位为记录条数  ·  含估值更新与二级交易  ·  英文标注为数据源置信等级</text>
+<text x="18.0" y="88.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">已完成 · Confident</text>
+<rect x="210.0" y="75.0" width="302.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="210.0" y="75.0" width="302.00" height="13" rx="3" fill="var(--viz-series-5, #b74265)"/>
+<text x="589.0" y="88.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">28</text>
+<text x="18.0" y="120.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">已完成 · Likely</text>
+<rect x="210.0" y="107.0" width="302.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="210.0" y="107.0" width="291.21" height="13" rx="3" fill="var(--viz-series-5, #b74265)"/>
+<text x="589.0" y="120.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">27</text>
+<text x="18.0" y="152.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">已完成 · Uncertain</text>
+<rect x="210.0" y="139.0" width="302.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="210.0" y="139.0" width="21.57" height="13" rx="3" fill="var(--viz-series-5, #b74265)"/>
+<text x="589.0" y="152.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">2</text>
+<text x="18.0" y="184.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">洽谈中 · Confident</text>
+<rect x="210.0" y="171.0" width="302.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="210.0" y="171.0" width="10.79" height="13" rx="3" fill="var(--viz-series-5, #b74265)"/>
+<text x="589.0" y="184.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">1</text>
+<text x="18.0" y="216.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">洽谈中 · Uncertain</text>
+<rect x="210.0" y="203.0" width="302.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="210.0" y="203.0" width="10.79" height="13" rx="3" fill="var(--viz-series-5, #b74265)"/>
+<text x="589.0" y="216.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">1</text>
+<text x="18.0" y="248.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">已取消 · Likely</text>
+<rect x="210.0" y="235.0" width="302.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="210.0" y="235.0" width="10.79" height="13" rx="3" fill="var(--viz-series-5, #b74265)"/>
+<text x="589.0" y="248.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">1</text>
+</svg>

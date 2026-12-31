@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 640 397" role="img" aria-labelledby="label desc" style="font-family:system-ui,-apple-system,sans-serif;color:#173831;font-variant-numeric:tabular-nums">
+<title id="label">OpenRouter 模型输出速度前十</title><desc id="desc">各模型吞吐量中位数  ·  单位为 token / 秒</desc>
+<rect x="0.0" y="0.0" width="640.00" height="397" rx="0" fill="#f9fbfa"/>
+<text x="18.0" y="31.0" font-size="21" fill="currentColor" font-weight="700" text-anchor="start">OpenRouter 模型输出速度前十</text>
+<text x="18.0" y="56.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="start">各模型吞吐量中位数  ·  单位为 token / 秒</text>
+<text x="18.0" y="88.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">gpt-oss-120b</text>
+<rect x="246.0" y="75.0" width="266.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="246.0" y="75.0" width="266.00" height="13" rx="3" fill="var(--viz-series-6, #137895)"/>
+<text x="589.0" y="88.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">862</text>
+<text x="18.0" y="120.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">Qwen3.8 27B</text>
+<rect x="246.0" y="107.0" width="266.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="246.0" y="107.0" width="218.17" height="13" rx="3" fill="var(--viz-series-6, #137895)"/>
+<text x="589.0" y="120.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">707</text>
+<text x="18.0" y="152.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">DeepSeek V4.1 Flash 1214</text>
+<rect x="246.0" y="139.0" width="266.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="246.0" y="139.0" width="201.97" height="13" rx="3" fill="var(--viz-series-6, #137895)"/>
+<text x="589.0" y="152.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">654.5</text>
+<text x="18.0" y="184.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">Inkling 2 Small</text>
+<rect x="246.0" y="171.0" width="266.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="246.0" y="171.0" width="201.20" height="13" rx="3" fill="var(--viz-series-6, #137895)"/>
+<text x="589.0" y="184.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">652</text>
+<text x="18.0" y="216.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">gpt-oss-safeguard-20b</text>
+<rect x="246.0" y="203.0" width="266.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="246.0" y="203.0" width="199.65" height="13" rx="3" fill="var(--viz-series-6, #137895)"/>
+<text x="589.0" y="216.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">647</text>
+<text x="18.0" y="248.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">DeepSeek V4.1 Flash 1017</text>
+<rect x="246.0" y="235.0" width="266.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="246.0" y="235.0" width="181.76" height="13" rx="3" fill="var(--viz-series-6, #137895)"/>
+<text x="589.0" y="248.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">589</text>
+<text x="18.0" y="280.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">gpt-oss-20b</text>
+<rect x="246.0" y="267.0" width="266.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="246.0" y="267.0" width="178.67" height="13" rx="3" fill="var(--viz-series-6, #137895)"/>
+<text x="589.0" y="280.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">579</text>
+<text x="18.0" y="312.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">Nemotron 3.5 Lightning</text>
+<rect x="246.0" y="299.0" width="266.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="246.0" y="299.0" width="142.26" height="13" rx="3" fill="var(--viz-series-6, #137895)"/>
+<text x="589.0" y="312.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">461</text>
+<text x="18.0" y="344.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">DeepSeek V4.1 Flash</text>
+<rect x="246.0" y="331.0" width="266.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="246.0" y="331.0" width="109.86" height="13" rx="3" fill="var(--viz-series-6, #137895)"/>
+<text x="589.0" y="344.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">356</text>
+<text x="18.0" y="376.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">Gemini 2.5 Flash Lite</text>
+<rect x="246.0" y="363.0" width="266.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="246.0" y="363.0" width="102.30" height="13" rx="3" fill="var(--viz-series-6, #137895)"/>
+<text x="589.0" y="376.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">331.5</text>
+</svg>

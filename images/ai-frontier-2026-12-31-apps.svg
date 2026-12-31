@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 640 416" role="img" aria-labelledby="label desc" style="font-family:system-ui,-apple-system,sans-serif;color:#173831;font-variant-numeric:tabular-nums">
+<title id="label">用量相近的应用，请求次数相差多少？</title><desc id="desc">OpenRouter 应用周榜前十  ·  按 token 量排序</desc>
+<rect x="0.0" y="0.0" width="640.00" height="416" rx="0" fill="#f9fbfa"/>
+<text x="18.0" y="31.0" font-size="21" fill="currentColor" font-weight="700" text-anchor="start">用量相近的应用，请求次数相差多少？</text>
+<text x="18.0" y="56.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="start">OpenRouter 应用周榜前十  ·  按 token 量排序</text>
+<text x="215.0" y="87.0" font-size="15" fill="#50655e" font-weight="650" text-anchor="start">万亿 token</text>
+<text x="425.0" y="87.0" font-size="15" fill="#50655e" font-weight="650" text-anchor="start">百万次请求</text>
+<text x="18.0" y="115.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">Hermes Agent</text>
+<rect x="215.0" y="103.0" width="122.00" height="12" rx="3" fill="var(--viz-series-1, #3366b9)"/>
+<text x="407.0" y="115.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">15.04</text>
+<rect x="425.0" y="103.0" width="122.00" height="12" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="617.0" y="115.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">132.1</text>
+<text x="18.0" y="146.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">pi</text>
+<rect x="215.0" y="134.0" width="101.43" height="12" rx="3" fill="var(--viz-series-1, #3366b9)"/>
+<text x="407.0" y="146.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">12.51</text>
+<rect x="425.0" y="134.0" width="111.71" height="12" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="617.0" y="146.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">120.9</text>
+<text x="18.0" y="177.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">Claude Code</text>
+<rect x="215.0" y="165.0" width="98.21" height="12" rx="3" fill="var(--viz-series-1, #3366b9)"/>
+<text x="407.0" y="177.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">12.11</text>
+<rect x="425.0" y="165.0" width="73.08" height="12" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="617.0" y="177.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">79.1</text>
+<text x="18.0" y="208.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">Kilo Code</text>
+<rect x="215.0" y="196.0" width="45.63" height="12" rx="3" fill="var(--viz-series-1, #3366b9)"/>
+<text x="407.0" y="208.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">5.63</text>
+<rect x="425.0" y="196.0" width="58.03" height="12" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="617.0" y="208.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">62.8</text>
+<text x="18.0" y="239.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">Codex</text>
+<rect x="215.0" y="227.0" width="38.10" height="12" rx="3" fill="var(--viz-series-1, #3366b9)"/>
+<text x="407.0" y="239.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">4.70</text>
+<rect x="425.0" y="227.0" width="57.02" height="12" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="617.0" y="239.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">61.7</text>
+<text x="18.0" y="270.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">Strix</text>
+<rect x="215.0" y="258.0" width="34.26" height="12" rx="3" fill="var(--viz-series-1, #3366b9)"/>
+<text x="407.0" y="270.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">4.22</text>
+<rect x="425.0" y="258.0" width="31.23" height="12" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="617.0" y="270.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">33.8</text>
+<text x="18.0" y="301.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">DeepSeek Harness</text>
+<rect x="215.0" y="289.0" width="27.32" height="12" rx="3" fill="var(--viz-series-1, #3366b9)"/>
+<text x="407.0" y="301.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">3.37</text>
+<rect x="425.0" y="289.0" width="15.37" height="12" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="617.0" y="301.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">16.6</text>
+<text x="18.0" y="332.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">omp</text>
+<rect x="215.0" y="320.0" width="20.20" height="12" rx="3" fill="var(--viz-series-1, #3366b9)"/>
+<text x="407.0" y="332.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">2.49</text>
+<rect x="425.0" y="320.0" width="22.20" height="12" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="617.0" y="332.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">24.0</text>
+<text x="18.0" y="363.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">OpenClaw</text>
+<rect x="215.0" y="351.0" width="15.66" height="12" rx="3" fill="var(--viz-series-1, #3366b9)"/>
+<text x="407.0" y="363.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">1.93</text>
+<rect x="425.0" y="351.0" width="18.99" height="12" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="617.0" y="363.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">20.6</text>
+<text x="18.0" y="394.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">ISEKAI ZERO</text>
+<rect x="215.0" y="382.0" width="8.81" height="12" rx="3" fill="var(--viz-series-1, #3366b9)"/>
+<text x="407.0" y="394.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">1.09</text>
+<rect x="425.0" y="382.0" width="11.51" height="12" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="617.0" y="394.0" font-size="16" fill="currentColor" font-weight="600" text-anchor="end">12.5</text>
+</svg>

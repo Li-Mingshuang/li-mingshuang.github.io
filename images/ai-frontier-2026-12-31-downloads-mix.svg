@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 640 429" role="img" aria-labelledby="label desc" style="font-family:system-ui,-apple-system,sans-serif;color:#173831;font-variant-numeric:tabular-nums">
+<title id="label">下载榜前 50 中，5 个模型标注为文本生成</title><desc id="desc">按 Hugging Face 主任务标签计数  ·  末列为模型数量占比</desc>
+<rect x="0.0" y="0.0" width="640.00" height="429" rx="0" fill="#f9fbfa"/>
+<text x="18.0" y="31.0" font-size="21" fill="currentColor" font-weight="700" text-anchor="start">下载榜前 50 中，5 个模型标注为文本生成</text>
+<text x="18.0" y="56.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="start">按 Hugging Face 主任务标签计数  ·  末列为模型数量占比</text>
+<text x="18.0" y="88.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">图文转文本</text>
+<rect x="180.0" y="75.0" width="290.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="180.0" y="75.0" width="290.00" height="13" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="547.0" y="88.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">9</text>
+<text x="622.0" y="88.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="end">18%</text>
+<text x="18.0" y="120.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">句子相似度</text>
+<rect x="180.0" y="107.0" width="290.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="180.0" y="107.0" width="257.78" height="13" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="547.0" y="120.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">8</text>
+<text x="622.0" y="120.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="end">16%</text>
+<text x="18.0" y="152.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">未标注</text>
+<rect x="180.0" y="139.0" width="290.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="180.0" y="139.0" width="161.11" height="13" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="547.0" y="152.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">5</text>
+<text x="622.0" y="152.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="end">10%</text>
+<text x="18.0" y="184.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">文本生成</text>
+<rect x="180.0" y="171.0" width="290.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="180.0" y="171.0" width="161.11" height="13" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="547.0" y="184.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">5</text>
+<text x="622.0" y="184.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="end">10%</text>
+<text x="18.0" y="216.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">特征提取</text>
+<rect x="180.0" y="203.0" width="290.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="180.0" y="203.0" width="128.89" height="13" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="547.0" y="216.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">4</text>
+<text x="622.0" y="216.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="end">8%</text>
+<text x="18.0" y="248.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">自动语音识别</text>
+<rect x="180.0" y="235.0" width="290.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="180.0" y="235.0" width="96.67" height="13" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="547.0" y="248.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">3</text>
+<text x="622.0" y="248.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="end">6%</text>
+<text x="18.0" y="280.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">掩码填词</text>
+<rect x="180.0" y="267.0" width="290.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="180.0" y="267.0" width="96.67" height="13" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="547.0" y="280.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">3</text>
+<text x="622.0" y="280.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="end">6%</text>
+<text x="18.0" y="312.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">时间序列预测</text>
+<rect x="180.0" y="299.0" width="290.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="180.0" y="299.0" width="64.44" height="13" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="547.0" y="312.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">2</text>
+<text x="622.0" y="312.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="end">4%</text>
+<text x="18.0" y="344.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">文本转语音</text>
+<rect x="180.0" y="331.0" width="290.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="180.0" y="331.0" width="64.44" height="13" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="547.0" y="344.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">2</text>
+<text x="622.0" y="344.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="end">4%</text>
+<text x="18.0" y="376.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">文本转图像</text>
+<rect x="180.0" y="363.0" width="290.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="180.0" y="363.0" width="64.44" height="13" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="547.0" y="376.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">2</text>
+<text x="622.0" y="376.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="end">4%</text>
+<text x="18.0" y="408.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">其余类型合计</text>
+<rect x="180.0" y="395.0" width="290.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="180.0" y="395.0" width="225.56" height="13" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="547.0" y="408.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">7</text>
+<text x="622.0" y="408.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="end">14%</text>
+</svg>

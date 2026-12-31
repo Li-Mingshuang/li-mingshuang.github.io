@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 640 392" role="img" aria-labelledby="label desc" style="font-family:system-ui,-apple-system,sans-serif;color:#173831;font-variant-numeric:tabular-nums">
+<title id="label">四季度已披露股权融资额为 1,224.8 亿美元</title><desc id="desc">Epoch AI 跟踪样本  ·  单位为亿美元  ·  含 IPO 发行新股  ·  最近成交日 11/19</desc>
+<rect x="0.0" y="0.0" width="640.00" height="392" rx="0" fill="#f9fbfa"/>
+<text x="18.0" y="31.0" font-size="21" fill="currentColor" font-weight="700" text-anchor="start">四季度已披露股权融资额为 1,224.8 亿美元</text>
+<text x="18.0" y="56.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="start">Epoch AI 跟踪样本  ·  单位为亿美元  ·  含 IPO 发行新股  ·  最近成交日 11/19</text>
+<path d="M18.0 237.0 L622.0 237.0" stroke="#dae4df"/>
+<rect x="33.1" y="225.8" width="45.30" height="11.212817266879371" rx="3" fill="var(--viz-series-5, #b74265)"/>
+<text x="55.8" y="214.8" font-size="16" fill="currentColor" font-weight="620" text-anchor="middle">145.0</text>
+<text x="55.8" y="262.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="middle">25Q1</text>
+<rect x="108.6" y="233.1" width="45.30" height="3.8664887127170244" rx="3" fill="var(--viz-series-5, #b74265)"/>
+<text x="131.2" y="222.1" font-size="16" fill="currentColor" font-weight="620" text-anchor="middle">50.0</text>
+<text x="131.2" y="262.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="middle">25Q2</text>
+<rect x="184.1" y="219.0" width="45.30" height="18.010104423835898" rx="3" fill="var(--viz-series-5, #b74265)"/>
+<text x="206.8" y="208.0" font-size="16" fill="currentColor" font-weight="620" text-anchor="middle">232.9</text>
+<text x="206.8" y="262.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="middle">25Q3</text>
+<rect x="259.6" y="219.2" width="45.30" height="17.78584807849831" rx="3" fill="var(--viz-series-5, #b74265)"/>
+<text x="282.2" y="208.2" font-size="16" fill="currentColor" font-weight="620" text-anchor="middle">230.0</text>
+<text x="282.2" y="262.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="middle">25Q4</text>
+<rect x="335.1" y="102.0" width="45.30" height="135.0" rx="3" fill="var(--viz-series-5, #b74265)"/>
+<text x="357.8" y="91.0" font-size="16" fill="currentColor" font-weight="620" text-anchor="middle">1,745.8</text>
+<text x="357.8" y="262.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="middle">26Q1</text>
+<rect x="410.6" y="167.8" width="45.30" height="69.21014795763475" rx="3" fill="var(--viz-series-5, #b74265)"/>
+<text x="433.2" y="156.8" font-size="16" fill="currentColor" font-weight="620" text-anchor="middle">895.0</text>
+<text x="433.2" y="262.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="middle">26Q2</text>
+<rect x="486.1" y="231.6" width="45.30" height="5.382152288102098" rx="3" fill="var(--viz-series-5, #b74265)"/>
+<text x="508.8" y="220.6" font-size="16" fill="currentColor" font-weight="620" text-anchor="middle">69.6</text>
+<text x="508.8" y="262.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="middle">26Q3</text>
+<rect x="561.6" y="142.3" width="45.30" height="94.71208648086517" rx="3" fill="var(--viz-series-5, #b74265)"/>
+<text x="584.2" y="131.3" font-size="16" fill="currentColor" font-weight="620" text-anchor="middle">1,224.8</text>
+<text x="584.2" y="262.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="middle">26Q4</text>
+<path d="M18.0 282.0 L622.0 282.0" stroke="#dae4df"/>
+<text x="18.0" y="311.0" font-size="18" fill="currentColor" font-weight="650" text-anchor="start">2026 年第四季度已披露金额构成</text>
+<rect x="18.0" y="326.0" width="451.62" height="18" rx="3" fill="var(--viz-series-5, #b74265)"/>
+<rect x="471.6" y="326.0" width="150.38" height="18" rx="3" fill="var(--viz-series-6, #137895)"/>
+<text x="18.0" y="370.0" font-size="16" fill="var(--viz-series-5, #b74265)" font-weight="650" text-anchor="start">Anthropic 首次公开发行新股  74.8%</text>
+<text x="622.0" y="370.0" font-size="16" fill="var(--viz-series-6, #137895)" font-weight="650" text-anchor="end">其余两笔  25.2%</text>
+</svg>

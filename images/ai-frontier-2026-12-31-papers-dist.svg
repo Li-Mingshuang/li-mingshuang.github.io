@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 640 282" role="img" aria-labelledby="label desc" style="font-family:system-ui,-apple-system,sans-serif;color:#173831;font-variant-numeric:tabular-nums">
+<title id="label">50 篇论文中，32 篇获票少于 10 票</title><desc id="desc">横轴为每篇累计票数  ·  柱顶为论文篇数</desc>
+<rect x="0.0" y="0.0" width="640.00" height="282" rx="0" fill="#f9fbfa"/>
+<text x="18.0" y="31.0" font-size="21" fill="currentColor" font-weight="700" text-anchor="start">50 篇论文中，32 篇获票少于 10 票</text>
+<text x="18.0" y="56.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="start">横轴为每篇累计票数  ·  柱顶为论文篇数</text>
+<path d="M18.0 237.0 L622.0 237.0" stroke="#dae4df"/>
+<rect x="42.2" y="217.7" width="72.48" height="19.285714285714285" rx="3" fill="var(--viz-series-4, #6856ba)"/>
+<text x="78.4" y="206.7" font-size="16" fill="currentColor" font-weight="620" text-anchor="middle">4</text>
+<text x="78.4" y="262.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="middle">0</text>
+<rect x="163.0" y="102.0" width="72.48" height="135.0" rx="3" fill="var(--viz-series-4, #6856ba)"/>
+<text x="199.2" y="91.0" font-size="16" fill="currentColor" font-weight="620" text-anchor="middle">28</text>
+<text x="199.2" y="262.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="middle">1–9</text>
+<rect x="283.8" y="179.1" width="72.48" height="57.857142857142854" rx="3" fill="var(--viz-series-4, #6856ba)"/>
+<text x="320.0" y="168.1" font-size="16" fill="currentColor" font-weight="620" text-anchor="middle">12</text>
+<text x="320.0" y="262.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="middle">10–29</text>
+<rect x="404.6" y="208.1" width="72.48" height="28.928571428571427" rx="3" fill="var(--viz-series-4, #6856ba)"/>
+<text x="440.8" y="197.1" font-size="16" fill="currentColor" font-weight="620" text-anchor="middle">6</text>
+<text x="440.8" y="262.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="middle">30–99</text>
+<rect x="525.4" y="237.0" width="72.48" height="0.0" rx="3" fill="var(--viz-series-4, #6856ba)"/>
+<text x="561.6" y="226.0" font-size="16" fill="currentColor" font-weight="620" text-anchor="middle">0</text>
+<text x="561.6" y="262.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="middle">≥100</text>
+</svg>

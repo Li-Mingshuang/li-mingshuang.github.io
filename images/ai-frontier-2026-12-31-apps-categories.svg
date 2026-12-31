@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 640 429" role="img" aria-labelledby="label desc" style="font-family:system-ui,-apple-system,sans-serif;color:#173831;font-variant-numeric:tabular-nums">
+<title id="label">前 20 名应用中有 11 个命令行智能体</title><desc id="desc">OpenRouter  ·  单位为应用个数  ·  同一应用可带多个标签</desc>
+<rect x="0.0" y="0.0" width="640.00" height="429" rx="0" fill="#f9fbfa"/>
+<text x="18.0" y="31.0" font-size="21" fill="currentColor" font-weight="700" text-anchor="start">前 20 名应用中有 11 个命令行智能体</text>
+<text x="18.0" y="56.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="start">OpenRouter  ·  单位为应用个数  ·  同一应用可带多个标签</text>
+<text x="18.0" y="88.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">命令行智能体</text>
+<rect x="205.0" y="75.0" width="307.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="205.0" y="75.0" width="307.00" height="13" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="589.0" y="88.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">11</text>
+<text x="18.0" y="120.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">未标注</text>
+<rect x="205.0" y="107.0" width="307.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="205.0" y="107.0" width="111.64" height="13" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="589.0" y="120.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">4</text>
+<text x="18.0" y="152.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">个人智能体</text>
+<rect x="205.0" y="139.0" width="307.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="205.0" y="139.0" width="83.73" height="13" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="589.0" y="152.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">3</text>
+<text x="18.0" y="184.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">安全</text>
+<rect x="205.0" y="171.0" width="307.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="205.0" y="171.0" width="55.82" height="13" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="589.0" y="184.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">2</text>
+<text x="18.0" y="216.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">开发环境扩展</text>
+<rect x="205.0" y="203.0" width="307.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="205.0" y="203.0" width="27.91" height="13" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="589.0" y="216.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">1</text>
+<text x="18.0" y="248.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">智能体框架</text>
+<rect x="205.0" y="235.0" width="307.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="205.0" y="235.0" width="27.91" height="13" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="589.0" y="248.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">1</text>
+<text x="18.0" y="280.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">游戏</text>
+<rect x="205.0" y="267.0" width="307.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="205.0" y="267.0" width="27.91" height="13" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="589.0" y="280.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">1</text>
+<text x="18.0" y="312.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">编程应用</text>
+<rect x="205.0" y="299.0" width="307.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="205.0" y="299.0" width="27.91" height="13" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="589.0" y="312.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">1</text>
+<text x="18.0" y="344.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">研究</text>
+<rect x="205.0" y="331.0" width="307.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="205.0" y="331.0" width="27.91" height="13" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="589.0" y="344.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">1</text>
+<text x="18.0" y="376.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">角色扮演</text>
+<rect x="205.0" y="363.0" width="307.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="205.0" y="363.0" width="27.91" height="13" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="589.0" y="376.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">1</text>
+<text x="18.0" y="408.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">创意写作</text>
+<rect x="205.0" y="395.0" width="307.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="205.0" y="395.0" width="27.91" height="13" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="589.0" y="408.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">1</text>
+</svg>

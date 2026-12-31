@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 640 330" role="img" aria-labelledby="label desc" style="font-family:system-ui,-apple-system,sans-serif;color:#173831;font-variant-numeric:tabular-nums">
+<title id="label">OpenAI 的收入年化估算</title><desc id="desc">Epoch AI  ·  仅公司整体的年化运行率  ·  十亿美元  ·  各点为记录日期</desc>
+<rect x="0.0" y="0.0" width="640.00" height="330" rx="0" fill="#f9fbfa"/>
+<text x="18.0" y="31.0" font-size="21" fill="currentColor" font-weight="700" text-anchor="start">OpenAI 的收入年化估算</text>
+<text x="18.0" y="56.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="start">Epoch AI  ·  仅公司整体的年化运行率  ·  十亿美元  ·  各点为记录日期</text>
+<path d="M58.0 286.0 L590.0 286.0" stroke="#dae4df"/>
+<text x="50.0" y="291.0" font-size="14" fill="#50655e" font-weight="450" text-anchor="end">0</text>
+<path d="M58.0 242.2 L590.0 242.2" stroke="#dae4df"/>
+<text x="50.0" y="247.2" font-size="14" fill="#50655e" font-weight="450" text-anchor="end">15</text>
+<path d="M58.0 198.5 L590.0 198.5" stroke="#dae4df"/>
+<text x="50.0" y="203.5" font-size="14" fill="#50655e" font-weight="450" text-anchor="end">30</text>
+<path d="M58.0 154.8 L590.0 154.8" stroke="#dae4df"/>
+<text x="50.0" y="159.8" font-size="14" fill="#50655e" font-weight="450" text-anchor="end">45</text>
+<path d="M58.0 111.0 L590.0 111.0" stroke="#dae4df"/>
+<text x="50.0" y="116.0" font-size="14" fill="#50655e" font-weight="450" text-anchor="end">60</text>
+<text x="58.0" y="311.0" font-size="14" fill="#50655e" font-weight="450" text-anchor="middle">23.03.01</text>
+<text x="176.0" y="311.0" font-size="14" fill="#50655e" font-weight="450" text-anchor="middle">23.12.30</text>
+<text x="400.5" y="311.0" font-size="14" fill="#50655e" font-weight="450" text-anchor="middle">25.07.30</text>
+<text x="590.0" y="311.0" font-size="14" fill="#50655e" font-weight="450" text-anchor="middle">26.11.30</text>
+<rect x="22.0" y="77.0" width="16.00" height="6" rx="3" fill="var(--viz-series-2, #bd6418)"/>
+<text x="44.0" y="86.0" font-size="16" fill="currentColor" font-weight="650" text-anchor="start">2026-11-30  ·  50 十亿美元</text>
+<circle cx="58.0" cy="285.4" r="3.5" fill="var(--viz-series-2, #bd6418)"><title>2023-03-01 · 0.2</title></circle>
+<circle cx="128.3" cy="283.1" r="3.5" fill="var(--viz-series-2, #bd6418)"><title>2023-08-29 · 1</title></circle>
+<circle cx="144.6" cy="282.2" r="3.5" fill="var(--viz-series-2, #bd6418)"><title>2023-10-10 · 1.3</title></circle>
+<circle cx="176.0" cy="281.3" r="3.5" fill="var(--viz-series-2, #bd6418)"><title>2023-12-30 · 1.6</title></circle>
+<circle cx="176.4" cy="280.2" r="3.5" fill="var(--viz-series-2, #bd6418)"><title>2023-12-31 · 2</title></circle>
+<circle cx="240.1" cy="276.1" r="3.5" fill="var(--viz-series-2, #bd6418)"><title>2024-06-12 · 3.4</title></circle>
+<circle cx="265.0" cy="275.5" r="3.5" fill="var(--viz-series-2, #bd6418)"><title>2024-08-15 · 3.6</title></circle>
+<circle cx="400.5" cy="251.0" r="3.5" fill="var(--viz-series-2, #bd6418)"><title>2025-07-30 · 12</title></circle>
+<circle cx="455.3" cy="230.6" r="3.5" fill="var(--viz-series-2, #bd6418)"><title>2025-12-18 · 19</title></circle>
+<circle cx="460.3" cy="223.6" r="3.5" fill="var(--viz-series-2, #bd6418)"><title>2025-12-31 · 21.4</title></circle>
+<circle cx="483.2" cy="213.1" r="3.5" fill="var(--viz-series-2, #bd6418)"><title>2026-02-28 · 25</title></circle>
+<circle cx="536.4" cy="198.5" r="3.5" fill="var(--viz-series-2, #bd6418)"><title>2026-07-15 · 30</title></circle>
+<circle cx="566.3" cy="140.2" r="3.5" fill="var(--viz-series-2, #bd6418)"><title>2026-09-30 · 50</title></circle>
+<circle cx="590.0" cy="140.2" r="3.5" fill="var(--viz-series-2, #bd6418)"><title>2026-11-30 · 50</title></circle>
+<path d="M58.0 285.4 L128.3 283.1 L144.6 282.2 L176.0 281.3 L176.4 280.2 L240.1 276.1 L265.0 275.5 L400.5 251.0 L455.3 230.6 L460.3 223.6 L483.2 213.1 L536.4 198.5 L566.3 140.2 L590.0 140.2" stroke="var(--viz-series-2, #bd6418)" fill="none" stroke-width="3" stroke-linejoin="round"/>
+</svg>

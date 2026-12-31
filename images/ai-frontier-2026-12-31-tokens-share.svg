@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 640 282" role="img" aria-labelledby="label desc" style="font-family:system-ui,-apple-system,sans-serif;color:#173831;font-variant-numeric:tabular-nums">
+<title id="label">Hy4.1 flash 在 12 月 28 日达到近七天峰值</title><desc id="desc">OpenRouter Discovery 逐日记录  ·  万亿 token  ·  12 月 24 日至 30 日</desc>
+<rect x="0.0" y="0.0" width="640.00" height="282" rx="0" fill="#f9fbfa"/>
+<text x="18.0" y="31.0" font-size="21" fill="currentColor" font-weight="700" text-anchor="start">Hy4.1 flash 在 12 月 28 日达到近七天峰值</text>
+<text x="18.0" y="56.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="start">OpenRouter Discovery 逐日记录  ·  万亿 token  ·  12 月 24 日至 30 日</text>
+<path d="M18.0 237.0 L622.0 237.0" stroke="#dae4df"/>
+<rect x="35.3" y="162.1" width="51.77" height="74.88842360630309" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="61.1" y="151.1" font-size="16" fill="currentColor" font-weight="620" text-anchor="middle">2.39</text>
+<text x="61.1" y="262.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="middle">12/24</text>
+<rect x="121.5" y="124.3" width="51.77" height="112.7337396808334" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="147.4" y="113.3" font-size="16" fill="currentColor" font-weight="620" text-anchor="middle">3.60</text>
+<text x="147.4" y="262.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="middle">12/25</text>
+<rect x="207.8" y="107.4" width="51.77" height="129.6009655720997" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="233.7" y="96.4" font-size="16" fill="currentColor" font-weight="620" text-anchor="middle">4.14</text>
+<text x="233.7" y="262.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="middle">12/26</text>
+<rect x="294.1" y="103.6" width="51.77" height="133.389612131949" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="320.0" y="92.6" font-size="16" fill="currentColor" font-weight="620" text-anchor="middle">4.26</text>
+<text x="320.0" y="262.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="middle">12/27</text>
+<rect x="380.4" y="102.0" width="51.77" height="135.0" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="406.3" y="91.0" font-size="16" fill="currentColor" font-weight="620" text-anchor="middle">4.31</text>
+<text x="406.3" y="262.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="middle">12/28</text>
+<rect x="466.7" y="131.3" width="51.77" height="105.73038728163746" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="492.6" y="120.3" font-size="16" fill="currentColor" font-weight="620" text-anchor="middle">3.37</text>
+<text x="492.6" y="262.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="middle">12/29</text>
+<rect x="553.0" y="133.2" width="51.77" height="103.83962140724238" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="578.9" y="122.2" font-size="16" fill="currentColor" font-weight="620" text-anchor="middle">3.31</text>
+<text x="578.9" y="262.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="middle">12/30</text>
+</svg>

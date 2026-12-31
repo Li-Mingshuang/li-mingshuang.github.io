@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 640 330" role="img" aria-labelledby="label desc" style="font-family:system-ui,-apple-system,sans-serif;color:#173831;font-variant-numeric:tabular-nums">
+<title id="label">Anthropic 的收入年化估算</title><desc id="desc">Epoch AI  ·  仅公司整体的年化运行率  ·  十亿美元  ·  各点为记录日期</desc>
+<rect x="0.0" y="0.0" width="640.00" height="330" rx="0" fill="#f9fbfa"/>
+<text x="18.0" y="31.0" font-size="21" fill="currentColor" font-weight="700" text-anchor="start">Anthropic 的收入年化估算</text>
+<text x="18.0" y="56.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="start">Epoch AI  ·  仅公司整体的年化运行率  ·  十亿美元  ·  各点为记录日期</text>
+<path d="M58.0 286.0 L590.0 286.0" stroke="#dae4df"/>
+<text x="50.0" y="291.0" font-size="14" fill="#50655e" font-weight="450" text-anchor="end">0</text>
+<path d="M58.0 242.2 L590.0 242.2" stroke="#dae4df"/>
+<text x="50.0" y="247.2" font-size="14" fill="#50655e" font-weight="450" text-anchor="end">25</text>
+<path d="M58.0 198.5 L590.0 198.5" stroke="#dae4df"/>
+<text x="50.0" y="203.5" font-size="14" fill="#50655e" font-weight="450" text-anchor="end">50</text>
+<path d="M58.0 154.8 L590.0 154.8" stroke="#dae4df"/>
+<text x="50.0" y="159.8" font-size="14" fill="#50655e" font-weight="450" text-anchor="end">75</text>
+<path d="M58.0 111.0 L590.0 111.0" stroke="#dae4df"/>
+<text x="50.0" y="116.0" font-size="14" fill="#50655e" font-weight="450" text-anchor="end">100</text>
+<text x="58.0" y="311.0" font-size="14" fill="#50655e" font-weight="450" text-anchor="middle">23.10.01</text>
+<text x="273.9" y="311.0" font-size="14" fill="#50655e" font-weight="450" text-anchor="middle">24.12.31</text>
+<text x="412.8" y="311.0" font-size="14" fill="#50655e" font-weight="450" text-anchor="middle">25.10.21</text>
+<text x="590.0" y="311.0" font-size="14" fill="#50655e" font-weight="450" text-anchor="middle">26.10.31</text>
+<rect x="22.0" y="77.0" width="16.00" height="6" rx="3" fill="var(--viz-series-1, #3366b9)"/>
+<text x="44.0" y="86.0" font-size="16" fill="currentColor" font-weight="650" text-anchor="start">2026-10-31  ·  81 十亿美元</text>
+<circle cx="58.0" cy="285.8" r="3.5" fill="var(--viz-series-1, #3366b9)"><title>2023-10-01 · 0.1</title></circle>
+<circle cx="101.5" cy="285.8" r="3.5" fill="var(--viz-series-1, #3366b9)"><title>2024-01-01 · 0.087</title></circle>
+<circle cx="273.9" cy="284.2" r="3.5" fill="var(--viz-series-1, #3366b9)"><title>2024-12-31 · 1</title></circle>
+<circle cx="302.3" cy="283.6" r="3.5" fill="var(--viz-series-1, #3366b9)"><title>2025-03-01 · 1.4</title></circle>
+<circle cx="316.4" cy="282.5" r="3.5" fill="var(--viz-series-1, #3366b9)"><title>2025-03-31 · 2</title></circle>
+<circle cx="344.8" cy="280.8" r="3.5" fill="var(--viz-series-1, #3366b9)"><title>2025-05-30 · 3</title></circle>
+<circle cx="359.9" cy="279.0" r="3.5" fill="var(--viz-series-1, #3366b9)"><title>2025-07-01 · 4</title></circle>
+<circle cx="412.8" cy="273.8" r="3.5" fill="var(--viz-series-1, #3366b9)"><title>2025-10-21 · 7</title></circle>
+<circle cx="446.4" cy="270.2" r="3.5" fill="var(--viz-series-1, #3366b9)"><title>2025-12-31 · 9</title></circle>
+<circle cx="466.7" cy="261.5" r="3.5" fill="var(--viz-series-1, #3366b9)"><title>2026-02-12 · 14</title></circle>
+<circle cx="475.7" cy="252.8" r="3.5" fill="var(--viz-series-1, #3366b9)"><title>2026-03-03 · 19</title></circle>
+<circle cx="491.7" cy="233.5" r="3.5" fill="var(--viz-series-1, #3366b9)"><title>2026-04-06 · 30</title></circle>
+<circle cx="510.2" cy="203.8" r="3.5" fill="var(--viz-series-1, #3366b9)"><title>2026-05-15 · 47</title></circle>
+<circle cx="546.5" cy="172.2" r="3.5" fill="var(--viz-series-1, #3366b9)"><title>2026-07-31 · 65</title></circle>
+<circle cx="575.4" cy="161.8" r="3.5" fill="var(--viz-series-1, #3366b9)"><title>2026-09-30 · 71</title></circle>
+<circle cx="590.0" cy="144.2" r="3.5" fill="var(--viz-series-1, #3366b9)"><title>2026-10-31 · 81</title></circle>
+<path d="M58.0 285.8 L101.5 285.8 L273.9 284.2 L302.3 283.6 L316.4 282.5 L344.8 280.8 L359.9 279.0 L412.8 273.8 L446.4 270.2 L466.7 261.5 L475.7 252.8 L491.7 233.5 L510.2 203.8 L546.5 172.2 L575.4 161.8 L590.0 144.2" stroke="var(--viz-series-1, #3366b9)" fill="none" stroke-width="3" stroke-linejoin="round"/>
+</svg>

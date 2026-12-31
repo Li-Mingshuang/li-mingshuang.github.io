@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 640 333" role="img" aria-labelledby="label desc" style="font-family:system-ui,-apple-system,sans-serif;color:#173831;font-variant-numeric:tabular-nums">
+<title id="label">TinyASR 从第七升至第一，MiniCPM-o 5.5 排第二</title><desc id="desc">Hugging Face 热度分  ·  末列为 12/28 → 12/31 名次  ·  新进指上期前 50 外</desc>
+<rect x="0.0" y="0.0" width="640.00" height="333" rx="0" fill="#f9fbfa"/>
+<text x="18.0" y="31.0" font-size="21" fill="currentColor" font-weight="700" text-anchor="start">TinyASR 从第七升至第一，MiniCPM-o 5.5 排第二</text>
+<text x="18.0" y="56.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="start">Hugging Face 热度分  ·  末列为 12/28 → 12/31 名次  ·  新进指上期前 50 外</text>
+<text x="18.0" y="88.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">TinyASR</text>
+<rect x="215.0" y="75.0" width="255.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="215.0" y="75.0" width="255.00" height="13" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="547.0" y="88.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">2753</text>
+<text x="622.0" y="88.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="end">7 → 1</text>
+<text x="18.0" y="120.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">MiniCPM-o 5.5</text>
+<rect x="215.0" y="107.0" width="255.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="215.0" y="107.0" width="65.39" height="13" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="547.0" y="120.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">706</text>
+<text x="622.0" y="120.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="end">新进</text>
+<text x="18.0" y="152.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">Neutrino-2</text>
+<rect x="215.0" y="139.0" width="255.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="215.0" y="139.0" width="62.71" height="13" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="547.0" y="152.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">677</text>
+<text x="622.0" y="152.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="end">6 → 3</text>
+<text x="18.0" y="184.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">Qwen4 35B A3B</text>
+<rect x="215.0" y="171.0" width="255.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="215.0" y="171.0" width="53.35" height="13" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="547.0" y="184.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">576</text>
+<text x="622.0" y="184.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="end">4 → 4</text>
+<text x="18.0" y="216.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">Muse Glimmer 1.5 30B</text>
+<rect x="215.0" y="203.0" width="255.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="215.0" y="203.0" width="50.20" height="13" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="547.0" y="216.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">542</text>
+<text x="622.0" y="216.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="end">2 → 5</text>
+<text x="18.0" y="248.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">MAGI-2</text>
+<rect x="215.0" y="235.0" width="255.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="215.0" y="235.0" width="47.52" height="13" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="547.0" y="248.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">513</text>
+<text x="622.0" y="248.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="end">新进</text>
+<text x="18.0" y="280.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">neutts-mini-1</text>
+<rect x="215.0" y="267.0" width="255.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="215.0" y="267.0" width="45.02" height="13" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="547.0" y="280.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">486</text>
+<text x="622.0" y="280.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="end">16 → 7</text>
+<text x="18.0" y="312.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">GLM-5.4</text>
+<rect x="215.0" y="299.0" width="255.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="215.0" y="299.0" width="44.09" height="13" rx="3" fill="var(--viz-series-3, #147657)"/>
+<text x="547.0" y="312.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">476</text>
+<text x="622.0" y="312.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="end">1 → 8</text>
+</svg>

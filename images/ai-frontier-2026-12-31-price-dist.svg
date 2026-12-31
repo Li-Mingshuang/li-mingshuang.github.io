@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 640 282" role="img" aria-labelledby="label desc" style="font-family:system-ui,-apple-system,sans-serif;color:#173831;font-variant-numeric:tabular-nums">
+<title id="label">196 个有报价的配置中，104 个输入价至多 0.5 美元</title><desc id="desc">每百万输入 token 的美元报价  ·  左开右闭区间  ·  柱顶为配置数</desc>
+<rect x="0.0" y="0.0" width="640.00" height="282" rx="0" fill="#f9fbfa"/>
+<text x="18.0" y="31.0" font-size="21" fill="currentColor" font-weight="700" text-anchor="start">196 个有报价的配置中，104 个输入价至多 0.5 美元</text>
+<text x="18.0" y="56.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="start">每百万输入 token 的美元报价  ·  左开右闭区间  ·  柱顶为配置数</text>
+<path d="M18.0 237.0 L622.0 237.0" stroke="#dae4df"/>
+<rect x="42.2" y="222.0" width="72.48" height="15.0" rx="3" fill="var(--viz-series-4, #6856ba)"/>
+<text x="78.4" y="211.0" font-size="16" fill="currentColor" font-weight="620" text-anchor="middle">7</text>
+<text x="78.4" y="262.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="middle">0</text>
+<rect x="163.0" y="149.1" width="72.48" height="87.85714285714286" rx="3" fill="var(--viz-series-4, #6856ba)"/>
+<text x="199.2" y="138.1" font-size="16" fill="currentColor" font-weight="620" text-anchor="middle">41</text>
+<text x="199.2" y="262.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="middle">0–0.1</text>
+<rect x="283.8" y="117.0" width="72.48" height="120.0" rx="3" fill="var(--viz-series-4, #6856ba)"/>
+<text x="320.0" y="106.0" font-size="16" fill="currentColor" font-weight="620" text-anchor="middle">56</text>
+<text x="320.0" y="262.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="middle">0.1–0.5</text>
+<rect x="404.6" y="102.0" width="72.48" height="135.0" rx="3" fill="var(--viz-series-4, #6856ba)"/>
+<text x="440.8" y="91.0" font-size="16" fill="currentColor" font-weight="620" text-anchor="middle">63</text>
+<text x="440.8" y="262.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="middle">0.5–2</text>
+<rect x="525.4" y="174.9" width="72.48" height="62.142857142857146" rx="3" fill="var(--viz-series-4, #6856ba)"/>
+<text x="561.6" y="163.9" font-size="16" fill="currentColor" font-weight="620" text-anchor="middle">29</text>
+<text x="561.6" y="262.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="middle">&gt;2</text>
+</svg>

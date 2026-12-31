@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 640 333" role="img" aria-labelledby="label desc" style="font-family:system-ui,-apple-system,sans-serif;color:#173831;font-variant-numeric:tabular-nums">
+<title id="label">各公司最近一笔有估值的已完成融资</title><desc id="desc">Epoch AI  ·  投后估值或上市估值  ·  十亿美元  ·  日期为对应交易日</desc>
+<rect x="0.0" y="0.0" width="640.00" height="333" rx="0" fill="#f9fbfa"/>
+<text x="18.0" y="31.0" font-size="21" fill="currentColor" font-weight="700" text-anchor="start">各公司最近一笔有估值的已完成融资</text>
+<text x="18.0" y="56.0" font-size="15" fill="#50655e" font-weight="450" text-anchor="start">Epoch AI  ·  投后估值或上市估值  ·  十亿美元  ·  日期为对应交易日</text>
+<text x="18.0" y="88.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">Anthropic  2026-11-19</text>
+<rect x="244.0" y="75.0" width="268.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="244.0" y="75.0" width="268.00" height="13" rx="3" fill="var(--viz-series-1, #3366b9)"/>
+<text x="589.0" y="88.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">1,500.0</text>
+<text x="18.0" y="120.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">OpenAI  2026-11-12</text>
+<rect x="244.0" y="107.0" width="268.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="244.0" y="107.0" width="223.33" height="13" rx="3" fill="var(--viz-series-1, #3366b9)"/>
+<text x="589.0" y="120.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">1,250.0</text>
+<text x="18.0" y="152.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">xAI  2026-01-06</text>
+<rect x="244.0" y="139.0" width="268.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="244.0" y="139.0" width="41.09" height="13" rx="3" fill="var(--viz-series-1, #3366b9)"/>
+<text x="589.0" y="152.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">230.0</text>
+<text x="18.0" y="184.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">DeepSeek  2026-10-22</text>
+<rect x="244.0" y="171.0" width="268.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="244.0" y="171.0" width="16.08" height="13" rx="3" fill="var(--viz-series-1, #3366b9)"/>
+<text x="589.0" y="184.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">90.0</text>
+<text x="18.0" y="216.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">Moonshot AI  2026-10-06</text>
+<rect x="244.0" y="203.0" width="268.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="244.0" y="203.0" width="8.93" height="13" rx="3" fill="var(--viz-series-1, #3366b9)"/>
+<text x="589.0" y="216.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">50.0</text>
+<text x="18.0" y="248.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">Mistral AI  2026-09-15</text>
+<rect x="244.0" y="235.0" width="268.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="244.0" y="235.0" width="4.29" height="13" rx="3" fill="var(--viz-series-1, #3366b9)"/>
+<text x="589.0" y="248.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">24.0</text>
+<text x="18.0" y="280.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">Z.ai (Zhipu)  2026-01-08</text>
+<rect x="244.0" y="267.0" width="268.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="244.0" y="267.0" width="1.18" height="13" rx="3" fill="var(--viz-series-1, #3366b9)"/>
+<text x="589.0" y="280.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">6.6</text>
+<text x="18.0" y="312.0" font-size="16" fill="currentColor" font-weight="450" text-anchor="start">MiniMax  2026-01-08</text>
+<rect x="244.0" y="299.0" width="268.00" height="13" rx="3" fill="#e5ede9"/>
+<rect x="244.0" y="299.0" width="1.16" height="13" rx="3" fill="var(--viz-series-1, #3366b9)"/>
+<text x="589.0" y="312.0" font-size="16" fill="currentColor" font-weight="640" text-anchor="end">6.5</text>
+</svg>
