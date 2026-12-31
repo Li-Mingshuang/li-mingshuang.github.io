@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang=en>
+<head>
+    <!-- so meta -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="HandheldFriendly" content="True">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+    <meta name="description" content="第 01 期 · 2026 年 12 月 25 日至 31 日 · 截至北京时间 17:00 字节跳动的冷启动实验让更多电商视频拿到了首单。发布七天内至少卖出一单的视频占比相对提高了 2.40%，但全部推荐电商视频的人均成交额低了 0.57%。新视频多卖出的那些单，有多少是用户原本就会买的？ColdCast，表 8、图 9 及 §7.3 本周有三个值得带进实验评审的问题。  每次请求实际拿到了多少">
+<meta property="og:type" content="article">
+<meta property="og:title" content="推荐算法前沿周报｜多召回的新商品，挤掉了谁？">
+<meta property="og:url" content="https://li-mingshuang.github.io/2026/12/31/2026-12-31-%E6%8E%A8%E8%8D%90%E7%AE%97%E6%B3%95%E5%89%8D%E6%B2%BF%E5%91%A8%E6%8A%A5/index.html">
+<meta property="og:site_name" content="Li Mingshuang">
+<meta property="og:description" content="第 01 期 · 2026 年 12 月 25 日至 31 日 · 截至北京时间 17:00 字节跳动的冷启动实验让更多电商视频拿到了首单。发布七天内至少卖出一单的视频占比相对提高了 2.40%，但全部推荐电商视频的人均成交额低了 0.57%。新视频多卖出的那些单，有多少是用户原本就会买的？ColdCast，表 8、图 9 及 §7.3 本周有三个值得带进实验评审的问题。  每次请求实际拿到了多少">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://li-mingshuang.github.io/images/og-cover.png">
+<meta property="article:published_time" content="2026-12-31T17:00:00.000Z">
+<meta property="article:modified_time" content="2026-12-31T17:00:00.000Z">
+<meta property="article:author" content="Li Mingshuang">
+<meta property="article:tag" content="周报">
+<meta property="article:tag" content="推荐算法">
+<meta property="article:tag" content="冷启动">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://li-mingshuang.github.io/images/og-cover.png">
+    
+    
+      
+        
+          <link rel="shortcut icon" href="/images/favicon.ico">
+        
+      
+      
+        
+          <link rel="icon" type="image/png" href="/images/favicon-192x192.png" sizes="192x192">
+        
+      
+      
+        
+          <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+        
+      
+    
+    <!-- title -->
+    <title>推荐算法前沿周报｜多召回的新商品，挤掉了谁？</title>
+    <!-- theme: 在首屏绘制前定好明暗，避免闪烁 -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var sys = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+          var theme = saved === 'light' || saved === 'dark' ? saved : sys;
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+        // 字号档位：与主题同样在首屏绘制前定好，避免正文先按 14px 排一遍再跳
+        try {
+          var font = localStorage.getItem('font');
+          document.documentElement.setAttribute('data-font',
+            font === '16' || font === '18' ? font : '14');
+        } catch (e) {
+          document.documentElement.setAttribute('data-font', '14');
+        }
+      })();
+    </script>
+    <!-- async scripts -->
+    <!-- Google Analytics -->
+
+
+    <!-- Umami Analytics -->
+
+
+    <!-- styles -->
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+<link rel="stylesheet" href="/css/design.css">
+
+    <!-- persian styles -->
+    
+    <!-- rss -->
+    
+    
+      <link rel="alternate" href="/atom.xml" title="Li Mingshuang" type="application/atom+xml" />
+    
+	<!-- mathjax -->
+	
+	
+	
+<meta name="generator" content="Hexo 6.3.0"></head>
+
+<body class="max-width mx-auto px3 ltr">
+    <div class="content index py4 ">
+        
+        <header id="header">
+  
+  <div class="term-titlebar">
+    <a class="u-url u-uid term-session" href="/">
+      
+        <canvas id="logo-canvas" class="u-logo" role="img"
+          aria-label="Li Mingshuang logo"></canvas>
+        <noscript>
+          <img id="logo" alt class="u-logo" src="/images/logo.png" />
+        </noscript>
+      
+      <span class="term-host">li-mingshuang@blog</span><span class="term-colon">:</span><span class="term-path">~</span>
+    </a>
+    <button id="theme-toggle" class="term-toggle" type="button"
+      aria-label="Toggle light/dark theme" title="Toggle light/dark theme">
+      <span class="term-toggle-key">theme</span><span class="term-toggle-eq">=</span><span class="term-toggle-val" data-theme-label>dark</span>
+    </button>
+    <button id="font-toggle" class="term-toggle" type="button"
+      aria-label="Cycle text size (14 / 16 / 18px)" title="Cycle text size (14 / 16 / 18px)">
+      <span class="term-toggle-key">font</span><span class="term-toggle-eq">=</span><span class="term-toggle-val" data-font-label>14</span>
+    </button>
+    <span class="term-tty">tty1</span>
+  </div>
+
+  
+  <div id="nav">
+    <span class="term-prompt" aria-hidden="true">$</span>
+    <span class="term-cmd">cd</span>
+    <ul>
+      <li class="icon">
+        <a href="#" aria-label="Menu"><i class="fa-solid fa-bars fa-2x"></i></a>
+      </li>
+      <!--
+     --><li><a href="/">Home</a></li><!--
+   --><!--
+     --><li><a href="/about/">About</a></li><!--
+   --><!--
+     --><li><a href="/archives/">Writing</a></li><!--
+   --><!--
+     --><li><a href="/search/">Search</a></li><!--
+   -->
+    </ul>
+  </div>
+</header>
+
+        
+
+
+
+  
+  
+
+<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+  <header class="term-out">
+    
+    <h1 class="posttitle p-name" itemprop="name headline">
+        推荐算法前沿周报｜多召回的新商品，挤掉了谁？
+    </h1>
+
+
+
+    <div class="meta">
+      <span class="author p-author h-card" itemprop="author" itemscope itemtype="http://schema.org/Person">
+        <span class="p-name" itemprop="name">Li Mingshuang</span>
+      </span>
+      
+    <div class="postdate">
+      
+        <time datetime="2026-12-31T17:00:00.000Z" class="dt-published" itemprop="datePublished">2026-12-31</time>
+        
+        (Updated: <time datetime="2026-12-31T17:00:00.000Z" class="dt-updated" itemprop="dateModified">2026-12-31</time>)
+        
+      
+    </div>
+
+
+      
+
+      
+    <div class="article-tag">
+        <i class="fa-solid fa-tag"></i>
+        <a class="p-category" href="/tags/%E5%86%B7%E5%90%AF%E5%8A%A8/" rel="tag">冷启动</a>, <a class="p-category" href="/tags/%E5%91%A8%E6%8A%A5/" rel="tag">周报</a>, <a class="p-category" href="/tags/%E6%8E%A8%E8%8D%90%E7%AE%97%E6%B3%95/" rel="tag">推荐算法</a>
+    </div>
+
+
+    </div>
+  </header>
+  
+
+  
+  
+  
+    <aside class="post-side">
+      
+      <details class="post-toc" open>
+        <summary class="post-toc-summary">
+          <span class="post-toc-cmd">grep -n</span>
+          <span class="post-toc-count">9</span>
+        </summary>
+        <nav aria-label="Table of contents">
+          <ul class="toc-list">
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#01-新视频多卖了，用户多买了吗？">01 新视频多卖了，用户多买了吗？</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#固定总存储，仍然可能给热门人群更多候选">固定总存储，仍然可能给热门人群更多候选</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#02-没进过候选池，还是进池后被挤掉？">02 没进过候选池，还是进池后被挤掉？</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#03-快手把画像压成四个向量，动态加权值得吗？">03 快手把画像压成四个向量，动态加权值得吗？</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#04-另外六项进展，按问题查阅">04 另外六项进展，按问题查阅</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#语义-ID-命中了，为什么商品还没找对？">语义 ID 命中了，为什么商品还没找对？</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#长序列和模型算力该怎么分？">长序列和模型算力该怎么分？</a></li>
+  <li class="toc-item" data-depth="1"><a class="toc-link" href="#等待时间花在哪里？">等待时间花在哪里？</a></li>
+  <li class="toc-item" data-depth="0"><a class="toc-link" href="#本周建议实验-固定粗排预算，只给新品扩召">本周建议实验 固定粗排预算，只给新品扩召</a></li>
+</ul>
+
+        </nav>
+      </details>
+    </aside>
+  
+  <div class="content e-content term-out" itemprop="articleBody">
+    <p>第 01 期 · 2026 年 12 月 25 日至 31 日 · 截至北京时间 17:00</p>
+<p>字节跳动的冷启动实验让更多电商视频拿到了首单。发布七天内至少卖出一单的视频占比相对提高了 2.40%，但全部推荐电商视频的人均成交额低了 0.57%。新视频多卖出的那些单，有多少是用户原本就会买的？<a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.46318#page=8">ColdCast，表 8、图 9 及 §7.3</a></p>
+<p>本周有三个值得带进实验评审的问题。</p>
+<ul>
+<li><strong>每次请求实际拿到了多少候选？</strong> 字节把每个人群每小时能读到的候选数对齐后，生成模型对双塔的点击人群召回优势缩小了一半以上。</li>
+<li><strong>新增候选把谁挤出了前 120 名？</strong> Steam 上，全部扩召使整体覆盖率上升 4.455 个百分点，已有至少 20 次反馈的新游戏覆盖率反而下降 4.825 个百分点。</li>
+<li><strong>更复杂的画像融合值多少算力？</strong> 快手把长画像压成四个向量。与简单取均值相比，动态加权多拿到 0.8 个百分点的语义 ID 命中率，单卡吞吐下降 3.65%。</li>
+</ul>
+<h2 id="01-新视频多卖了，用户多买了吗？"><a href="#01-新视频多卖了，用户多买了吗？" class="headerlink" title="01　新视频多卖了，用户多买了吗？"></a>01　新视频多卖了，用户多买了吗？</h2><p>ColdCast 把召回方向倒过来。新视频上传后，模型读取视频转写、商品信息和已有互动，分别预测哪些人群可能点击、加购或下单。系统每小时把预测结果倒排成“人群 → 视频”列表。用户刷到推荐页时直接查表，不必等模型逐条生成。团队估计，从视频发布到第一次可被检索约需两小时。<a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.46318">字节跳动，12 月 29 日首发，图 1、§4.3</a></p>
+<p><img src="/images/recsys-frontier-2026-12-31-coldcast.png" alt="ColdCast 线上实验。初始分发人均成交额和支付订单分别变化 +6.25%、+3.77%，全部推荐电商视频分别变化 −0.57%、−0.33%。"></p>
+<p>初始分发的人均成交额提高了 6.25%，其中人均曝光增加 3.53%，每次曝光带来的成交额提高 2.63%。再往下拆，每次曝光的支付订单只增加 0.23%，每单成交额增加 2.39%。这一阶段的效率改善主要来自客单价。<a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.46318#page=8">表 8 及 §7.3</a></p>
+<p>如果一位用户原本会买甲视频里的商品，现在改买乙视频里的商品，乙就能拿到首单，用户却没有多买一单。线上结果与这种情形相符，但论文没有追踪每一笔替代交易，也没有给出线上置信区间。<strong>现有证据支持继续考察新视频的销售机会，还不足以认定整体成交额显著下降。</strong></p>
+<p>实验持续 20 天，两组各占 10% 流量。用户和创作者分别随机分组，冷启动只在同组之间分发，常规推荐仍然共享。实验组同时增加了直接查表、点击向量召回、下单向量召回三条路径，不能把线上变化单独归给生成模型。<a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.46318#page=7">§7.1–7.3</a></p>
+<h3 id="固定总存储，仍然可能给热门人群更多候选"><a href="#固定总存储，仍然可能给热门人群更多候选" class="headerlink" title="固定总存储，仍然可能给热门人群更多候选"></a>固定总存储，仍然可能给热门人群更多候选</h3><p>假设两个索引都有 100 个位置。一个把位置均分给 20 个人群，另一个把更多位置给高频访问的人群。即使总存储相同，后者仍可能在更多请求上填满候选列表。要知道模型选得准不准，可以把<strong>同一小时、同一人群</strong>的两份列表截到相同长度，空列表也保留。</p>
+<p>作者用 79,679 条输入回放直接查表路径。对每条视频，统计下一小时实际点击过它的人群中，有多大比例能在自己的候选列表里找到它。每次最多读 5 条，生成模型 Base 相对双塔 DSSM 的优势如下。<a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.46318#page=5">表 4、表 5</a></p>
+<table>
+<thead>
+<tr>
+<th>离线比较条件</th>
+<th align="right">点击人群召回率领先幅度</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>两套索引总存储相同</td>
+<td align="right">+0.443 个百分点</td>
+</tr>
+<tr>
+<td>再对齐每个人群每小时的列表长度</td>
+<td align="right">+0.210 个百分点，95% 置信区间为 +0.184 至 +0.236</td>
+</tr>
+</tbody></table>
+<p>按论文数据计算，原优势的 <strong>52.6%</strong> 来自两边长度不一致的部分。对齐后，生成模型仍以 1.567% 领先双塔的 1.357%。这两项结果分别衡量了位置怎么分、同样多的位置里选得准不准。</p>
+<p>把其他视频也算进来，代价更直观。在百万条输入的回放里，作者只替换测试视频的模型，记录其他视频因此损失的命中机会。下表把测试视频新增的命中收益看作 100%，数值越大，其他视频损失得越多。<a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.46318#page=7">§6.5</a></p>
+<table>
+<thead>
+<tr>
+<th>每个人群的视频上限</th>
+<th align="right">索引立即生效</th>
+<th align="right">两套索引都延迟 2 小时生效</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>5 条</td>
+<td align="right">71%</td>
+<td align="right"><strong>85%</strong></td>
+</tr>
+<tr>
+<td>70 条</td>
+<td align="right">31%</td>
+<td align="right">43%</td>
+</tr>
+</tbody></table>
+<p>这里损失的是历史曝光记录下的召回机会。它提示我们去查流量挤占，不能用来推算线上损失了多少成交额。</p>
+<h2 id="02-没进过候选池，还是进池后被挤掉？"><a href="#02-没进过候选池，还是进池后被挤掉？" class="headerlink" title="02　没进过候选池，还是进池后被挤掉？"></a>02　没进过候选池，还是进池后被挤掉？</h2><p>同济大学和湖南大学的研究把这个问题拆到了单次请求。作者回放了六个数据集的 575,488 次请求。下文的“新物品”指在训练词表截止后首次出现的物品，重点看请求前已积累至少 20 次正反馈的一组。它们已经有行为数据，仍可能进不了候选列表。<a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.45997">After Cold Start，12 月 29 日首发，§2、表 1</a></p>
+<p><strong>先看原系统漏掉了谁。</strong> 从用户最近交互过的物品出发，每个取 32 个直接邻居，并允许经中间物品再找一跳。148,869 次目标事件中，81,311 次未进前 120 名。其中 79,268 次没有任何召回通道提名，占漏失的 97.49%。余下 388 次在进入打分池前被过滤，1,655 次打了分但排在 120 名之外。单改排序模型，能触及的只有最后一组。<a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.45997#page=4">§5.1、图 3</a></p>
+<p><strong>再看把邻居数从 32 增到 64 后，新丢了谁。</strong> Steam 上，更多目标新游戏进入打分池，最终命中数却从 44,073 降到 41,030。把相同请求逐个配对，就能看到差额从哪里来。</p>
+<table>
+<thead>
+<tr>
+<th>Steam 上的目标事件</th>
+<th align="right">数量</th>
+<th>变化发生在哪里</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>原先没命中，扩召后命中</td>
+<td align="right">+1,287</td>
+<td>新增命中均来自第 33–64 位直接邻居</td>
+</tr>
+<tr>
+<td>原先命中，扩召后掉出前 120 名</td>
+<td align="right">−4,211</td>
+<td>仍在打分池，平均名次从 98.04 退到 141.25</td>
+</tr>
+<tr>
+<td>原先命中，扩召后离开打分池</td>
+<td align="right">−119</td>
+<td>排序模型已看不到这些目标</td>
+</tr>
+<tr>
+<td><strong>净变化</strong></td>
+<td align="right"><strong>−3,043</strong></td>
+<td>按事件计数，图中覆盖率按用户平均</td>
+</tr>
+</tbody></table>
+<p>原系统漏掉的目标大多没人提名，扩召引起的新增损失却有 <strong>97.25%</strong> 发生在打分之后。看起来相反的两个结论，分母分别是“原先全部漏失”和“原先命中、扩召后才丢失”。<a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.45997#page=6">图 4、§5.3–5.4</a></p>
+<p><img src="/images/recsys-frontier-2026-12-31-expansion.png" alt="六个数据集上，从第 33–64 位只补新物品，目标新物品覆盖率均高于不扩召与全部扩召。Steam 上两种扩召相对基线分别为 +1.237 和 −4.825 个百分点。"></p>
+<p>在 Steam 上，只允许第 33–64 位里的新物品加入，能找回全部扩召时丢掉的 4,330 次命中中的 <strong>4,281 次</strong>。代价落在了老物品上。六个数据集里，老物品在前十名的排序质量指标 NDCG@10 点估计都下降了。选择性扩召是作者看过结果后才设计的对照，还需要独立样本验证。<a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.45997#page=6">表 4</a></p>
+<p>一个容易漏掉的基线是按热度补位。作者另做了一组实验，固定列表前段，只替换留给新物品的末尾位置。在亚马逊工业用品上，按近 30 天热度补位比按个人两跳路径补位的覆盖率高出 1.89 个百分点。这里评估所有符合条件的新物品，范围比图中更宽。<a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.45997#page=7">表 6</a></p>
+<p>对电商更重要的区别在于商品之间有没有连接。亚马逊四个品类的漏失中，89.4%–93.2% 的目标与用户近期交互物品之间根本没有直接边。对这些请求，把邻居从 64 扩到 128 仍然找不到目标。先查图上是否可达，再决定要扩大检索深度，还是补一条内容召回通道。<a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.45997#page=5">图 3、§5.2</a></p>
+<h2 id="03-快手把画像压成四个向量，动态加权值得吗？"><a href="#03-快手把画像压成四个向量，动态加权值得吗？" class="headerlink" title="03　快手把画像压成四个向量，动态加权值得吗？"></a>03　快手把画像压成四个向量，动态加权值得吗？</h2><p>快手的 KAD 提前生成广告候选，线上直接查缓存。模型逐段生成广告的语义 ID，也就是代表广告的一串编码。生成到不同前缀时，同一用户可能已经走向不同兴趣。InterGate 让每条候选路径根据当前生成状态，重新决定四个画像向量各占多少权重。<a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.48404">快手，12 月 30 日首发，图 1、附录 C</a></p>
+<p><img src="/images/recsys-frontier-2026-12-31-profile.png" alt="快手 KAD 六种画像用法的完整语义 ID 命中率与单卡吞吐。四向量均值为 32.7% 和每秒 82.95 次，动态加权为 33.5% 和每秒 79.92 次。"></p>
+<p>如果已有长画像文本，优先试四向量取均值。与直接输入平均 409.1 个词元的原文相比，命中率从 30.1% 升到 32.7%，单卡每秒请求数从 52.43 升到 82.95。再换动态加权，命中率增加 0.8 个百分点，吞吐下降 3.65%。另一个对照更直接，在编码阶段已能读画像的前提下，让模型生成 ID 时再读一次，命中率从 32.3% 升至 33.5%。<a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.48404#page=7">表 4、表 5</a></p>
+<p>快手用 10% 流量做了数周线上实验。整套 KAD 的电商广告收入相对提高 2.23%，低活跃用户提高 3.18%，高活跃用户提高 0.83%。这组结果值得按活跃度复查，但无法单独归因于画像模块，也不能凭相对增幅判断哪组贡献了更多收入。<a target="_blank" rel="noopener" href="https://arxiv.org/pdf/2612.48404#page=8">表 7</a></p>
+<h2 id="04-另外六项进展，按问题查阅"><a href="#04-另外六项进展，按问题查阅" class="headerlink" title="04　另外六项进展，按问题查阅"></a>04　另外六项进展，按问题查阅</h2><h3 id="语义-ID-命中了，为什么商品还没找对？"><a href="#语义-ID-命中了，为什么商品还没找对？" class="headerlink" title="语义 ID 命中了，为什么商品还没找对？"></a>语义 ID 命中了，为什么商品还没找对？</h3><p><strong>多个商品共用一串编码。</strong> DriftSID-Bench 的服饰数据中，TIGER-RQ 在新品首次出现的时间窗内，有 23.06% 的查询能在前十条编码中找到正确编码，具体商品的前十召回率却只有 0.02%。同编码下按历史热度排，老款排在了新款前面。对照组 Dense-SASRec 的商品召回率为 0.60%。这里的首次出现窗口不等于上架首日。评估时应同时记录编码命中、同码商品数和最终商品命中。<a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.42339v2">DriftSID-Bench，12 月 30 日修订，表 3</a></p>
+<p><strong>缺货商品仍在影响分支得分。</strong> 如果只删掉已经没有可售商品的分支，卖得最好的商品刚刚售罄时，剩余商品仍会继承分支原有的高分。作者用分支内最畅销的可售商品所占的购买份额修正分数，无需重训。在 Amazon Sports 模拟随机下架 90% 商品、每步保留 20 条路径时，TIGER 的前十召回率从 7.00% 升到 9.62%，同一过滤条件下近乎穷举为 9.79%。这个压力测试不能外推到日常缺货率。<a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.44000">Blocking Is Not Enough，12 月 27 日首发，表 3</a></p>
+<h3 id="长序列和模型算力该怎么分？"><a href="#长序列和模型算力该怎么分？" class="headerlink" title="长序列和模型算力该怎么分？"></a>长序列和模型算力该怎么分？</h3><p><strong>多读历史与挑对历史各有多少收益？</strong> CMR 只让最近 10 次行为进入注意力层，另存最多 512 条更早的行为。依次比较不读旧历史、等权读取、按训练集商品共现关系选择性读取，Amazon Books 的前十命中率为 0.44% → 1.66% → 3.31%，Yelp 签到为 0.71% → 0.82% → 1.82%。两组均为两个随机种子的均值。等权读取这个低成本对照，可以单独量出多看历史的价值。<a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.48366">CMR，12 月 30 日首发，表 2</a></p>
+<p><strong>把候选侧省下的计算量用在哪？</strong> 阿里与人大在展示广告召回中，把每个候选的输入从 8 个词元压到 1 个，再把模型从 64 维 3 层扩大到 128 维 5 层。每个候选的百万次浮点运算量从 3.04 降到 0.45，再回到 1.91，前 2,000 召回率对应为 62.4% → 60.3% → 65.7%。与线上生产基线相比，新模型一个月、5% 流量的平台收入相对提高 2.53%（95% 置信区间 2.22%–2.70%）。第 99 百分位延迟仍低于 40 毫秒，靠的是增加实例，单引擎每秒请求数从 300 降至 230。<a target="_blank" rel="noopener" href="https://arxiv.org/abs/2608.25528v2">TransRetrieval，CIKM 2026 旧作对照，12 月 30 日修订，表 5、表 7</a></p>
+<h3 id="等待时间花在哪里？"><a href="#等待时间花在哪里？" class="headerlink" title="等待时间花在哪里？"></a>等待时间花在哪里？</h3><p><strong>生成时少跑几遍主模型。</strong> SwiftDiff 的 JUMP 让多个并行分支共享一次主模型计算，替代串行多步去噪。Amazon Beauty 上，LLaDA-Rec 加入 JUMP 后，单请求、批大小为 1 的延迟从 20.02 毫秒降到 0.37 毫秒，前十召回率从 7.10% 升到 7.57%。迁移前要用自己的商品库规模复测全库打分，这个数字只覆盖论文的推理测试。<a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.48268">SwiftDiff，12 月 30 日首发，表 3</a></p>
+<p><strong>内容发布后少等几轮调度。</strong> Netflix 保持模型不变，合并多个处理步骤并复用已算好的结果。对 45–60 分钟的剧集，从收到视频到产出候选封面的中位耗时由 9 小时 10 分缩短至约 1 小时，约 5 小时 25 分省在等待上。它衡量的是素材就绪时间。沿用到短视频冷启动，可以分别记录上传完成、特征就绪、索引可读和首次曝光四个时间点。<a target="_blank" rel="noopener" href="https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4">Netflix 技术博客，12 月 28 日，§5</a> · <a target="_blank" rel="noopener" href="https://netflixtechblog.com/feed">官方 RSS 全文</a></p>
+<h2 id="本周建议实验-固定粗排预算，只给新品扩召"><a href="#本周建议实验-固定粗排预算，只给新品扩召" class="headerlink" title="本周建议实验　固定粗排预算，只给新品扩召"></a>本周建议实验　固定粗排预算，只给新品扩召</h2><p><strong>假设</strong>　在商品相似召回中，只让新品从第 33–64 位增补，比新老商品一起增补更能保住原本命中的新品，同时不损害整体成交。先离线验证候选替代，再决定是否切线上流量。</p>
+<ol>
+<li><strong>冻结样本和预算。</strong> 用同一周请求逐条回放。按请求当时的可售状态、图快照和用户历史取数，固定两跳触发规则、其他通道配额、去重、粗排模型和每次打分数。三组均返回前 120 个，候选不足用同一备用队列补齐。另报补位比例，避免靠补位掩盖召回缺口。</li>
+<li><strong>只改变直接邻居的准入条件。</strong> A 取前 32 位。B 在前 32 位之外允许第 33–64 位所有商品参与。C 同样读取到 64，但新增部分只允许新品参与。B、C 使用相同的增补名额上限。新品按索引快照截止后首次上架定义，按请求前正反馈数分为 0、1–19、20 次及以上，再按用户活跃度拆分。</li>
+<li><strong>把每个目标的去向记下来。</strong> 用请求后 24 小时内实际支付的商品作目标，主指标是有新品支付的用户中，先算每人新品支付目标进入前 120 名的比例，再对用户取平均。先比较 C 对 A，再比较 C 对 B。同步记录老品和全部支付目标覆盖率。逐请求配对统计新增命中、丢失命中，把丢失分成无人提名、未进打分池、打分后掉出前 120 名。用用户级配对重采样给出 95% 置信区间。</li>
+<li><strong>提前约定不放量的条件。</strong> 对齐候选数后，如果 C 的新品覆盖率没有可靠改善，或老品损失抵消了整体命中收益，就先停在离线。历史支付受原策略曝光影响，回放无法证明增量成交。过关后再做用户随机分组的小流量实验，主看全部入组用户的人均支付成交额，包含零支付用户。实验前确定可接受的最大跌幅、样本量和延迟上限。成交额相对变化的置信区间下界未排除超限损失，或第 99 百分位延迟超限，都不扩大流量。</li>
+</ol>
+<p>下一期追踪一个问题。如果把第 33–64 位换成按近期热度补位，在相同名额下，个性化邻居还能多找回多少支付目标？</p>
+<p>文中论文日期按 arXiv 版本记录，博客按发布日期，均不代表实验发生时间。百分比变化为相对变化，两个比率直接相减用百分点。</p>
+
+  </div>
+</article>
+
+
+  <nav id="post-nav">
+    <span class="post-nav-prev">
+      
+    </span>
+    <span class="post-nav-next">
+      
+        <a href="/2026/12/31/2026-12-31-AI%E5%89%8D%E6%B2%BF%E5%91%A8%E6%8A%A5%E7%B2%BE%E7%BC%96/">AI 前沿周报精编｜2026-12-31</a><span class="post-nav-label">/..</span>
+      
+    </span>
+  </nav>
+
+
+
+
+<section id="comments" class="term-comments">
+  <div class="term-line">
+    <span class="term-prompt">$</span>
+    <span class="term-cmd">tail</span>
+    <span class="term-arg">-f</span>
+    <span class="term-arg">guestbook.log</span>
+  </div>
+  <div class="term-out">
+    <div class="giscus"></div>
+    <noscript>Please enable JavaScript to view the comments.</noscript>
+  </div>
+</section>
+
+<script>
+  (function () {
+    var s = document.currentScript;
+    var light = document.documentElement.getAttribute('data-theme') === 'light';
+    var base = 'https://li-mingshuang.github.io/css';
+    var g = document.createElement('script');
+    g.src = 'https://giscus.app/client.js';
+    g.crossOrigin = 'anonymous';
+    g.async = true;
+    // 属性名必须写完整的连字符形式：setAttribute 会把名字小写化，
+    // 拼 'data-' + 'repoId' 得到的是 data-repoid，而 giscus 读的是
+    // dataset.repoId（对应 data-repo-id），结果 repoId / categoryId /
+    // reactionsEnabled / emitMetadata / inputPosition 全部读不到。
+    [['data-repo', 'Li-Mingshuang/li-mingshuang.github.io'],
+     ['data-repo-id', 'R_kgDOH4oYTA'],
+     ['data-category', 'General'],
+     ['data-category-id', 'DIC_kwDOH4oYTM4DN-oV'],
+     ['data-mapping', 'og:title'],
+     ['data-term', ''],
+     ['data-strict', '0'],
+     ['data-reactions-enabled', '1'],
+     ['data-emit-metadata', '0'],
+     ['data-input-position', 'top'],
+     ['data-theme', base + (light ? '/giscus-theme-light.css' : '/giscus-theme.css')],
+     ['data-lang', 'zh-CN'],
+     ['data-loading', 'lazy']
+    ].forEach(function (pair) { g.setAttribute(pair[0], pair[1]); });
+    s.parentNode.insertBefore(g, s);
+  })();
+</script>
+
+
+        <footer id="footer">
+  <div class="term-line term-foot">
+    <span class="term-prompt">$</span>
+    <span class="term-cmd">echo</span>
+    <span class="term-arg">"</span><span class="term-str">Copyright &copy;
+    
+    
+    2022-2026
+    Li Mingshuang</span><span class="term-arg">"</span>
+  </div>
+</footer>
+
+    </div>
+    <!-- styles -->
+
+
+
+  <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" onload="this.onload=null;this.rel='stylesheet'"/>
+
+
+    <!-- jquery -->
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" crossorigin="anonymous"></script>
+
+
+
+
+<!-- clipboard -->
+
+  
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.7/clipboard.min.js" crossorigin="anonymous"></script>
+  
+  <script type="text/javascript">
+  $(function() {
+    // copy-btn HTML
+    var btn = "<span class=\"btn-copy tooltipped tooltipped-sw\" aria-label=\"Copy to clipboard!\">";
+    btn += '<i class="fa-regular fa-clone"></i>';
+    btn += '</span>';
+    // mount it!
+    $(".highlight table").before(btn);
+    var clip = new ClipboardJS('.btn-copy', {
+      text: function(trigger) {
+        return Array.from(trigger.nextElementSibling.querySelectorAll('.code')).reduce((str,it)=>str+it.innerText+'\n','')
+      }
+    });
+    clip.on('success', function(e) {
+      e.trigger.setAttribute('aria-label', "Copied!");
+      e.clearSelection();
+    })
+  })
+  </script>
+
+
+<script src="/js/main.js"></script>
+
+
+<script src="/js/theme-toggle.js"></script>
+
+
+<script src="/js/font-toggle.js"></script>
+
+
+<script src="/js/logo-pixels.js"></script>
+
+
+<script src="/js/logo-fracture.js"></script>
+
+
+
+
+
+  
+<script src="/js/post-toc.js"></script>
+
+
+
+
+  
+<script src="/js/giscus-theme.js"></script>
+
+
+<!-- search -->
+
+<!-- Baidu Analytics -->
+
+<!-- Cloudflare Analytics -->
+
+<!-- Disqus Comments -->
+
+<!-- utterances Comments -->
+
+
+</body>
+</html>

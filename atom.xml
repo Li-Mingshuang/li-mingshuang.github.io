@@ -11,7 +11,24 @@
   <rights>All rights reserved 2026, Li Mingshuang</rights>
   <subtitle>Good day! Click About to know me!</subtitle>
   <title>Li Mingshuang</title>
-  <updated>2026-12-31T09:00:00.000Z</updated>
+  <updated>2026-12-31T17:00:00.000Z</updated>
+  <entry>
+    <author>
+      <name>Li Mingshuang</name>
+    </author>
+    <category term="周报" scheme="https://li-mingshuang.github.io/tags/%E5%91%A8%E6%8A%A5/"/>
+    <category term="推荐算法" scheme="https://li-mingshuang.github.io/tags/%E6%8E%A8%E8%8D%90%E7%AE%97%E6%B3%95/"/>
+    <category term="冷启动" scheme="https://li-mingshuang.github.io/tags/%E5%86%B7%E5%90%AF%E5%8A%A8/"/>
+    <id>https://li-mingshuang.github.io/2026/12/31/2026-12-31-%E6%8E%A8%E8%8D%90%E7%AE%97%E6%B3%95%E5%89%8D%E6%B2%BF%E5%91%A8%E6%8A%A5/</id>
+    <link href="https://li-mingshuang.github.io/2026/12/31/2026-12-31-%E6%8E%A8%E8%8D%90%E7%AE%97%E6%B3%95%E5%89%8D%E6%B2%BF%E5%91%A8%E6%8A%A5/"/>
+    <published>2026-12-31T17:00:00.000Z</published>
+    <summary>
+      <![CDATA[<p>第 01 期 · 2026 年 12 月 25 日至 31 日 · 截至北京时间 17:00</p>
+<p>字节跳动的冷启动实验让更多电商视频拿到了首单。发布七天内至少卖出一单的视频占比相对提高了 2.40%，但全部推荐电商视频的人均成交额低了]]>
+    </summary>
+    <title>推荐算法前沿周报｜多召回的新商品，挤掉了谁？</title>
+    <updated>2026-12-31T17:00:00.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Li Mingshuang</name>
@@ -310,21 +327,5 @@
     </summary>
     <title>Excel：统计包含特定文本的单元格数量</title>
     <updated>2023-10-03T21:14:22.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Li Mingshuang</name>
-    </author>
-    <category term="about" scheme="https://li-mingshuang.github.io/tags/about/"/>
-    <id>https://li-mingshuang.github.io/2023/09/19/%E6%84%9F%E8%B0%A2%E8%AE%BF%E9%97%AE%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2/</id>
-    <link href="https://li-mingshuang.github.io/2023/09/19/%E6%84%9F%E8%B0%A2%E8%AE%BF%E9%97%AE%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2/"/>
-    <published>2023-09-19T15:45:54.000Z</published>
-    <summary>
-      <![CDATA[<p>感谢您访问我的博客，如果您是最近访问的，那么您一定是面试官吧，非常感谢您抽出时间访问。</p>
-<p>如您所见，本博客目前内容并不是很丰富，前面主要是记录自己的一些工作小结。</p>
-<p>博客的后续计划是：打造技术型博客，在保留工作小结的基础上，逐步将自己本地笔记整理发布]]>
-    </summary>
-    <title>感谢访问我的博客</title>
-    <updated>2023-09-19T15:45:54.000Z</updated>
   </entry>
 </feed>
